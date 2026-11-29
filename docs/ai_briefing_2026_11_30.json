@@ -1,0 +1,77 @@
+{
+  "date": "2026.11.30 (월)",
+  "one_liner": "구글이 'AI가 AI를 개선했다'며 제미나이 4종을 내놓았고, 12월 1일 가격 인상과 메모리 공급난, 앤트로픽 상장까지 겹치며 AI 비용과 판도가 함께 움직이는 하루였습니다.",
+  "news": [
+    {
+      "number": 1,
+      "category": "모델 릴리스",
+      "title": "구글, 제미나이 4종 동시 출시... 'AI가 AI를 개선했다' 주장 논란",
+      "body": "구글이 **제미나이(Gemini) 언어모델 신규 버전 4종**을 한꺼번에 공개했습니다. 같은 시점에 **코레이 카부쿠오글루(Koray Kavukcuoglu)가 구글 딥마인드 수장**으로 임명됐다는 보도도 나왔습니다.\n\n딥마인드는 이번 4종 출시의 성과를 **재귀적 자기개선(RSI, AI가 스스로 AI를 개선하는 방식)** 덕분이라고 설명했습니다. 다만 일부 매체는 딥마인드가 이 주장을 '부분적으로만 확인'했다고 전했습니다. 국내 매체도 제미나이의 최근 성능 도약을 AI 자기개선과 연결해 다뤘습니다.",
+      "note": "RSI가 실제로 얼마나 기여했는지는 딥마인드가 일부만 확인한 것으로 보도되었습니다.",
+      "insight": "AI 개발 속도가 '사람의 개발 주기'에서 'AI가 참여하는 개발 주기'로 넘어간다는 신호입니다. 모델 업데이트 간격이 짧아지면 기업은 특정 모델에 맞춰 시스템을 만들기보다 모델을 쉽게 바꿔 끼울 수 있는 구조를 갖추는 편이 유리합니다. 자기개선 주장은 검증이 끝나지 않았으므로 마케팅 문구와 실제 성능을 구분해서 볼 필요가 있습니다.",
+      "isu_area": "AI 사업",
+      "isu_tag": "[제품 강화]",
+      "isu_insight": "모델 교체 주기가 짧아지는 만큼 HR AI Package와 RAG 챗봇을 특정 LLM에 묶지 않는 구조로 유지해야 합니다. 신규 제미나이 버전을 기존 고객 챗봇 PoC에 붙여 정확도와 비용을 비교해 두면, 고객사에 모델 선택 근거를 제시하는 영업 자료로 쓸 수 있습니다.",
+      "source": "Inkorr (Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQjUya1RBNXhxU1Z5X2RRY2xPN3hfNHhQTlhwQ3h0LVI1NDJfM2dhS2RrR2V1dTFRYWhJZ2pUdTliX3lkNjltbTlRSEl6X0l3Vm1xcVZkUG54aXlGYzRKd3pCY0VNTTdraklfLW5NczE4T0hyOWtja2x4ay1sYUswdU5hZWJ1LVB3ekhfbTgxcWdzWE03d05fRmdyblBQTVAtakJCZWtjV2xYY3FUTDF3aUFRcG1hYmJrcVFDa18ySFBKa0N3RWJ4Q9IByAFBVV95cUxNQjUya1RBNXhxU1Z5X2RRY2xPN3hfNHhQTlhwQ3h0LVI1NDJfM2dhS2RrR2V1dTFRYWhJZ2pUdTliX3lkNjltbTlRSEl6X0l3Vm1xcVZkUG54aXlGYzRKd3pCY0VNTTdraklfLW5NczE4T0hyOWtja2x4ay1sYUswdU5hZWJ1LVB3ekhfbTgxcWdzWE03d05fRmdyblBQTVAtakJCZWtjV2xYY3FUTDF3aUFRcG1hYmJrcVFDa18ySFBKa0N3RWJ4Qw?oc=5"
+    },
+    {
+      "number": 2,
+      "category": "모델 릴리스",
+      "title": "제미나이 4 아르곤, 100만 토큰 지원... 12월 1일부터 가격 2배",
+      "body": "**제미나이 4 아르곤(Gemini 4 Argon)**이 **100만 토큰** 컨텍스트를 지원하며 **$2 가격**으로 제공되고 있습니다. 이 가격은 **12월 1일부터 2배로 오릅니다.**\n\n같은 시기에 구글 안티그래비티(Antigravity)의 무료 티어는 **5개 모델에서 1개 모델로 축소**됐습니다. 코파일럿과 제미나이를 비교하는 **월 $18 비즈니스 프로모션도 12월 31일까지**로 마감일이 정해져 있습니다.",
+      "note": "$2 가격의 과금 단위(토큰 수 등)는 제목만으로는 확인되지 않습니다.",
+      "insight": "초기 저가 공세로 이용자를 모은 뒤 가격을 올리는 패턴이 AI 시장에서 반복되고 있습니다. 무료 티어 축소와 프로모션 기한 설정은 모두 'AI 공짜 시대 종료'를 보여주는 신호입니다. AI를 업무에 도입하는 기업은 사용량 기반 비용이 예산 계획에서 변동 요소가 될 수 있다는 점을 감안해야 합니다.",
+      "isu_area": "AI 사업",
+      "isu_tag": "[리스크]",
+      "isu_insight": "제미나이 API를 쓰는 RAG 챗봇 PoC나 제안 견적이 있다면 12월 1일 이후 단가 기준으로 다시 계산해야 합니다. 고객사 제안서에는 모델 단가 변동 조항과 대체 모델 옵션을 함께 넣어 두면 계약 이후 비용 분쟁을 줄일 수 있습니다.",
+      "source": "shattered.io (Google News)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNR2UxaExNT3NnT1VMSm5jTE83bkYxUXR2RUZnb3hyVEd0ZG1kUEFhYzRTQ001NGpJRUxpbUllMGtGZTdhZ3piUWE3WkpZcThUMjRDZGY3Vi1jVjNYQkJKdmFQRV9mc2szelg5N09DSVBNcVNjc1dYXzExQnR2dlZTeDBOQmFyMzQ?oc=5"
+    },
+    {
+      "number": 3,
+      "category": "산업 동향",
+      "title": "앤트로픽 IPO, 사상 기록 경신... 'ANT 지금 사도 되나' 투자 논쟁 시작",
+      "body": "포브스는 **앤트로픽(Anthropic)의 IPO가 기록을 깼다**고 보도했습니다. 상장 종목 코드는 **ANT**이며, 지금 시점에 매수해도 되는지를 따져보는 분석 기사도 나왔습니다.\n\n생성형 AI 선도 기업이 비상장에서 공개 시장으로 넘어오면서, AI 기업의 가치를 시장이 직접 평가하는 단계에 들어섰습니다.",
+      "note": "기록의 구체적 내용(공모 규모, 시가총액 등)은 기사 제목만으로는 확인되지 않습니다.",
+      "insight": "상장 이후 앤트로픽은 분기 실적과 수익성을 공개적으로 증명해야 합니다. 이는 모델 가격 정책, 기업 대상 영업, 파트너 전략에 직접 영향을 줄 수 있습니다. AI 기업의 가치가 '기술 기대감'에서 '실제 매출'로 평가 기준이 옮겨가는 계기가 될 수 있습니다.",
+      "isu_area": "AI 사업",
+      "isu_tag": "[모니터링]",
+      "isu_insight": "고객사가 기업용 AI 도입 시 공급사 안정성을 따지는 분위기가 강해질 수 있습니다. 챗봇이나 HR AI Package가 특정 모델 공급사의 정책 변화에 흔들리지 않도록 멀티 모델 지원 방침을 영업 메시지에 포함해 두는 것이 좋습니다.",
+      "source": "Forbes (Google News)",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeW5OUmN1cncxYWF1UHVlaHVxUy1oaklaTG1uYkZmT3pzYkdmSVhNMWN4LU8yM01kcHdaSmhMaVhTMWpIckZRMzQ3dFNxc2t3d1JvU0x5dWdzeUxFckhXMUlOcGdUZUZJc3hmVUowU3p1eXBHcVBoNENENHA0emtaV1NiQjJ0Q1FsOGdydWExSm1aY2RKTk9xYXY3QVMteHVVWGtiVVJZSktsVzBS?oc=5"
+    },
+    {
+      "number": 4,
+      "category": "산업 동향",
+      "title": "마이크론 일본 대표 '메모리 구매자, 원하는 물량의 절반만 받는다'",
+      "body": "마이크론 일본 법인 대표가 **DRAM 구매자들이 원하는 물량의 절반 정도만 공급받고 있다**고 밝혔습니다.\n\nAI 서버 수요가 메모리 공급 여건에 영향을 주고 있다는 점을 보여주는 발언입니다. 공급 부족은 서버와 PC 가격, 클라우드 인프라 구축 일정에 영향을 줄 수 있습니다.",
+      "note": "",
+      "insight": "AI 수요가 반도체 업계 전반의 공급 구조를 바꾸고 있습니다. 메모리 병목은 AI 기업뿐 아니라 일반 기업의 서버, 스토리지 도입 비용과 납기에도 파급됩니다. AI 도입 경쟁이 하드웨어 조달 문제로 번지는 만큼, IT 투자 계획에서 납기와 가격 변동을 예비로 잡아둘 필요가 있습니다.",
+      "isu_area": "클라우드 사업",
+      "isu_tag": "[리스크]",
+      "isu_insight": "온프레미스 서버 증설이나 교체를 검토하는 고객사는 납기 지연과 단가 상승 부담을 느낄 수 있습니다. 이 점을 근거로 NCP 기반 클라우드 마이그레이션을 대안으로 제시할 수 있습니다. 반대로 클라우드 사업자 측 비용 인상 가능성도 있으므로 NCP 파트너 채널을 통해 가격 동향을 점검해야 합니다.",
+      "source": "FourWeekMBA (Google News)",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUXQ5Q3ZVNVRuUHJOcjJZUWhqZzZiMERpYmJNdlVoa3gyakFZeTJKVDRuWE5LTGtPYlI5aFBvQUQ4ZXRVejlmQkk3aWh6eDBUOGFaeUtiamdORi04dURmWGp4NmVmbWNyNXEyZTBGTzBwY3gxZktGRzZNRHdoRlIxN2dpWXdhTDdPODlxczR6V04?oc=5"
+    },
+    {
+      "number": 5,
+      "category": "산업 동향",
+      "title": "성균관대 연구팀, 복잡한 로봇 도면에서 '가상 분신' 만드는 AI 'Doc2DT' 개발",
+      "body": "**성균관대 이상원 교수 연구팀**이 복잡한 로봇 도면에서 **가상 분신(디지털 트윈)**을 만들어내는 AI 기술 **'Doc2DT'의 핵심 기술을 개발**했습니다.\n\n도면 문서를 AI가 읽어 가상 모델로 변환하는 방식으로, 제조 현장에서 설비를 가상 환경에 옮기는 작업을 효율화할 수 있는 연구입니다.",
+      "note": "",
+      "insight": "문서나 도면 같은 비정형 자료를 AI가 이해해 디지털 트윈으로 전환하는 흐름이 국내 연구에서도 나타나고 있습니다. 제조·플랜트 분야에서 설비 도면 데이터의 가치가 커지고 있으며, AI 활용 영역이 텍스트 중심에서 산업 도면과 설비 정보로 넓어지고 있음을 보여줍니다.",
+      "isu_area": "안전 사업",
+      "isu_tag": "[모니터링]",
+      "isu_insight": "레이저 스캔 기반 Smart Plant를 운영하는 입장에서, 도면 기반 디지털 트윈 기술은 스캔 데이터와 결합할 수 있는 후보 기술입니다. 당장 도입보다는 연구팀과의 협력 가능성과 상용화 시점을 지켜보며, 제조·건설 고객사에 설비 도면 자동 모델링 수요가 있는지 점검하는 정도가 현실적입니다.",
+      "source": "국민뉴스 (Google 뉴스)",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1YMDYzMDdEdU1Gdndnam1EVXllc3p6VFdZWnI5UmlZYTdHNWx1bVNBV05YRFppY3VLLUJIVld5SndfRmJSSDhnZ2xB?oc=5"
+    }
+  ],
+  "takeaways": [
+    "구글이 **제미나이 4종**을 동시 출시하며 **AI 자기개선(RSI)**을 앞세웠지만, 딥마인드가 일부만 확인했다는 보도가 있어 실제 기여도는 검증이 필요합니다.",
+    "**제미나이 4 아르곤 가격이 12월 1일부터 2배**로 오르고 무료 티어도 축소되는 등, **AI 이용 비용이 오르는 흐름**이 뚜렷해지고 있습니다.",
+    "**앤트로픽 IPO**와 **DRAM 공급난**은 AI 시장이 실적과 하드웨어 조달이라는 현실 조건으로 평가받는 단계에 들어섰음을 보여줍니다."
+  ],
+  "isu_summary": "오늘 뉴스의 핵심은 모델 성능 경쟁보다 비용과 공급의 변화입니다. 12월 1일 제미나이 가격 인상과 DRAM 공급난을 반영해 RAG 챗봇과 HR AI Package 견적에 모델 단가 변동 조항과 대체 모델 옵션을 넣고, 서버 증설을 고민하는 고객에게는 NCP 마이그레이션을 대안으로 제시할 수 있습니다. 성균관대 Doc2DT 같은 국내 연구는 Smart Plant와 연계 가능성을 모니터링하는 수준에서 챙기면 충분합니다."
+}
