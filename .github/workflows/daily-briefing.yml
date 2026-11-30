@@ -47,6 +47,7 @@ jobs:
             # 아카이브도 복사 (날짜별 보관)
             cp output/ai_briefing_*.html docs/ 2>/dev/null || true
             cp output/ai_briefing_*.json docs/ 2>/dev/null || true
+          cp output/it_company_*.json docs/ 2>/dev/null || true
             cp output/ai_briefing_*.mp3 docs/ 2>/dev/null || true
             echo "✅ Copied $LATEST to docs/index.html"
           else

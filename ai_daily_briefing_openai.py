@@ -19,7 +19,7 @@ from briefing_core import (
     load_isu_context, get_today_str, get_news_window_str, get_file_date,
     fetch_rss_articles, fetch_it_company_articles, format_articles_text,
     build_ai_briefing_prompt, build_it_company_prompt,
-    parse_news_json, inject_article_urls,
+    parse_news_json, inject_article_urls, build_freshness_block,
     build_tts_text, generate_tts_audio,
     generate_html,
 )
@@ -47,6 +47,7 @@ def collect_and_analyze_news(client: openai.OpenAI) -> tuple[str, list]:
         f"이 중에서 가장 중요한 5개를 선별하고, 각 뉴스를 분석해서 JSON으로 정리해주세요.\n\n"
         f"선별 조건: **대한민국 AI 산업 관련 기사를 반드시 1개 이상 포함**하세요. "
         f"한국 기사가 없거나 부족할 경우, 나머지 중 가장 중요한 기사로 채워도 됩니다.\n\n"
+        f"{build_freshness_block('ai_briefing')}\n"
         f"{format_articles_text(articles)}"
     )
 
@@ -70,6 +71,7 @@ def analyze_it_company_news(client: openai.OpenAI, articles: list) -> tuple[str,
     user_message = (
         f"아래는 {news_window} 사이에 RSS 피드에서 수집한 국내 IT 기업 동향 기사 {len(articles)}개입니다.\n"
         f"이 중에서 가장 중요한 5개를 선별하고, 각 뉴스를 분석해서 JSON으로 정리해주세요.\n\n"
+        f"{build_freshness_block('it_company')}\n"
         f"{format_articles_text(articles)}"
     )
 

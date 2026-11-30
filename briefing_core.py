@@ -180,6 +180,48 @@ def format_articles_text(articles: list) -> str:
     return text
 
 
+ARCHIVE_DIR = Path("docs")
+RECENT_COVERAGE_DAYS = 7
+
+FRESHNESS_RULES = (
+    "신선도 규칙 (반드시 지킬 것):\n"
+    "- 기사 등록일이 최근이어도, **수집 기간 이전에 이미 발표·보도된 사안**을 다룬 후속 리뷰·사용기·분석·재정리 기사는 선별하지 마세요.\n"
+    "- 수집 기간 안에 **새로 발표되거나 처음 발생한 사건**을 최우선으로 선별하세요.\n"
+    "- 아래 '최근 브리핑에서 이미 다룬 뉴스'와 같은 사안은 제외하세요. "
+    "단, 가격 확정·출시일 발표·규제 결정처럼 **실질적으로 새로운 사실**이 나온 경우에만 포함하고, "
+    "이때 제목과 본문에서 새로 바뀐 점을 중심으로 쓰세요.\n"
+)
+
+
+def build_recent_coverage_text(prefix: str = "ai_briefing", days: int = RECENT_COVERAGE_DAYS) -> str:
+    """최근 N일 브리핑 아카이브(docs/, output/)에서 이미 다룬 뉴스 제목 목록을 만든다."""
+    today = _kst_now().date()
+    lines = []
+    for offset in range(1, days + 1):
+        d = today - timedelta(days=offset)
+        name = f"{prefix}_{d.strftime('%Y_%m_%d')}.json"
+        for base in (OUTPUT_DIR, ARCHIVE_DIR):
+            path = base / name
+            if not path.exists():
+                continue
+            try:
+                data = json.loads(path.read_text(encoding="utf-8"))
+            except Exception:
+                break
+            for item in data.get("news", []):
+                title = item.get("title", "").strip()
+                if title:
+                    lines.append(f"- {d.strftime('%m/%d')}: {title}")
+            break
+    if not lines:
+        return ""
+    return "최근 브리핑에서 이미 다룬 뉴스 (중복 선별 금지):\n" + "\n".join(lines) + "\n"
+
+
+def build_freshness_block(prefix: str = "ai_briefing") -> str:
+    return FRESHNESS_RULES + "\n" + build_recent_coverage_text(prefix)
+
+
 def inject_article_urls(news_data: dict, articles: list) -> dict:
     """article_ref 번호를 이용해 url 필드에 원본 링크를 주입한다."""
     for item in news_data.get("news", []):
