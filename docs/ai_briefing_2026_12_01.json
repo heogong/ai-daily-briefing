@@ -1,0 +1,77 @@
+{
+  "date": "2026.12.01 (화)",
+  "one_liner": "Anthropic은 안전을 이유로 다음 Claude 모델을 미뤘고, 아마존은 AI 오피스 앱을 내놨으며, 쿠팡은 외부 AI 쇼핑 대행에 문을 걸어 잠갔다.",
+  "news": [
+    {
+      "number": 1,
+      "category": "모델 릴리스",
+      "title": "Anthropic, '안전 우려' 이유로 차세대 Claude 출시 늦춘다",
+      "body": "Anthropic이 **안전 우려(safety concerns)**를 이유로 다음 Claude 모델의 출시를 **연기**한다고 밝혔다고 Mashable이 보도했다. 프런티어 모델 개발사가 성능 경쟁 속에서 출시 시점을 스스로 늦추겠다고 공개한 사례다.\n\n최근 Gemini 4, GPT-6.2 등 주요 모델이 잇따라 나오며 출시 경쟁이 빨라진 시점에 나온 결정이라 업계의 시선이 쏠린다.",
+      "note": "연기되는 모델의 명칭과 구체적인 출시 시점은 원문에서 추가 확인이 필요합니다.",
+      "insight": "모델 출시가 성능 경쟁만이 아니라 **안전성 검증 속도**에도 좌우되기 시작했다는 신호다. 기업 입장에서는 특정 모델의 출시 일정을 전제로 서비스 로드맵을 짜는 것이 위험해졌다. 앞으로는 모델이 바뀌거나 늦어져도 업무 서비스가 흔들리지 않게 교체 가능한 구조로 설계하는 편이 안전하다.",
+      "isu_area": "AI 사업",
+      "isu_tag": "[제품 강화]",
+      "isu_insight": "RAG 챗봇과 HR AI Package를 특정 LLM에 묶지 않고, 고객사가 모델을 바꿔 끼울 수 있는 구조로 제안하는 것이 현실적인 대응이다. 모델 출시 지연에 영향받지 않는 점을 제조·금융 고객사 제안서의 차별점으로 쓸 수 있다.",
+      "source": "Mashable (Google News)",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMzVNQlBGWjZTOHhxdHlZdnJxTjRaeWVjOGg4cWxyS3oxbGNiRlNpQmV4Z1lROWw0NmlIbUUxV1BOM3V1ZFNiZjRUVXFVRVVFazJKeTZSVFV0cXdBT3hiMzVObWdkTTF0UkFvNFF6anFqREpSUm1XV0FiSDZUSFFORWduT2wyNnJybW5BYUNLTmU3QTJL?oc=5"
+    },
+    {
+      "number": 2,
+      "category": "제품 업데이트",
+      "title": "아마존, 문서·스프레드시트·슬라이드 'Quick' 3종 공개... MS·구글 오피스에 도전장",
+      "body": "AWS가 월요일 **Quick Docs, Quick Sheets, Quick Slides** 등 AI 오피스 앱 묶음을 공개했다. 문서, 스프레드시트, 슬라이드를 만드는 도구로, **Microsoft 365와 Google Workspace**에 맞서려는 시도다.\n\n이 도구들은 클라우드에서 **사람과 에이전트가 함께 일하도록** 설계됐다. 사람이 쓰는 문서 도구에 AI 에이전트가 동료처럼 참여하는 형태를 전면에 내세운다.",
+      "note": "",
+      "insight": "오피스 시장의 경쟁 축이 개인 업무 보조에서 **사람과 에이전트의 협업 환경**으로 옮겨가고 있다. 클라우드 사업자가 오피스까지 직접 제공하면 기업 업무 데이터와 에이전트가 같은 클라우드에 모이게 된다. 기업은 앞으로 어느 클라우드에 업무 문서와 에이전트를 둘지 선택해야 한다.",
+      "isu_area": "디지털서비스 사업",
+      "isu_tag": "[모니터링]",
+      "isu_insight": "보고서·집계 문서 작성처럼 RPA로 자동화해 온 정형 업무가 에이전트형 오피스 도구와 겹칠 수 있다. SAP 고객사에는 ERP 데이터를 문서·시트로 뽑아내는 업무를 RPA와 AI를 결합해 제안하는 쪽으로 대응할 수 있다.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
+    },
+    {
+      "number": 3,
+      "category": "산업 동향",
+      "title": "쿠팡, 12월 4일부터 외부 AI의 쇼핑 대행 '사전 서면 승인' 있어야 허용",
+      "body": "쿠팡이 **12월 4일부터** 외부 AI가 이용자를 대신해 쇼핑을 대행하는 행위에 **사전 서면 승인 원칙**을 적용한다. 승인 없이 외부 AI 에이전트가 쿠팡에서 주문·구매를 대행하는 것을 제한하겠다는 뜻이다.\n\n국내 대형 커머스 플랫폼이 외부 AI 쇼핑 에이전트에 대한 접근 기준을 공식화한 사례다.",
+      "note": "적용 대상 범위와 승인 절차의 세부 내용은 원문 확인이 필요합니다.",
+      "insight": "AI 에이전트가 소비자 대신 구매하는 시대에 **플랫폼과 에이전트 사이의 접근 권한**이 새 쟁점으로 떠올랐다. 플랫폼은 고객 접점과 데이터를 지키려 하고, AI 사업자는 접근권이 필요하다. 이 갈등은 쇼핑을 넘어 금융·예약·업무 시스템 전반으로 번질 가능성이 크다.",
+      "isu_area": "AI 사업",
+      "isu_tag": "[영업 기회]",
+      "isu_insight": "고객사들도 외부 AI 에이전트가 자사 시스템에 접속하는 것을 어떻게 허용하고 통제할지 정해야 한다. 유통·금융 고객사에는 챗봇·AI 플랫폼 구축 시 에이전트 접근 권한과 로그 관리 기능을 함께 제안할 수 있다.",
+      "source": "비즈니스포스트 (Google 뉴스)",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVM1lTUVo0emFIU3AzZXFmc0VxUnp0TXltTVE0Rm1OMHpyUzh6REhNSkdNX3BWYkJDZENHOHlfV0M5U3dXVEVWSUl6RDFvTU9pa0RBMkRjVXZFOUw1aExKV1VTUWtJWEFFWHoxMzFJdm9ieGs?oc=5"
+    },
+    {
+      "number": 4,
+      "category": "글로벌 이슈",
+      "title": "Anthropic CEO, AI 개발에 '속도 제한' 두자... 프런티어 AI 규제안 공개",
+      "body": "Anthropic의 다리오 아모데이 CEO가 월요일 장문의 글에서 프런티어 AI 규제를 위한 **입법 구상**을 내놨다. 글에는 차세대 모델 개발에 AI를 활용하는 것에 대한 **'속도 제한(speed limit)'** 이 포함됐다. Seeking Alpha는 이를 **5가지 원칙**으로 정리해 보도했다.\n\nThe Verge는 Anthropic이 새 프런티어 모델을 꾸준히 내놓으면서도 AI 개발 속도를 늦춰야 한다고 다시 촉구했다고 전했다.",
+      "note": "",
+      "insight": "개발사가 직접 규제안을 제시하면서 AI 규제 논의는 **'AI가 AI를 개선하는 속도'** 까지 다루는 단계로 넘어가고 있다. 규제안이 입법으로 이어지면 모델 개발사의 출시 일정과 정보 공개 의무가 달라질 수 있다. 기업 고객은 도입하는 AI 모델이 어떤 안전 기준을 따르는지 확인하는 일이 중요해질 것이다.",
+      "isu_area": "AI 사업",
+      "isu_tag": "[모니터링]",
+      "isu_insight": "당장 이수시스템의 제품에 직접 영향은 없다. 다만 고객사가 AI 도입 시 안전·거버넌스 기준을 요구하기 시작하면 챗봇과 HR AI Package 제안에 사용 모델의 안전 정책과 데이터 처리 방식 설명을 포함해야 한다. 규제 동향은 분기 단위로 점검하면 충분하다.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown"
+    },
+    {
+      "number": 5,
+      "category": "글로벌 이슈",
+      "title": "'React2Keys' 해킹 캠페인, 400개 조직서 클라우드·AI 키 5만 개 탈취",
+      "body": "React2Shell 취약점을 악용한 **React2Keys 캠페인**이 약 **400개 조직**에서 **5만 개 이상의 클라우드·AI 키(자격 증명)** 를 훔친 것으로 보도됐다. 피해 규모 기준으로 **인도가 2위**라는 분석도 나왔다.\n\n탈취 대상에 AI 서비스 키가 포함됐다는 점이 눈에 띈다. 클라우드 접속 정보와 함께 AI API 키가 공격자의 표적이 되고 있다.",
+      "note": "",
+      "insight": "AI API 키는 곧 **비용과 데이터에 접근하는 열쇠**여서 한 번 유출되면 금전 피해와 정보 유출로 이어진다. 웹 프레임워크 취약점 하나가 수백 개 조직의 클라우드·AI 자격 증명 유출로 번졌다는 점에서, 키 관리가 AI 도입의 기본 보안 과제가 됐다. 기업은 키를 코드와 환경 설정에 그대로 두지 말고 주기적으로 교체하고 권한을 최소화해야 한다.",
+      "isu_area": "클라우드 사업",
+      "isu_tag": "[영업 기회]",
+      "isu_insight": "NCP 마이그레이션과 보안 컨설팅 고객사에 클라우드·AI 키 관리 점검을 제안할 좋은 계기다. 사용 중인 프런트엔드 프레임워크 취약점 점검과 키 교체·권한 정리 서비스를 묶어 제시하면 단기 영업 소재가 된다.",
+      "source": "MLQ.ai (Google News)",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMFp6ZDBUWjlUOGJZVFlWWUp3LVl0aWE1aG93M2Z2S3cxNG1XSXItUzdZdGpacnhTQmJpdzNnb2JoWkNkTFZVUVpZYVNsc0IzVDVRd2ZBbHZFR1l5SFZNZ1ExR0ExNGJ1TXBSZkRJd2I4Z2RqWkF1Y3V1Q3lSU09XdEFjTjBsdGRrcjhTMmQxU254cjdLSU5J?oc=5"
+    }
+  ],
+  "takeaways": [
+    "**Anthropic의 차세대 Claude 출시 연기**는 모델 경쟁이 성능뿐 아니라 **안전성 검증 속도**에도 좌우되는 국면으로 넘어갔음을 보여준다.",
+    "아마존의 **Quick 오피스 3종**과 쿠팡의 **외부 AI 쇼핑 대행 제한**은 AI 에이전트가 일하고 소비하는 영역에서 **플랫폼과 에이전트의 주도권 다툼**이 시작됐음을 보여준다.",
+    "**클라우드·AI 키 5만 개 탈취** 사건은 AI를 도입하는 기업이 가장 먼저 챙겨야 할 것이 **키와 접근 권한 관리**임을 일깨운다."
+  ],
+  "isu_summary": "오늘 뉴스는 모델 출시 일정이 불확실해지고 AI 에이전트의 접근 권한이 쟁점이 되며 키 관리 보안이 중요해지고 있음을 보여준다. AI 사업에서는 모델 교체가 가능한 RAG 챗봇·HR AI Package 구조를, 클라우드 사업에서는 NCP 고객 대상 키 관리·보안 점검을 단기 영업 소재로 삼을 수 있다. 유통·금융 고객사에는 에이전트 접근 통제와 로그 관리 기능을 함께 제안하는 시나리오를 검토할 만하다."
+}
