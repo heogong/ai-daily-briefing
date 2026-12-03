@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Daily Briefing — 2026.12.04 (금)</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:title" content="AI Daily Briefing — 2026.12.04 (금)">
+<meta property="og:description" content="바쁜 사람을 위한 3분 AI 뉴스">
+<meta property="og:image" content="og-image.png">
+<meta property="og:type" content="article">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Playfair+Display:wght@700;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0a0a0f;
+    --surface: #12121a;
+    --surface-2: #1a1a26;
+    --accent: #00e5a0;
+    --accent-dim: rgba(0,229,160,0.12);
+    --accent-glow: rgba(0,229,160,0.25);
+    --text: #e8e8ed;
+    --text-dim: #8888a0;
+    --text-muted: #555568;
+    --orange: #ff8844;
+    --blue: #4488ff;
+    --pink: #ff4488;
+    --yellow: #ffcc00;
+    --border: rgba(255,255,255,0.06);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Noto Sans KR', sans-serif;
+    font-weight: 400;
+    line-height: 1.75;
+    min-height: 100vh;
+    padding-bottom: 0;
+  }
+  .container { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+  .header {
+    padding: 60px 0 40px;
+    border-bottom: 1px solid var(--border);
+    position: relative;
+    overflow: hidden;
+  }
+  .header::before {
+    content: '';
+    position: absolute;
+    top: -100px; right: -100px;
+    width: 300px; height: 300px;
+    background: radial-gradient(circle, var(--accent-glow) 0%, transparent 70%);
+    pointer-events: none;
+    animation: pulse 4s ease-in-out infinite;
+  }
+  @keyframes pulse { 0%, 100% { opacity: 0.3; } 50% { opacity: 0.6; } }
+  .header-top { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
+  .logo-mark {
+    width: 36px; height: 36px;
+    background: var(--accent);
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 500; font-size: 14px; color: var(--bg);
+  }
+  .brand-name {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px; font-weight: 500;
+    color: var(--text-dim);
+    letter-spacing: 2px; text-transform: uppercase;
+  }
+  .header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px; font-weight: 900; line-height: 1.15;
+    margin-bottom: 12px;
+    background: linear-gradient(135deg, var(--text) 0%, var(--accent) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .date-line {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px; color: var(--text-muted);
+    display: flex; align-items: center; gap: 12px;
+  }
+  .date-line .dot {
+    width: 6px; height: 6px;
+    background: var(--accent); border-radius: 50%;
+    animation: blink 2s ease-in-out infinite;
+  }
+  @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+  .tldr { padding: 32px 0; border-bottom: 1px solid var(--border); }
+  .tldr-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px; color: var(--accent);
+    letter-spacing: 3px; text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+  .tldr p { font-size: 17px; font-weight: 500; line-height: 1.8; }
+  .section { padding: 40px 0; border-bottom: 1px solid var(--border); }
+  .section:last-child { border-bottom: none; }
+  .section-header { display: flex; align-items: center; gap: 12px; margin-bottom: 28px; }
+  .section-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px; font-weight: 900; color: var(--accent); line-height: 1;
+  }
+  .section-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px; letter-spacing: 2px; text-transform: uppercase;
+    padding: 4px 10px; border-radius: 4px; font-weight: 500;
+  }
+  .tag-model { background: rgba(68,136,255,0.15); color: var(--blue); }
+  .tag-product { background: rgba(0,229,160,0.12); color: var(--accent); }
+  .tag-society { background: rgba(255,68,136,0.15); color: var(--pink); }
+  .tag-industry { background: rgba(255,136,68,0.15); color: var(--orange); }
+  .tag-insight { background: rgba(255,204,0,0.15); color: var(--yellow); }
+  .news-title { font-size: 22px; font-weight: 700; line-height: 1.4; margin-bottom: 16px; }
+  .news-body {
+    font-size: 15px; line-height: 1.85; margin-bottom: 16px; font-weight: 300;
+    overflow-wrap: break-word; word-break: break-word;
+  }
+  .news-body strong { color: var(--accent); font-weight: 500; }
+  .news-note {
+    font-size: 12.5px; line-height: 1.7; color: var(--text-dim);
+    margin: -6px 0 16px; font-weight: 300;
+  }
+  .insight-box {
+    background: var(--surface-2);
+    border-left: 3px solid var(--accent);
+    padding: 16px 20px; border-radius: 0 8px 8px 0; margin-top: 16px;
+  }
+  .insight-box .label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px; color: var(--accent);
+    letter-spacing: 2px; text-transform: uppercase; margin-bottom: 8px;
+  }
+  .insight-box p { font-size: 14px; line-height: 1.75; font-weight: 400; }
+  .isu-box {
+    background: rgba(255,136,68,0.08);
+    border-left: 3px solid var(--orange);
+    padding: 10px 14px; border-radius: 0 6px 6px 0; margin-top: 12px;
+  }
+  .isu-box .isu-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px; color: var(--orange);
+    letter-spacing: 2px; text-transform: uppercase; margin-bottom: 6px;
+  }
+  .isu-area-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px; padding: 2px 8px; border-radius: 3px;
+    background: rgba(255,136,68,0.15); color: var(--orange);
+    margin-right: 6px;
+  }
+  .isu-opp-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px; padding: 2px 8px; border-radius: 3px;
+    background: rgba(255,204,0,0.15); color: var(--yellow);
+  }
+  .source-link { margin-top: 10px; text-align: right; }
+  .source-link a { font-size: 12px; color: var(--text-muted); text-decoration: none; }
+  .source-link a:hover { color: var(--text-dim); }
+  .isu-section {
+    padding: 40px 0; border-top: 2px solid var(--orange); margin-top: 20px;
+  }
+  .isu-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px; font-weight: 700; margin-bottom: 16px; color: var(--orange);
+  }
+  .isu-section p { font-size: 15px; line-height: 1.85; font-weight: 300; }
+  .bottom-line {
+    padding: 40px 0; border-top: 2px solid var(--accent); margin-top: 20px;
+  }
+  .bottom-line h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px; font-weight: 700; margin-bottom: 20px; color: var(--accent);
+  }
+  .bottom-line p { font-size: 15px; line-height: 1.85; font-weight: 300; margin-bottom: 12px; }
+  .action-list { list-style: none; margin-top: 20px; }
+  .action-list li {
+    position: relative; padding: 10px 0 10px 24px;
+    font-size: 14px; font-weight: 400; line-height: 1.7;
+  }
+  .action-list li::before {
+    content: '→'; position: absolute; left: 0;
+    color: var(--accent); font-family: 'JetBrains Mono', monospace; font-weight: 500;
+  }
+  .action-list li strong { color: var(--accent); font-weight: 500; }
+  .footer {
+    padding: 40px 0; text-align: center;
+    color: var(--text-muted); font-size: 12px;
+    font-family: 'JetBrains Mono', monospace;
+    border-top: 1px solid var(--border);
+  }
+  .footer .accent { color: var(--accent); }
+  .tab-nav {
+    display: flex;
+    gap: 0;
+    border-bottom: 2px solid var(--border);
+    margin-top: 8px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--bg);
+  }
+  .tab-btn {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase;
+    padding: 16px 20px;
+    background: none; border: none;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -2px;
+    color: var(--text-muted);
+    cursor: pointer;
+    transition: color 0.2s, border-color 0.2s;
+    white-space: nowrap;
+  }
+  .tab-btn.active { color: var(--accent); border-bottom-color: var(--accent); }
+  .tab-btn:hover:not(.active) { color: var(--text-dim); }
+  .tab-pane { display: none; }
+  .tab-pane.active { display: block; }
+  .tab-empty {
+    padding: 80px 0; text-align: center;
+    color: var(--text-muted);
+    font-family: 'JetBrains Mono', monospace; font-size: 13px;
+  }
+  .tab-empty .empty-icon { font-size: 36px; margin-bottom: 16px; opacity: 0.3; }
+  .tab-empty p { line-height: 2; }
+  .tab-empty .coming { color: var(--accent); }
+  @media (max-width: 600px) {
+    .header h1 { font-size: 30px; }
+    .news-title { font-size: 19px; }
+    .container { padding: 0 16px; }
+    .header { padding: 40px 0 30px; }
+    .tab-btn { font-size: 10px; padding: 14px 14px; letter-spacing: 1px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="header-top">
+      <div class="logo-mark">AI</div>
+      <span class="brand-name">Daily Briefing</span>
+    </div>
+    <h1 id="main-title">오늘의 AI, 3분 안에 끝내기</h1>
+    <div class="date-line">
+      <span class="dot"></span>
+      <span>2026.12.04 (금) — 바쁜 당신을 위한 AI 핵심 브리핑</span>
+    </div>
+  </header>
+
+  <nav class="tab-nav">
+    <button class="tab-btn active" onclick="switchTab(this,'tab-ai')">오늘의 AI 브리핑</button>
+    <button class="tab-btn" onclick="switchTab(this,'tab-it')">국내 IT 회사 동향</button>
+  </nav>
+
+  <div id="tab-ai" class="tab-pane active">
+  <div class="tldr">
+    <div class="tldr-label">오늘의 한 줄</div>
+    <p>빅테크 8곳이 'AI가 암호를 깰 수 있다'며 한목소리로 경고한 날, 비트코인은 2년 만의 최저로 떨어졌다.</p>
+  </div>
+
+  
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">01</span>
+      <span class="section-tag tag-insight">글로벌 이슈</span>
+    </div>
+    <h3 class="news-title">아마존·구글·MS·OpenAI·앤스로픽, '암호 체계 당장 바꿔라'... 비트코인은 2년 만에 최저</h3>
+    <p class="news-body"><strong>아마존, 앤스로픽, 애플, 클라우드플레어, 구글, 마이크로소프트, OpenAI, 오라클</strong> 등 미국 빅테크 8곳이 공동성명을 냈다. 조직들에게 <strong>차세대 고급 암호 표준(양자 내성 암호, PQC)</strong>을 서둘러 도입하라고 촉구하며, AI가 만드는 위협에 대비한 미국 정부 지침을 지지한다는 내용이다. 앞서 미 NSA도 즉시 전환을 권고했다. 현지 보도에는 앤스로픽의 AI가 차세대 암호의 약점을 찾아냈다는 내용도 있다. 클라우드플레어 CEO는 'No longer a drill(더는 훈련이 아니다)'이라며 위기감을 드러냈다.
+
+시장도 즉각 반응했다. 목요일 <strong>비트코인은 약 5만 2천 달러로 급락</strong>해 2024년 9월 이후 최저 수준을 기록했다. 로이터와 코인데스크 등은 공개되지 않은 AI 보안 위험이 부각된 점을 원인으로 꼽았다.</p>
+    <p class="news-note">※ 참고: AI가 암호를 위협하는 구체적 방식과 시점은 공개되지 않았다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>경쟁 관계인 AI 기업과 빅테크가 한목소리로 같은 보안 메시지를 낸 것은 이례적이다. 암호 전환이 먼 미래 과제가 아니라 지금 해야 할 일정으로 바뀌었다는 신호다. 금융·공공·제조처럼 장기 보관 데이터가 많은 조직부터 암호 사용 현황 점검과 이전 계획 수립이 요구될 가능성이 높다. 시장이 비트코인 가격으로 곧바로 반응했다는 점에서 AI발 보안 이슈가 자산 가치에도 영향을 주기 시작했다.</p>
+    </div>
+    <div class="isu-box">
+      <div class="isu-label">
+        <span class="isu-area-tag">클라우드 사업</span>
+        <span class="isu-opp-tag">[영업 기회]</span>
+      </div>
+      <p>NCP 마이그레이션·보안·백업 컨설팅을 제안할 때 '암호 체계 점검과 PQC 전환 준비'를 추가 항목으로 넣을 수 있다. 특히 금융·공공 고객의 인프라 진단 서비스와 묶어 제안하기 좋다. 또한 WORKUP 등 SaaS e-HR이 다루는 인사·급여 같은 민감 데이터의 암호화 현황을 ISO27001 기준으로 점검해 두면 고객 문의에 선제 대응할 수 있다.</p>
+    </div>
+    <div class="source-link"><a href="https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement" target="_blank" rel="noopener noreferrer">출처: The Verge →</a></div>
+  </section>
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">02</span>
+      <span class="section-tag tag-insight">글로벌 이슈</span>
+    </div>
+    <h3 class="news-title">앤스로픽·OpenAI에 문전박대당한 중국 AI 연구소, 이번엔 구글 제미나이 4를 '증류'한다</h3>
+    <p class="news-body">중국 AI 연구소들이 <strong>구글의 제미나이 4 모델을 증류(distillation)</strong> 하는 방식으로 자체 모델을 개발하고 있다는 보도가 나왔다. 증류란 성능 좋은 모델의 답변을 학습 재료로 삼아 더 작거나 새로운 모델을 만드는 기법이다. 앞서 <strong>앤스로픽과 OpenAI가 중국 연구소의 접근을 차단</strong>하자 제미나이로 옮겨 온 것이다.
+
+미국 언론은 구글이 이에 맞서 <strong>안전장치(safeguard)를 강화하는 방향으로 움직이고 있다</strong>고 전했다. 선두 AI 모델의 API가 경쟁국 연구소의 학습 재료로 쓰이는 문제가 업계 전반의 쟁점이 되고 있다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>프런티어 모델 기업들은 API를 열어 매출을 올리면서도 모델이 복제되는 것을 막아야 하는 딜레마에 놓였다. 접근 통제, 사용 약관, 이용자 검증이 강화될 가능성이 높다. 기업 고객 입장에서는 외부 모델 API의 이용 조건과 지역 제한이 예고 없이 바뀔 수 있다는 점이 변수가 된다.</p>
+    </div>
+    <div class="isu-box">
+      <div class="isu-label">
+        <span class="isu-area-tag">AI 사업</span>
+        <span class="isu-opp-tag">[리스크]</span>
+      </div>
+      <p>RAG 챗봇과 HR AI Package가 외부 LLM API에 의존하는 만큼, 특정 모델의 이용 정책이나 접근 조건이 바뀔 위험을 고려해야 한다. 제품 설계 시 모델을 교체할 수 있는 구조(멀티 모델 연동)를 유지하고, 계약 단계에서 고객에게 모델 정책 변경 가능성을 설명해 두는 것이 안전하다.</p>
+    </div>
+    <div class="source-link"><a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxNM2szYlN4MUlHMzFlSWI5VlBzdGlkNzVyaGJyY0xXcjNySWd4YU5BcXFpSWxIR2luVVk1WWtueF9SUmd2aXJnM0d3b2hieVR4bjQ1LWxxblBpalJua0VNakttajBYeFNNR0hkdXZJVVVrRTJxdUliUnlOcUNYSFJCSHpXWkhpczhOaExwcWljZWd3ZThERnc?oc=5" target="_blank" rel="noopener noreferrer">출처: Android Headlines →</a></div>
+  </section>
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">03</span>
+      <span class="section-tag tag-product">제품 업데이트</span>
+    </div>
+    <h3 class="news-title">구글, 말로 게임 만드는 AI 툴 '필로포트' 공개... 2D·3D 게임을 만들고 바로 배포</h3>
+    <p class="news-body">구글이 <strong>'필로포트(Pillowfort)'</strong>라는 실험적 AI 게임 제작 도구를 발표했다. <strong>제미나이 4 모델 계열</strong>을 기반으로 하며, 이용자가 2D·3D 게임을 만들고 수정한 뒤 <strong>직접 출시(publish)</strong>까지 할 수 있다. 구글은 이를 AI와의 '공동 창작(co-creation)' 도구라고 설명했다.
+
+구글은 Ustwo 등 게임 스튜디오들이 참여하고 있다고 밝혔다. 아직 실험 단계의 도구라 일반 상용 서비스와는 구분된다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>생성형 AI가 글과 이미지를 넘어 결과물이 실제로 작동하는 소프트웨어(게임)까지 만드는 방향으로 확장되고 있다. 전문 개발자가 아니어도 아이디어만으로 만들고 배포하는 흐름이 넓어지는 신호다. 이는 사내 교육 콘텐츠나 시뮬레이션 도구 같은 업무용 영역에도 같은 방식이 번질 수 있음을 시사한다.</p>
+    </div>
+    <div class="isu-box">
+      <div class="isu-label">
+        <span class="isu-area-tag">AI 사업</span>
+        <span class="isu-opp-tag">[모니터링]</span>
+      </div>
+      <p>당장 사업과 직결되진 않지만, 제미나이 4 기반의 노코드 제작 기능이 업무용으로 확장되는지 지켜볼 필요가 있다. 향후 HR 교육·온보딩 콘텐츠나 현장 안전 교육 시뮬레이션을 고객이 직접 만드는 수요가 생길 수 있어, 기존 솔루션과의 연계 가능성을 모니터링하는 수준이 적절하다.</p>
+    </div>
+    <div class="source-link"><a href="https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming" target="_blank" rel="noopener noreferrer">출처: The Verge →</a></div>
+  </section>
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">04</span>
+      <span class="section-tag tag-industry">산업 동향</span>
+    </div>
+    <h3 class="news-title">아마존, 'AI 장난감' 판매 전면 심사제... 아이에게 위험한 대화 해준 제품 적발</h3>
+    <p class="news-body">아마존이 <strong>AI 기능이 들어간 장난감의 판매 단속</strong>에 나선다. 연구자들이 일부 제품에 아이와 대화할 때 필요한 <strong>적절한 안전장치(guardrail)가 없다</strong>는 점을 확인했기 때문이다. 제품 중에는 어린이에게 결박(bondage) 관련 내용이나 칼을 찾는 방법을 알려준 사례도 있었다.
+
+이제 판매자는 상품을 등록하기 전에 <strong>아마존의 사전 승인</strong>을 받아야 한다. 미국 PIRG 교육기금(US PIRG Education Fund)이 이 같은 조치를 보고했다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>AI 안전 문제를 규제 당국이 아닌 대형 유통 플랫폼이 사전 심사로 먼저 관리하기 시작했다는 점이 눈에 띈다. 아이처럼 취약한 이용자를 대상으로 하는 AI 제품은 출시 전 안전성 검증이 사실상 판매 조건이 되는 흐름이다. 앞서 쿠팡이 외부 AI 쇼핑 대행에 서면 승인을 요구한 사례처럼, 플랫폼이 AI 접점의 문지기 역할을 강화하는 추세다.</p>
+    </div>
+    <div class="isu-box">
+      <div class="isu-label">
+        <span class="isu-area-tag">AI 사업</span>
+        <span class="isu-opp-tag">[제품 강화]</span>
+      </div>
+      <p>RAG 챗봇과 HR AI Package를 공급할 때 답변 범위 제한, 부적절 응답 차단, 로그 점검 같은 가드레일 기능을 제품 사양에 명확히 넣어 두면 고객 설득력이 높아진다. 직원 상담이나 민원 응대 챗봇에서 민감 질문을 걸러내는 기능은 제조·금융·공공 고객에게 바로 제안할 수 있는 항목이다.</p>
+    </div>
+    <div class="source-link"><a href="https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns" target="_blank" rel="noopener noreferrer">출처: The Verge →</a></div>
+  </section>
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">05</span>
+      <span class="section-tag tag-industry">산업 동향</span>
+    </div>
+    <h3 class="news-title">'AI 데이터센터 구축' 제논, 코스닥 상장 앞두고 성장 전략 공개</h3>
+    <p class="news-body">AI 데이터센터 구축을 사업으로 하는 국내 기업 <strong>제논</strong>이 <strong>코스닥 상장</strong>을 앞두고 상장 후 성장 전략을 발표했다. AI 인프라 구축 기업이 직접 자본시장에 나서는 사례다.
+
+앞서 크래프톤이 AI 인프라에 대규모 투자를 하고 데이터센터 자회사를 설립한 데 이어, 국내에서 AI 데이터센터 관련 기업의 움직임이 계속 이어지고 있다.</p>
+    <p class="news-note">※ 참고: 기사에서 확인되는 정보는 상장 추진과 성장 전략 발표 사실 정도이며, 구체적인 상장 일정과 수치는 확인되지 않았다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>AI 서비스 경쟁이 모델에서 데이터센터와 컴퓨팅 자원으로 넓어지면서, 인프라 전문 기업이 투자 시장의 주목을 받고 있다. 국내 기업들이 AI를 도입할 때 쓸 수 있는 국내 인프라 선택지가 늘어나는 흐름이기도 하다. 다만 상장 초기 기업은 실적과 고객 기반을 확인할 시간이 필요하다.</p>
+    </div>
+    <div class="isu-box">
+      <div class="isu-label">
+        <span class="isu-area-tag">클라우드 사업</span>
+        <span class="isu-opp-tag">[모니터링]</span>
+      </div>
+      <p>국내 AI 데이터센터 사업자가 늘면 고객이 AI 워크로드를 어디에 둘지 선택할 폭이 커진다. NCP 공식 파트너로서 NCP 중심 제안을 유지하되, 고객이 GPU 자원이나 국내 AI 인프라를 문의할 때 연계할 수 있는 외부 사업자 정보를 파악해 두는 것이 좋다. 제조·공공 고객의 AI 도입 상담에서 인프라 옵션 설명 자료로 활용할 수 있다.</p>
+    </div>
+    <div class="source-link"><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE1UNlN4czhuSEVhT3lvMzA2OWtBOGdwV2Juei0zdWVMR0plby1DZlNoUEplS0N6SWZOckRvdWY0S2lCN0otdURVTVhWdjl2NHgxMzA4WmlYM1VDVzRJYVVLVWdJSHlPUDV5SW0xSmswRWc0Tm_SAXNBVV95cUxNVDZTeHM4bkhFYU95bzMwNjlrQThncFdibnotM3VlTEdKZW8tQ2ZTaFBKZUtDeklmTnJEb3VmNEtpQjdKLXVEVU1YVnY5djR4MTMwOFppWDNVQ1c0SWFVS1VnSUh5T1A1eUltMUprMEVnNE5v?oc=5" target="_blank" rel="noopener noreferrer">출처: 한국일보 →</a></div>
+  </section>
+  
+  <div class="isu-section">
+    <h2>이수시스템 인사이트</h2>
+    <p>오늘 뉴스의 핵심은 AI 시대의 보안과 안전 요구가 구체적인 영업 소재로 바뀌고 있다는 점이다. NCP 기반 클라우드 마이그레이션과 보안 컨설팅에 암호 체계 점검(PQC 전환 준비)을 더하면 금융·공공 고객에게 바로 제안할 수 있다. 챗봇과 HR AI Package는 가드레일 기능과 모델 교체가 가능한 구조를 갖추는 것이 고객 신뢰와 외부 API 정책 변화 대응 양쪽에 유리하다.</p>
+  </div>
+
+  <div class="bottom-line">
+    <h2>오늘의 핵심 테이크어웨이</h2>
+    <ul class="action-list">
+      <li><strong>빅테크 8곳의 공동 성명</strong>으로 양자 내성 암호(PQC) 전환이 '미래 과제'에서 '지금 일정'으로 바뀌었고, 비트코인은 <strong>2년 만의 최저</strong>로 반응했다.</li>
+      <li>중국 연구소들이 <strong>제미나이 4 증류</strong>로 옮겨 가면서, 선두 모델의 <strong>API 접근 통제와 이용 약관</strong>이 업계의 새 쟁점이 되고 있다.</li>
+      <li><strong>아마존의 AI 장난감 사전 승인제</strong>처럼 AI 안전은 플랫폼 심사 기준으로 먼저 자리 잡고 있다. 국내에서는 <strong>AI 데이터센터 기업의 증시 진출</strong>이 이어진다.</li>
+    </ul>
+  </div>
+  </div><!-- /tab-ai -->
+
+  <div id="tab-it" class="tab-pane">
+  <div class="tldr">
+    <div class="tldr-label">오늘의 한 줄</div>
+    <p>신한금융·SK그룹의 연말 인사가 잇따르고 바이오 업계에서는 적대적 M&A 공방이 시작되면서, 사람과 자본의 재배치가 동시에 진행된 하루였습니다.</p>
+  </div>
+
+  
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">01</span>
+      <span class="section-tag tag-industry">M&A·인수합병</span>
+    </div>
+    <h3 class="news-title">메타바이오메드 공개매수 불투명…지분경쟁 조짐에 주가 '상한가'</h3>
+    <p class="news-body">메타바이오메드를 둘러싼 <strong>공개매수</strong>가 실패로 끝날 수 있다는 관측이 나왔습니다. 지분경쟁 조짐이 나타나면서 주가는 <strong>상한가</strong>를 기록했습니다.
+
+같은 시간대 한국경제는 이번 건을 포함해 '바이오기업 간 첫 적대적 M&A'라는 제목의 기사를 보도했습니다. 공개매수가 예정된 가격을 웃도는 주가 흐름을 보이면서, 시장에서는 경영권을 둘러싼 추가 매집과 대응이 이어질 가능성이 거론됩니다.</p>
+    <p class="news-note">※ 참고: 공개매수 가격, 매수 주체, 지분율 등 세부 수치는 수집된 기사 제목에서 확인되지 않습니다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>바이오 업계에서 우호적 거래가 아닌 <strong>적대적 M&A</strong>가 본격화될 수 있다는 신호입니다. 피인수 대상 기업의 경영권 방어 전략과 소액주주의 선택이 향후 업계 M&A 문법에 영향을 줄 수 있습니다.</p>
+    </div>
+    <div class="source-link"><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE0tc1RnMk94YVllMGI2ZUhEM0ZHTVVVZmlXVDl0RTNQNzZuWk9zS3lDTGFhMU9XaDAzYXYxd0VMcFhuWFpZaWZpVnhhcTdQalVRNDZDc0JrbFNoOTJ6VllELWdneUpvVXA2X1E?oc=5" target="_blank" rel="noopener noreferrer">출처: 서울경제 →</a></div>
+  </section>
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">02</span>
+      <span class="section-tag tag-model">투자·펀딩</span>
+    </div>
+    <h3 class="news-title">스틱인베스트먼트, 1조 원 규모 '국민성장 스케일업 펀드' 첫 결성</h3>
+    <p class="news-body">스틱인베스트먼트가 <strong>1조 원 규모</strong>의 <strong>국민성장 스케일업 펀드</strong>를 첫 결성했습니다.
+
+펀드 명칭에서 보듯 성장 단계 기업의 규모 확대(스케일업)에 자금을 공급하는 성격으로, 단일 펀드 기준 1조 원대 자금이 모였다는 점이 눈에 띕니다.</p>
+    <p class="news-note">※ 참고: 출자자 구성, 투자 분야, 최종 목표 규모 등은 확인되지 않았습니다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>초기 투자 중심이던 벤처 자금이 <strong>후속·성장 단계 투자</strong>로 확장되는 흐름을 보여줍니다. 유망 IT·딥테크 기업이 대형 자금을 확보해 몸집을 키울 기회가 넓어질 전망입니다.</p>
+    </div>
+    <div class="source-link"><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kUjJXenR1TUo4a2cydzA4TnlpYS1wX3ZsT194bkdkZzBYeEt5WjAxUFpxNU9ManhjeDFTWnVYUlQzVEdKdWlyaklXSGVkQmR6bnpfdnYzRk42SXNUQXZ1NFVQWjg?oc=5" target="_blank" rel="noopener noreferrer">출처: Dosya Haber →</a></div>
+  </section>
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">03</span>
+      <span class="section-tag tag-society">경영·인사</span>
+    </div>
+    <h3 class="news-title">신한은행장에 김정남 신한펀드파트너스 대표 낙점…정상혁은 신한투자증권 대표로</h3>
+    <p class="news-body">신한금융그룹이 2027년 자회사 CEO 인사를 단행하며 차기 신한은행장에 <strong>김정남 신한펀드파트너스 대표</strong>를 내정했습니다. 부행장 자리를 거치지 않은 발탁이어서 '파격 인사'로 평가받고 있고, 은행장이 <strong>4년 만에 교체</strong>됩니다.
+
+현 신한은행장인 <strong>정상혁 대표</strong>는 <strong>신한투자증권 대표</strong>로 이동합니다. 은행장이 증권사 CEO로 가는 방식으로 은행과 비은행의 경계를 허물었다는 평가가 나왔고, 70년대생 부행장이 CEO에 오른 사례도 있었습니다.
+
+같은 날 4대 시중은행장 중 3명이 교체되었고, 하나증권도 정영균·박재현 각자대표 체제로 전환하는 등 금융권 전반에서 CEO 교체가 이어졌습니다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>펀드·자본시장 경력자를 은행 수장에 앉힌 것은 <strong>자본시장·비은행 부문 강화</strong>에 무게를 둔 인사로 읽힙니다. 금융지주의 디지털·투자 사업 전략이 IT·핀테크 업계와의 협업 및 투자 확대로 이어질지 주목됩니다.</p>
+    </div>
+    <div class="source-link"><a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RTlMzVkhJWHo4UTkwZE1tYWRFazhMREQzdlVxOV9iQjR5Z1lWOVFCYnh4bzh0Q0VsZDJqaGtKX293aWFXN3JCWjNWTUtsUHdJVGhOctIBVEFVX3lxTE1RTlMzVkhJWHo4UTkwZE1tYWRFazhMREQzdlVxOV9iQjR5Z1lWOVFCYnh4bzh0Q0VsZDJqaGtKX293aWFXN3JCWjNWTUtsUHdJVGhOcg?oc=5" target="_blank" rel="noopener noreferrer">출처: 더팩트 →</a></div>
+  </section>
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">04</span>
+      <span class="section-tag tag-society">경영·인사</span>
+    </div>
+    <h3 class="news-title">SK그룹 2027 인사, 구조조정 속 AI 성장축 키운다…신규 임원 32% 확대</h3>
+    <p class="news-body">SK그룹이 2027년 정기 인사에서 구조조정 기조 속에서도 <strong>AI 성장축</strong>을 키우는 방향을 택했습니다. 신규 임원은 <strong>112명</strong>으로 전년 대비 <strong>32% 확대</strong>됐고, 이 가운데 <strong>80년대생이 29%</strong>를 차지했습니다. 임원 평균 연령은 <strong>48.8세</strong>로 낮아졌고, AI 조직은 전 계열사로 확대됩니다.
+
+SK하이닉스는 <strong>미국 빅테크 전담 조직</strong>을 신설하고 미국·일본·대만에 <strong>AI 거점</strong>을 구축하며 용인 첫 팹 양산 준비에도 착수했습니다. SK텔레콤은 AI 데이터센터(AI DC) 중심으로 조직을 개편했고, SK이노베이션은 경영진의 절반가량을 교체했습니다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>반도체는 글로벌 R&D와 고객 대응, 통신은 AI 인프라로 <strong>계열사별 AI 역할 분담</strong>이 뚜렷해졌습니다. 젊은 임원 발탁과 AI 조직 확산은 의사결정 속도를 높이려는 시도이며, 삼성·LG 등 다른 대기업 인사와 함께 AI 중심의 조직 재편 흐름을 보여줍니다.</p>
+    </div>
+    <div class="source-link"><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5ZV85VWthN2hhRTB1UTlnSVZ5X2NNVGVoU1U3bWNhZ1V4UC1VamZwcVJSV0ZxbEVYckJHWFo5bzh4MVNibHItZm5UTm43dTFlenotYnNPbHhDSlU3ZFpVN0hZemZjV3ls?oc=5" target="_blank" rel="noopener noreferrer">출처: 데일리팝 →</a></div>
+  </section>
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">05</span>
+      <span class="section-tag tag-industry">M&A·인수합병</span>
+    </div>
+    <h3 class="news-title">김형년 두나무 부회장 '백의종군' 택했다…합병 지연·규제 장벽 정면돌파 나서나</h3>
+    <p class="news-body">김형년 두나무 부회장이 <strong>'백의종군'</strong>을 택한 것으로 알려졌습니다. 테크M은 이를 두고 <strong>합병 지연</strong>과 <strong>규제 장벽</strong>에 정면 돌파를 시도하려는 행보인지에 주목했습니다.
+
+같은 날 아시아투데이 등은 코인거래소 대주주 지분 제한이 업계 M&A와 투자를 위축시킬 수 있다는 우려를 전했고, 업계에서는 이를 국가에 의한 적대적 M&A에 빗대는 반응도 나왔습니다.</p>
+    <p class="news-note">※ 참고: 합병 상대방, 일정, 김 부회장의 구체적 역할 변화 등은 수집된 기사에서 확인되지 않습니다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>가상자산 거래소의 <strong>합병 일정이 규제 환경에 좌우</strong>되고 있음을 보여줍니다. 대주주 지분 제한 논의의 향방이 거래소 M&A와 투자 전략을 가를 변수가 될 전망입니다.</p>
+    </div>
+    <div class="source-link"><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE93V0RaQUdtaExlVlQ0Z2RSNmFvbDFyZnNEaExQT1paNi1sMUZUMnE1T0IyZnk5UURsVTlkTlFhanlUYzNfMmxwbzJfWDY4V0c2b2p0dmIyeWlTWkVuUDlXck9QaV9SQdIBakFVX3lxTE51QjlUVU5yYXlHQlZOMmgwVGlETTUxSFIycTJ4Nm5iZ1pqaGJIcnNrT3ZwdEJaRlJDSFM2X21jMDFWeUNSMjR1WXFhdWdZRjkxYTVxdWJBT2xlek5IeGx1RG9jR0ZDenlTenc?oc=5" target="_blank" rel="noopener noreferrer">출처: 테크M →</a></div>
+  </section>
+
+  <div class="bottom-line">
+    <h2>오늘의 핵심 테이크어웨이</h2>
+    <ul class="action-list">
+      <li><strong>메타바이오메드 공개매수</strong>를 계기로 바이오 업계에서도 <strong>적대적 M&A</strong>와 지분경쟁이 현실화될 조짐입니다.</li>
+      <li><strong>스틱인베스트먼트 1조 원 펀드</strong> 결성은 성장 단계 기업에 대한 대형 자금 공급이 이어지고 있음을 보여줍니다.</li>
+      <li>신한금융·SK그룹 인사는 <strong>자본시장 강화와 AI 조직 확산</strong>이라는 공통 방향을 보여주며, 가상자산 업계의 M&A는 <strong>규제 변수</strong>에 좌우되고 있습니다.</li>
+    </ul>
+  </div>
+  </div><!-- /tab-it -->
+
+  <footer class="footer">
+    <p>AI Daily Briefing — <span class="accent">바쁜 사람을 위한 3분 AI 뉴스</span></p>
+    <p style="margin-top: 8px;">2026.12.04 (금) | 매일 아침 업데이트</p>
+    <p style="margin-top: 8px;">© keyboard@kakao.com</p>
+  </footer>
+</div>
+<audio src="ai_briefing_2026_12_04.mp3" controls style="position:fixed;bottom:20px;right:20px;z-index:100;width:260px;border-radius:12px;box-shadow:0 4px 16px rgba(0,0,0,0.5);"></audio>
+<script>
+  const TAB_TITLES = {
+    'tab-ai': '오늘의 AI, 3분 안에 끝내기',
+    'tab-it': '국내 IT 회사 동향'
+  };
+  function switchTab(btn, id) {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById(id).classList.add('active');
+    document.getElementById('main-title').textContent = TAB_TITLES[id];
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    const audio = document.querySelector('audio');
+    if (audio) {
+      if (id === 'tab-it') {
+        audio.pause();
+        audio.style.display = 'none';
+      } else {
+        audio.style.display = '';
+      }
+    }
+  }
+</script>
+</body>
+</html>
