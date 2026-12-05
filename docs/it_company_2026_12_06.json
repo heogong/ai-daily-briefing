@@ -1,0 +1,61 @@
+{
+  "date": "2026.12.06 (일)",
+  "one_liner": "삼성전자의 20조 원대 데이터센터 냉각기업 인수설이 불거지며 AI 인프라가 국내 M&A와 투자의 중심축으로 부상했다.",
+  "news": [
+    {
+      "number": 1,
+      "category": "M&A·인수합병",
+      "title": "삼성전자, 美 데이터센터 냉각기업 모덱서스 현금 인수 막바지 협상…'20조 인수설'에 주가 64% 폭등",
+      "body": "**삼성전자**가 미국 데이터센터 냉각 전문기업 **모덱서스(Modine 계열 냉각 사업 포함 여부는 미확인)**를 **현금으로 인수**하기 위해 막바지 협상을 벌이고 있다는 보도가 나왔다. 12월 5일 저녁 위런치가 협상 막바지 단계를 전했다.\n\n인수 규모는 약 **20조 원**으로 거론된다. 콕스뉴스는 이 금액이 **하만 인수의 2배**에 해당하며 성사되면 삼성의 **역대 최대 빅딜**이 된다고 전했다. 인수설이 나오자 해당 미국 냉각기업의 **주가는 64% 폭등**했다.",
+      "note": "인수 금액과 협상 단계는 언론 보도 기준이며 삼성전자의 공식 발표는 확인되지 않았다.",
+      "insight": "AI 데이터센터의 발열 관리가 핵심 병목으로 떠오르면서, 반도체·가전 중심의 삼성이 **데이터센터 냉각 인프라**로 사업 영역을 넓히려는 움직임으로 읽힌다. 전날 다뤄진 이재용 회장의 계열사 M&A 수요 취합과 맞물려, 삼성의 대형 M&A 재개 신호로 해석된다. 성사되면 국내 대기업의 AI 인프라 밸류체인 확보 경쟁이 한층 빨라질 전망이다.",
+      "source": "위런치 / 콕스뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBldWstWnJCanhLQ1dGQUVTaUJHcTI1ZDd1OWVac0VONVNLdWRxVEVxZUM5NWxzdFhmUnU5RWF5a0pDb3BUVE15WTBMUlduOHlQRkwtTU5PRXdITC1oUDZFS3p1b2k?oc=5"
+    },
+    {
+      "number": 2,
+      "category": "M&A·인수합병",
+      "title": "맘스터치·케이조선·BKR, 올해 '빅 딜' 해 넘기나…연내 클로징 변수",
+      "body": "매일경제 마켓은 12월 5일 M&A복덕방 코너에서 **맘스터치**, **케이조선**, **BKR** 등 올해 마무리가 예상됐던 대형 딜이 **해를 넘길 가능성**을 짚었다.\n\n세 건 모두 올해 시장의 주요 M&A로 꼽혀 왔으며, 연말을 앞두고 **연내 클로징 여부**가 시장의 관심사로 떠올랐다.",
+      "note": "제목과 요약만 확인되어 각 딜의 거래 금액과 지연 사유는 확인되지 않았다.",
+      "insight": "대형 딜의 연내 클로징이 불투명하다는 점은 금리와 가격 눈높이, 매각 구조 등 거래 환경의 불확실성이 여전하다는 신호다. IT 업계도 연말 M&A 일정과 내년 초 딜 재개 시점을 가늠할 때 참고할 만한 지표다.",
+      "source": "매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rVllQODc5R1l4MDVHM1V5QXBOYTFvUndrYXdnVThxSzBiM0YwRVF5emRmN2I1UHJsVGV2bUJyRXd4SE5BdDFTWXRiTjdNSDV2TWc?oc=5"
+    },
+    {
+      "number": 3,
+      "category": "투자·펀딩",
+      "title": "강남권 뚫은 '직영 집수리' 스타트업에 VC 베팅…'AI가 끝까지 대체 못 할 시장'",
+      "body": "강남권에서 **직영 방식의 집수리 서비스**를 운영하는 스타트업이 **벤처캐피털(VC)의 투자**를 받았다고 머니투데이가 12월 6일 보도했다.\n\n기사는 이 시장을 'AI가 끝까지 대체 못 할 시장'으로 평가하는 투자 업계의 시각을 전했다. 플랫폼 중개가 아닌 **직영 모델**로 강남권 시장에 진입했다는 점이 특징이다.",
+      "note": "투자 금액, 투자 라운드, 참여 VC는 제목과 요약만으로는 확인되지 않았다.",
+      "insight": "AI 확산 국면에서 VC의 관심이 소프트웨어 중심에서 **오프라인 현장 서비스**로 일부 옮겨가고 있음을 보여준다. 중개 플랫폼 대신 직영으로 품질을 통제하는 모델이 투자 매력을 얻는다는 점도 눈여겨볼 만하다.",
+      "source": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zQl93cWJwWVc2UWZiUVByRXdaMndyNkpHSUNWTW1TQ2huVXZCX0J3X04wM2ZOSVVoczU5bEpRZU56d2VXaVFwdGFCN01EbFZhWWxhVzUtcjZ1RG9KNEVtTnJEZ3JUV05VQ2fSAW9BVV95cUxNUDlBVmhZcllFN1ZWaXRHTmxORElJY2RRal9mUnhLTllidzZIbmNiX2pWelhEQklDUUtlT3lVNWlDRWhzWWNPbjNyLXluNlhJOE5WZEMtejJ2Wk16SnFzR0syTE92OGtJdzJra2l4VzQ?oc=5"
+    },
+    {
+      "number": 4,
+      "category": "투자·펀딩",
+      "title": "DK센텔리안, 구다이글로벌에 '간접 베팅'…투자 포트폴리오 다변화",
+      "body": "**DK센텔리안**이 **구다이글로벌**에 **간접 투자** 방식으로 참여하며 **투자 포트폴리오 다변화**에 나섰다. 12월 5일 네이버 블로그의 'DK센텔리안 점프업' 시리즈에서 다뤄졌다.\n\n직접 지분 인수가 아니라 간접 투자 구조를 택했다는 점이 핵심이다.",
+      "note": "투자 금액과 구체적 지분 구조는 제목과 요약만으로는 확인되지 않았다.",
+      "insight": "직접 인수 대신 **간접 투자**로 지분 리스크를 낮추면서 새로운 사업 영역에 노출을 늘리는 방식이다. 중견·중소 상장사가 본업 외 성장 동력을 확보하는 한 방법으로 볼 수 있다.",
+      "source": "네이버 블로그",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd1JvNWVXeTdiZjR3Vks5dmZ5RjdQWmkxeDJqRDNPaGpScFFaTm4yb2JHdmJ0RnFNTk9FNTJ0enRXVHQyU3NXMVNhc2hhanNhc3JNYVRZS2JUNTdsUzIxX2RTdVNGWHR2XzZ6M1plelAwS05FRTgzWDhTdzJaRC0xTndyeW42NHJhMllQMHFTQQ?oc=5"
+    },
+    {
+      "number": 5,
+      "category": "시장 동향",
+      "title": "[데이터센터 REPORT ⑤] 데이터센터로 돈 버는 기업들…디지털 인프라의 새로운 지배자",
+      "body": "기후정책 매체 클라이메이트폴은 12월 5일 데이터센터 기획 시리즈 다섯 번째 편에서 **데이터센터로 수익을 내는 기업들**을 조명했다.\n\n기사는 이들 기업을 **디지털 인프라의 새로운 지배자**로 규정하며, 데이터센터가 새로운 수익원이자 산업 지배력의 원천이 되고 있다는 점을 짚었다.",
+      "note": "제목과 요약만 확인되어 구체적인 기업명과 수치는 확인되지 않았다.",
+      "insight": "삼성전자의 냉각기업 인수설처럼 데이터센터 관련 딜이 부각되는 시점에서, 데이터센터가 **전력·냉각·운영을 아우르는 수익 사업**으로 자리 잡고 있음을 보여주는 흐름이다. 향후 국내 기업의 투자와 M&A 방향을 가늠하는 배경이 된다.",
+      "source": "climatepol.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NZVRia04xSXFZWlZlcU5WbktGSVU5SVZQOGVtSDgxc1NXZTFVeXVxQlVxQ3J3OV9ibzdMeUhHR05kbHZYXzZCUF8weU5zREg5QXZaLVZDWW1lZnIyQ3cxV0JHcHZ6dEJ2S2pOSA?oc=5"
+    }
+  ],
+  "takeaways": [
+    "**삼성전자의 20조 원대 모덱서스 인수 협상**이 막바지에 이르렀다는 보도가 나왔다. 성사되면 하만의 2배 규모로 삼성 역대 최대 M&A가 된다.",
+    "AI 데이터센터의 **냉각·인프라 영역**이 M&A와 투자의 새 격전지로 떠오르고 있다.",
+    "맘스터치·케이조선·BKR 등 **연내 클로징이 불투명한 대형 딜**과, AI가 대체하기 어려운 **오프라인 서비스 투자**가 연말 투자 시장의 두 흐름이다."
+  ]
+}
