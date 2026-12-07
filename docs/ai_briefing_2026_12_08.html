@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Daily Briefing — 2026.12.08 (화)</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:title" content="AI Daily Briefing — 2026.12.08 (화)">
+<meta property="og:description" content="바쁜 사람을 위한 3분 AI 뉴스">
+<meta property="og:image" content="og-image.png">
+<meta property="og:type" content="article">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Playfair+Display:wght@700;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0a0a0f;
+    --surface: #12121a;
+    --surface-2: #1a1a26;
+    --accent: #00e5a0;
+    --accent-dim: rgba(0,229,160,0.12);
+    --accent-glow: rgba(0,229,160,0.25);
+    --text: #e8e8ed;
+    --text-dim: #8888a0;
+    --text-muted: #555568;
+    --orange: #ff8844;
+    --blue: #4488ff;
+    --pink: #ff4488;
+    --yellow: #ffcc00;
+    --border: rgba(255,255,255,0.06);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Noto Sans KR', sans-serif;
+    font-weight: 400;
+    line-height: 1.75;
+    min-height: 100vh;
+    padding-bottom: 0;
+  }
+  .container { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+  .header {
+    padding: 60px 0 40px;
+    border-bottom: 1px solid var(--border);
+    position: relative;
+    overflow: hidden;
+  }
+  .header::before {
+    content: '';
+    position: absolute;
+    top: -100px; right: -100px;
+    width: 300px; height: 300px;
+    background: radial-gradient(circle, var(--accent-glow) 0%, transparent 70%);
+    pointer-events: none;
+    animation: pulse 4s ease-in-out infinite;
+  }
+  @keyframes pulse { 0%, 100% { opacity: 0.3; } 50% { opacity: 0.6; } }
+  .header-top { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
+  .logo-mark {
+    width: 36px; height: 36px;
+    background: var(--accent);
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 500; font-size: 14px; color: var(--bg);
+  }
+  .brand-name {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px; font-weight: 500;
+    color: var(--text-dim);
+    letter-spacing: 2px; text-transform: uppercase;
+  }
+  .header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px; font-weight: 900; line-height: 1.15;
+    margin-bottom: 12px;
+    background: linear-gradient(135deg, var(--text) 0%, var(--accent) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .date-line {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px; color: var(--text-muted);
+    display: flex; align-items: center; gap: 12px;
+  }
+  .date-line .dot {
+    width: 6px; height: 6px;
+    background: var(--accent); border-radius: 50%;
+    animation: blink 2s ease-in-out infinite;
+  }
+  @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+  .tldr { padding: 32px 0; border-bottom: 1px solid var(--border); }
+  .tldr-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px; color: var(--accent);
+    letter-spacing: 3px; text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+  .tldr p { font-size: 17px; font-weight: 500; line-height: 1.8; }
+  .section { padding: 40px 0; border-bottom: 1px solid var(--border); }
+  .section:last-child { border-bottom: none; }
+  .section-header { display: flex; align-items: center; gap: 12px; margin-bottom: 28px; }
+  .section-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px; font-weight: 900; color: var(--accent); line-height: 1;
+  }
+  .section-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px; letter-spacing: 2px; text-transform: uppercase;
+    padding: 4px 10px; border-radius: 4px; font-weight: 500;
+  }
+  .tag-model { background: rgba(68,136,255,0.15); color: var(--blue); }
+  .tag-product { background: rgba(0,229,160,0.12); color: var(--accent); }
+  .tag-society { background: rgba(255,68,136,0.15); color: var(--pink); }
+  .tag-industry { background: rgba(255,136,68,0.15); color: var(--orange); }
+  .tag-insight { background: rgba(255,204,0,0.15); color: var(--yellow); }
+  .news-title { font-size: 22px; font-weight: 700; line-height: 1.4; margin-bottom: 16px; }
+  .news-body {
+    font-size: 15px; line-height: 1.85; margin-bottom: 16px; font-weight: 300;
+    overflow-wrap: break-word; word-break: break-word;
+  }
+  .news-body strong { color: var(--accent); font-weight: 500; }
+  .news-note {
+    font-size: 12.5px; line-height: 1.7; color: var(--text-dim);
+    margin: -6px 0 16px; font-weight: 300;
+  }
+  .insight-box {
+    background: var(--surface-2);
+    border-left: 3px solid var(--accent);
+    padding: 16px 20px; border-radius: 0 8px 8px 0; margin-top: 16px;
+  }
+  .insight-box .label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px; color: var(--accent);
+    letter-spacing: 2px; text-transform: uppercase; margin-bottom: 8px;
+  }
+  .insight-box p { font-size: 14px; line-height: 1.75; font-weight: 400; }
+  .isu-box {
+    background: rgba(255,136,68,0.08);
+    border-left: 3px solid var(--orange);
+    padding: 10px 14px; border-radius: 0 6px 6px 0; margin-top: 12px;
+  }
+  .isu-box .isu-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px; color: var(--orange);
+    letter-spacing: 2px; text-transform: uppercase; margin-bottom: 6px;
+  }
+  .isu-area-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px; padding: 2px 8px; border-radius: 3px;
+    background: rgba(255,136,68,0.15); color: var(--orange);
+    margin-right: 6px;
+  }
+  .isu-opp-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px; padding: 2px 8px; border-radius: 3px;
+    background: rgba(255,204,0,0.15); color: var(--yellow);
+  }
+  .source-link { margin-top: 10px; text-align: right; }
+  .source-link a { font-size: 12px; color: var(--text-muted); text-decoration: none; }
+  .source-link a:hover { color: var(--text-dim); }
+  .isu-section {
+    padding: 40px 0; border-top: 2px solid var(--orange); margin-top: 20px;
+  }
+  .isu-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px; font-weight: 700; margin-bottom: 16px; color: var(--orange);
+  }
+  .isu-section p { font-size: 15px; line-height: 1.85; font-weight: 300; }
+  .bottom-line {
+    padding: 40px 0; border-top: 2px solid var(--accent); margin-top: 20px;
+  }
+  .bottom-line h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px; font-weight: 700; margin-bottom: 20px; color: var(--accent);
+  }
+  .bottom-line p { font-size: 15px; line-height: 1.85; font-weight: 300; margin-bottom: 12px; }
+  .action-list { list-style: none; margin-top: 20px; }
+  .action-list li {
+    position: relative; padding: 10px 0 10px 24px;
+    font-size: 14px; font-weight: 400; line-height: 1.7;
+  }
+  .action-list li::before {
+    content: '→'; position: absolute; left: 0;
+    color: var(--accent); font-family: 'JetBrains Mono', monospace; font-weight: 500;
+  }
+  .action-list li strong { color: var(--accent); font-weight: 500; }
+  .footer {
+    padding: 40px 0; text-align: center;
+    color: var(--text-muted); font-size: 12px;
+    font-family: 'JetBrains Mono', monospace;
+    border-top: 1px solid var(--border);
+  }
+  .footer .accent { color: var(--accent); }
+  .tab-nav {
+    display: flex;
+    gap: 0;
+    border-bottom: 2px solid var(--border);
+    margin-top: 8px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--bg);
+  }
+  .tab-btn {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase;
+    padding: 16px 20px;
+    background: none; border: none;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -2px;
+    color: var(--text-muted);
+    cursor: pointer;
+    transition: color 0.2s, border-color 0.2s;
+    white-space: nowrap;
+  }
+  .tab-btn.active { color: var(--accent); border-bottom-color: var(--accent); }
+  .tab-btn:hover:not(.active) { color: var(--text-dim); }
+  .tab-pane { display: none; }
+  .tab-pane.active { display: block; }
+  .tab-empty {
+    padding: 80px 0; text-align: center;
+    color: var(--text-muted);
+    font-family: 'JetBrains Mono', monospace; font-size: 13px;
+  }
+  .tab-empty .empty-icon { font-size: 36px; margin-bottom: 16px; opacity: 0.3; }
+  .tab-empty p { line-height: 2; }
+  .tab-empty .coming { color: var(--accent); }
+  @media (max-width: 600px) {
+    .header h1 { font-size: 30px; }
+    .news-title { font-size: 19px; }
+    .container { padding: 0 16px; }
+    .header { padding: 40px 0 30px; }
+    .tab-btn { font-size: 10px; padding: 14px 14px; letter-spacing: 1px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="header-top">
+      <div class="logo-mark">AI</div>
+      <span class="brand-name">Daily Briefing</span>
+    </div>
+    <h1 id="main-title">오늘의 AI, 3분 안에 끝내기</h1>
+    <div class="date-line">
+      <span class="dot"></span>
+      <span>2026.12.08 (화) — 바쁜 당신을 위한 AI 핵심 브리핑</span>
+    </div>
+  </header>
+
+  <nav class="tab-nav">
+    <button class="tab-btn active" onclick="switchTab(this,'tab-ai')">오늘의 AI 브리핑</button>
+    <button class="tab-btn" onclick="switchTab(this,'tab-it')">국내 IT 회사 동향</button>
+  </nav>
+
+  <div id="tab-ai" class="tab-pane active">
+  <div class="tldr">
+    <div class="tldr-label">오늘의 한 줄</div>
+    <p>AI 에이전트끼리 대화할 공통 규격이 만들어지는 동안, 구글은 AI 조직을 다시 짜고 미국 정보기관은 AI 연구에 제동을 걸었다.</p>
+  </div>
+
+  
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">01</span>
+      <span class="section-tag tag-industry">산업 동향</span>
+    </div>
+    <h3 class="news-title">엔비디아·MS·OpenAI·노션, 'AI 에이전트 공용어' 만든다... 서로 다른 AI끼리 스킬을 주고받는 시대</h3>
+    <p class="news-body">OpenAI, 엔비디아, 마이크로소프트, 노션이 서로 다른 플랫폼의 <strong>AI 에이전트를 연결하는 공동 이니셔티브</strong>를 12월 8일(현지 월요일) 발표했다. 앞서 블룸버그가 먼저 보도한 내용이다. 참여사들은 <strong>'Interoperable Context' 표준</strong>을 새로 만들거나 기존 것을 채택하겠다고 약속했다.
+
+이 표준이 적용되면 에이전트들이 <strong>스킬, 플러그인, 지침</strong>을 서로 다른 AI 에이전트 사이에서 공유할 수 있다. 한 서비스에서 가르친 업무 방식을 다른 서비스의 에이전트가 이어받을 수 있다는 뜻이다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>그동안 AI 에이전트는 서비스마다 따로 설정하고 가르쳐야 하는 '섬' 같은 존재였다. 칩, 클라우드, 모델, 업무툴을 대표하는 네 곳이 같은 규격을 지지하면 업계 표준으로 굳어질 가능성이 커진다. 직장인 입장에서는 AI를 바꿔도 내가 쌓아 둔 업무 설정을 그대로 가져갈 수 있어 <strong>특정 AI에 묶이는 부담이 줄어든다.</strong></p>
+    </div>
+    <div class="isu-box">
+      <div class="isu-label">
+        <span class="isu-area-tag">AI 사업</span>
+        <span class="isu-opp-tag">[제품 강화]</span>
+      </div>
+      <p>챗봇이나 HR AI Package 같은 자체 AI 기능을 외부 에이전트와 연결할 수 있는 규격이 생기는 셈이다. WORKUP의 휴가·급여 조회, 근태 확인 같은 기능을 표준 스킬 형태로 노출하면 고객사가 쓰는 협업툴 에이전트와 연동하는 시나리오를 제안할 수 있다. 지금은 규격 세부 내용과 참여 범위를 지켜보며 연동 가능한 기능부터 골라두는 단계다.</p>
+    </div>
+    <div class="source-link"><a href="https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect" target="_blank" rel="noopener noreferrer">출처: The Verge →</a></div>
+  </section>
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">02</span>
+      <span class="section-tag tag-industry">산업 동향</span>
+    </div>
+    <h3 class="news-title">세르게이 브린, 구글 AI로 복귀... 제미나이 리더십 개편에 '주 60시간' 드라이브</h3>
+    <p class="news-body">구글 공동 창업자 <strong>세르게이 브린이 구글 AI 조직에 다시 합류</strong>하면서 제미나이(Gemini) 리더십 개편이 이뤄졌다는 보도가 여러 매체에서 나왔다. 일부 매체는 브린이 복귀한 이유를 다루면서 <strong>'주 60시간 근무' 압박</strong>도 함께 언급했다.
+
+금융 매체들은 <strong>알파벳 주가가 고점 대비 여전히 29% 낮은 수준</strong>이라는 점을 짚었다. 제미나이 4 출시 이후 제품 반응은 좋지만, 시장은 아직 주가에 이를 충분히 반영하지 않았다는 시각이다.</p>
+    <p class="news-note">※ 참고: 개편의 구체적인 인사 내용은 제목 기준으로만 확인되며, 매체별 보도 범위가 다르다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>창업자가 직접 AI 조직으로 돌아왔다는 것은 구글이 AI 경쟁을 <strong>경영 최우선 과제</strong>로 다루고 있다는 신호다. 빅테크의 AI 경쟁이 제품 출시에서 조직·인력·근무 강도 같은 운영 방식 경쟁으로 넘어가고 있다. 사용자 입장에서는 제미나이 업데이트 속도가 더 빨라질 가능성이 있다.</p>
+    </div>
+    <div class="isu-box">
+      <div class="isu-label">
+        <span class="isu-area-tag">AI 사업</span>
+        <span class="isu-opp-tag">[모니터링]</span>
+      </div>
+      <p>기업용 챗봇과 HR AI에 외부 LLM을 붙이는 구조에서는 구글 모델의 업데이트 주기와 API 정책 변화가 곧바로 제품 로드맵에 영향을 준다. 특정 모델에 종속되지 않도록 여러 모델 중 선택할 수 있는 구조를 유지하고, 고객사 PoC 때 모델별 비교 자료를 준비해 두는 것이 현실적인 대응이다.</p>
+    </div>
+    <div class="source-link"><a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxONVUyTjJtTm5BNnNxc0d2d2ktUVVGMGVndmZFQjBWY1hjXzVidHp2NWd5RkpUUWVleEV0YloxeHFXS2F2ckFORGJYaFd3SW5IU29adTlqVGMzZDEyYUU4akJ4b1lGMFZDYkgxQndoRGxETU43SFR6LWhEQ0Q3MFFWcHBJUQ?oc=5" target="_blank" rel="noopener noreferrer">출처: Beinsure →</a></div>
+  </section>
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">03</span>
+      <span class="section-tag tag-product">제품 업데이트</span>
+    </div>
+    <h3 class="news-title">사이오닉에이아이 '오픈게이트웨이', 출시 첫 달 5조 토큰 처리... 고객 80%가 해외</h3>
+    <p class="news-body">국내 AI 스타트업 <strong>사이오닉에이아이의 오픈게이트웨이가 출시 첫 달에 5조 토큰을 처리</strong>했다. 고객의 <strong>약 80%가 해외 기업</strong>인 것으로 알려졌다.
+
+한국 AI 기업이 모델을 직접 만드는 대신 AI 서비스 운영 인프라 영역에서 첫 달 만에 해외 수요를 확인한 사례다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>국내 AI 기업의 성과가 자체 모델 경쟁이 아니라 <strong>AI를 실제로 굴리는 인프라·운영 서비스</strong>에서 나오고 있다. 출시 첫 달 5조 토큰과 해외 고객 80%라는 숫자는 한국발 AI 서비스도 처음부터 글로벌 시장을 겨냥할 수 있음을 보여준다. 기업들이 여러 AI 모델을 섞어 쓰는 경향이 강해지면서 이를 묶어 관리하는 서비스의 수요도 커지고 있다.</p>
+    </div>
+    <div class="isu-box">
+      <div class="isu-label">
+        <span class="isu-area-tag">AI 사업</span>
+        <span class="isu-opp-tag">[영업 기회]</span>
+      </div>
+      <p>기업용 AI 플랫폼 제안 시 국내 AI 인프라 스타트업과의 연계 가능성을 검토할 만하다. 고객사가 모델 비용과 사용량 관리를 고민할 때, 이수시스템이 구축·운영을 맡고 외부 서비스를 조합하는 방식으로 제안할 수 있다. 다만 오픈게이트웨이의 세부 기능과 가격 정책은 별도로 확인한 뒤 접근해야 한다.</p>
+    </div>
+    <div class="source-link"><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE91b2xJdV9raGlXQTdHeTdRemVHbm9jd1IwcnNNaWpLN1dYbEdPVjBxMUNkbFVYeklKNEFZVnBHdldRZnZaekh6ay11MlQwUS0xYU9WSXJTWmhjc1BFRG00ZWRWUUNEUkVT0gFsQVVfeXFMTzh4aFpaNnJTM1JUeFc3ajZKNFNLYXV1c0ZyRjZXams1WTVwb2hVTGdxWTZtLURSTzVLaEg3QWt2RUFTZlh6NUsyOVdtQVg2M29yVkZhTjBXdkxuRDZScWZTTWJvSXN4dER4dFp3?oc=5" target="_blank" rel="noopener noreferrer">출처: 스타트업엔(StartupN) →</a></div>
+  </section>
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">04</span>
+      <span class="section-tag tag-insight">글로벌 이슈</span>
+    </div>
+    <h3 class="news-title">NSA 요청에 구글·OpenAI·앤스로픽, 'AI 암호 연구' 일시 중단... 보안 인가 도입 검토까지</h3>
+    <p class="news-body">로이터 보도에 따르면 <strong>구글, OpenAI, 앤스로픽이 미국 NSA(국가안보국)의 요청으로 민감한 AI 암호 관련 연구를 중단</strong>했다. 이전에는 이들이 AI로 인터넷 암호 체계의 약점을 찾아냈다는 사실이 알려졌는데, 이번에는 <strong>연구 자체가 멈췄다</strong>는 점이 새롭다.
+
+NSA는 AI 암호 연구를 계속하는 사람들에게 <strong>보안 인가(clearance)를 요구하는 방안</strong>을 검토 중이다. 포천은 NSA가 AI 기업과 연구에 대한 통제를 강화하려 한다고 보도했다. 한편 AI 기업들은 이번 연구 제한이 적대 세력의 발견을 막지는 못할 것이라며 우려를 표했다.</p>
+    <p class="news-note">※ 참고: NSA 인가 방안은 검토 단계로 보도됐으며 확정된 제도는 아니다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>AI의 코드·암호 분석 능력이 국가 안보 사안으로 다뤄지기 시작했다. 앞으로 AI 연구가 <strong>정부 통제와 허가의 대상</strong>이 될 수 있다는 신호다. 연구를 막아도 다른 나라나 해커가 같은 약점을 찾을 수 있다는 점이 업계가 우려하는 지점이다. 기업 입장에서는 암호 체계 전환 일정을 앞당겨야 한다는 압박이 커진다.</p>
+    </div>
+    <div class="isu-box">
+      <div class="isu-label">
+        <span class="isu-area-tag">클라우드 사업</span>
+        <span class="isu-opp-tag">[모니터링]</span>
+      </div>
+      <p>NCP 기반 공공·금융 고객에게는 암호 체계 점검과 전환 계획이 새로운 문의 주제가 될 수 있다. 클라우드 마이그레이션과 보안 컨설팅 제안에서 사용 중인 암호 방식을 점검하는 항목을 추가하는 방안을 검토해 볼 만하다. 국내 규제나 지침 발표 여부를 함께 지켜볼 필요가 있다.</p>
+    </div>
+    <div class="source-link"><a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWkFkakx3cXhXZDRac1Job3dBcENvTVBKa1JRWC1MbFNhNndGX2dLR3RvTlhWZ3FxYlVSN1RHS05VZTR3WlFKYjEyZ29JaWVTZmlnTWdwZG5HbXFWcldFNnRLZUdSdzktTEVRSndTMFFGSjVXY1JSNjRBbWJZME5zTVZVR3pldGNscmVBQThJbnVWdlZpekpPamhCUXVPaUpjM0Y1cno2Q1k5OGJWcHF3WUZBTkRyUTI3M1N5dDIzVFljNzNwNXpGYg?oc=5" target="_blank" rel="noopener noreferrer">출처: marketscreener.com →</a></div>
+  </section>
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">05</span>
+      <span class="section-tag tag-model">모델 릴리스</span>
+    </div>
+    <h3 class="news-title">앤트그룹, 'Ling 3.2 Flash' 가중치 공개... '플래시'인데 용량은 575GB</h3>
+    <p class="news-body">중국 앤트그룹이 <strong>Ling 3.2 Flash 모델의 가중치(weights)를 공개</strong>했다. 이름은 가볍고 빠른 모델을 뜻하는 'Flash'지만, <strong>모델 파일 크기는 575GB</strong>에 달한다.
+
+가중치가 공개되면 기업이나 개발자가 모델을 내려받아 자체 서버에서 직접 돌릴 수 있다. 중국 기업들의 오픈 모델 공개가 계속 이어지고 있는 흐름이다.</p>
+    <p class="news-note">※ 참고: 모델 구조와 성능 수치는 제목 기준으로 확인되지 않아 별도 확인이 필요하다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>오픈 모델의 선택지가 계속 늘고 있지만 <strong>'가볍다'는 이름과 실제 운영 부담은 별개</strong>다. 575GB 모델을 돌리려면 상당한 GPU 서버가 필요하다. 개별 기업이 직접 호스팅할지, 클라우드 서비스로 쓸지에 대한 비용 계산이 모델 선택만큼 중요해졌다.</p>
+    </div>
+    <div class="isu-box">
+      <div class="isu-label">
+        <span class="isu-area-tag">AI 사업</span>
+        <span class="isu-opp-tag">[모니터링]</span>
+      </div>
+      <p>폐쇄망이나 온프레미스를 선호하는 제조·공공 고객은 오픈 모델 도입을 문의할 수 있다. 이때 575GB급 모델은 서버 투자 부담이 커 중견 고객사에게는 현실적이지 않을 수 있다. RAG 챗봇 제안 시 모델 크기별 필요 인프라와 비용을 비교한 자료를 준비해 두면 영업 대응에 도움이 된다.</p>
+    </div>
+    <div class="source-link"><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxOdXBVTEpXLVFWUjB1dGRZUnlzbGpFUUZYaFBqWVpteWFVa09jOVBUVzFGRVZmcXJFLVE3TklUdU1lSnZFX29QQTY1eDNGUU4wNUhaRlY2WW9vR19aMzVMeHBsUk84UnUzTVFHNHZ1b0tHV19PSU9adWpQY3BBNWFESzRPNXBVSmhRNXZMTWxR?oc=5" target="_blank" rel="noopener noreferrer">출처: Pasquale Pillitteri →</a></div>
+  </section>
+  
+  <div class="isu-section">
+    <h2>이수시스템 인사이트</h2>
+    <p>에이전트 연동 표준과 AI 인프라 서비스의 성장은 챗봇·HR AI Package 같은 기존 제품을 외부 AI와 연결해 고객사에 제안할 수 있는 근거가 된다. 오픈 모델은 서버 부담이 크기 때문에 고객 인프라 규모에 맞춘 현실적인 구성안이 영업 경쟁력이 될 것이다. AI 암호 연구 제한과 암호 체계 전환 이슈는 NCP 기반 공공·금융 고객의 보안 점검 수요로 이어질 수 있어 계속 지켜볼 필요가 있다.</p>
+  </div>
+
+  <div class="bottom-line">
+    <h2>오늘의 핵심 테이크어웨이</h2>
+    <ul class="action-list">
+      <li><strong>AI 에이전트 상호운용 표준</strong>이 엔비디아·MS·OpenAI·노션의 지지로 본격 추진된다. 특정 AI에 갇히지 않고 업무 설정을 옮겨 다닐 수 있는 환경이 가까워지고 있다.</li>
+      <li>AI 연구가 <strong>국가 안보 규제 영역</strong>으로 들어왔다. 미국 정보기관 요청으로 주요 AI 기업이 암호 연구를 멈췄고, 앞으로 기업들의 암호 체계 전환 압박도 커질 전망이다.</li>
+      <li>한국 AI 스타트업이 <strong>출시 첫 달 5조 토큰, 해외 고객 80%</strong>를 기록했다. 국내 AI의 성장 무대가 모델 개발에서 인프라·운영 서비스로 넓어지고 있다.</li>
+    </ul>
+  </div>
+  </div><!-- /tab-ai -->
+
+  <div id="tab-it" class="tab-pane">
+  <div class="tldr">
+    <div class="tldr-label">오늘의 한 줄</div>
+    <p>테슬라·스페이스X 합병 협상이 결렬되며 글로벌 빅딜 구상이 흔들린 가운데, 국내에서는 M&A 규제 논쟁과 AI 스타트업 선점 경쟁이 이어졌습니다.</p>
+  </div>
+
+  
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">01</span>
+      <span class="section-tag tag-industry">M&A·인수합병</span>
+    </div>
+    <h3 class="news-title">테슬라·스페이스X 합병 협상 결렬…기업가치 이견에 테슬라 주가 9% 급락</h3>
+    <p class="news-body">12/02 합병 추진 보도 이후 후속 전개로, 양사가 <strong>합병 협상을 종료</strong>한 것으로 전해졌습니다. 보도에 따르면 <strong>기업가치에 대한 이견</strong>으로 잠재적 결합 조건에 합의하지 못했습니다. 당시 거론된 통합 기업가치는 <strong>3조 4천억 달러</strong> 규모였습니다.
+
+협상 종료 소식이 알려지자 <strong>테슬라 주가는 약 9% 급락</strong>했습니다. 머스크의 통합 구상에도 차질이 생겼다는 평가가 나옵니다. 국내 증시에서는 이번 결렬이 우주항공 관련주에 미칠 영향이 주목받고 있습니다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>초대형 합병 구상이 가치평가 이견으로 무산되면서, 합병 추진 소식만으로 움직였던 시장 기대감이 빠르게 되돌려졌습니다. 국내 우주항공 관련주도 해외 빅딜 이슈에 연동돼 변동성이 커질 수 있음을 보여줍니다.</p>
+    </div>
+    <div class="source-link"><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTFBFenROTUZFSVBjRkxqYl82aHF6TWxVSDFkVmNfUDBBVk8zZy1WeTNGSkZzRjJzV3JUQ2VRem5EV3NrX1hjSTJyd0RDUWVpZ2tMT25IZktuWnFpZGlUQmF3ZGtWUUFFVW9rZng0d0IwZw?oc=5" target="_blank" rel="noopener noreferrer">출처: 전남일보|진일보 →</a></div>
+  </section>
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">02</span>
+      <span class="section-tag tag-industry">M&A·인수합병</span>
+    </div>
+    <h3 class="news-title">웃돈 주고 지분 100% 사야 한다니…M&A 위축 우려 제기</h3>
+    <p class="news-body">한국경제는 인수 시 <strong>웃돈을 주고 지분 100%를 사야 하는 상황</strong>이 부담이라며 'M&A를 누가 하겠나'라는 업계의 목소리를 전했습니다. 인수 의무 지분 비율과 인수 프리미엄 부담이 M&A 의사결정의 걸림돌이라는 지적입니다.
+
+이 논쟁은 12/03 보도된 한국형 베어허그 논쟁, 12/04 메타바이오메드 지분경쟁 조짐 등 최근 M&A 제도·절차 이슈와 이어집니다.</p>
+    <p class="news-note">※ 참고: 기사 제목과 요약만으로는 해당 제도의 구체적 내용과 입법 단계를 확인하기 어렵습니다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>인수자에게 지분 전량 매입 부담을 지우는 방향으로 규율이 강화되면 중소·중견 기업 간 M&A와 지분 투자 전략이 위축될 수 있다는 점이 쟁점입니다. 향후 제도 논의 방향에 따라 기업들의 딜 구조 설계가 달라질 수 있습니다.</p>
+    </div>
+    <div class="source-link"><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uSVpQbl9IWmpvQzlqWE9mdjhfcmNrSVBBQTdlWm81MnZrUXY0VExmMmpvQkYzaHk2Y1VVOHlaZU4xQjVRbExycllJS0FCUWhaRmpWYnl4bG44QQ?oc=5" target="_blank" rel="noopener noreferrer">출처: 한국경제 →</a></div>
+  </section>
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">03</span>
+      <span class="section-tag tag-model">투자·펀딩</span>
+    </div>
+    <h3 class="news-title">DatologyAI, 기업가치 10억 달러에 1억 달러 시리즈 B 유치…AI 사업 확장</h3>
+    <p class="news-body">AI 데이터 기업 DatologyAI가 <strong>기업가치 10억 달러</strong> 평가로 <strong>1억 달러 규모 시리즈 B</strong> 투자를 유치했습니다. 조달 자금은 <strong>AI 사업 확장</strong>에 투입됩니다.
+
+같은 기간 Kora Security(2,000만 달러), QIZ Security(3,600만 달러), Arondite(시리즈 A 3,000만 달러), Hoid(780만 달러) 등 AI·보안 인프라 스타트업의 투자 유치 소식도 이어졌습니다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>AI 모델 학습용 데이터 효율화 같은 AI 인프라 영역에도 유니콘급 밸류에이션이 형성되고 있습니다. 국내 AI·데이터 스타트업이 비교할 글로벌 기준점이 되는 사례입니다.</p>
+    </div>
+    <div class="source-link"><a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxNYjhVeTZkYnVZWExYQk9PSUxDM21qTXNwWmRhRGhGRXhIR2ktdTBGNUJ3bnY3OGZ2c1ZDYS1wWURHZUFXYmxqYWptQTk3cEhCQXloZHJFcjJYYXpxa2hBU1VyV1N0WFhjb3VBWURjUEpoOExWbXBzYnMwQkNYV1d2U3Fxd2RnMW1rT0J2RFhiMlJDVW1jYXZyRw?oc=5" target="_blank" rel="noopener noreferrer">출처: Unite.AI →</a></div>
+  </section>
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">04</span>
+      <span class="section-tag tag-model">투자·펀딩</span>
+    </div>
+    <h3 class="news-title">韓 VC에 공들이는 美 빅테크…유망 AI 스타트업 선점 포석</h3>
+    <p class="news-body">미국 빅테크 기업들이 <strong>국내 벤처캐피털(VC)과의 관계 구축</strong>에 공을 들이고 있는 것으로 전해졌습니다. 이데일리는 이를 <strong>유망 AI 스타트업을 선점하기 위한 포석</strong>으로 분석했습니다.
+
+같은 날 이데일리는 AI에만 쏠렸던 투자 지형이 넘치는 자금 속에 바뀌고 있다는 분석도 내놓았습니다.</p>
+    <p class="news-note">※ 참고: 제공된 기사 정보에는 구체적인 기업명과 투자 규모가 없습니다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>글로벌 빅테크가 국내 VC 네트워크를 통해 초기 단계부터 AI 스타트업에 접근하면 국내 유망 기업의 협력·투자·인수 기회가 커질 수 있습니다. 반면 핵심 인재와 기술의 해외 쏠림 가능성도 함께 커집니다.</p>
+    </div>
+    <div class="source-link"><a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxPUlRDZnFsYmRnOXhUcXhlb3lwWXcyZVByZndQcWF2WW9sZ0Q0WFZicHZzVXVZZU9kUlRpSUpueTlNWFB0eGRvTUZZMFN2R0lzUDVMUUd2S19idjhxc0NqSVNubDJzSkxibzJ2TWVUX1NQS0ZmYXc1NUEzcXQyQWRWWg?oc=5" target="_blank" rel="noopener noreferrer">출처: 이데일리 →</a></div>
+  </section>
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">05</span>
+      <span class="section-tag tag-insight">사업 전략</span>
+    </div>
+    <h3 class="news-title">플리토, 美 현지 법인 설립…AI 데이터·솔루션 사업 확장</h3>
+    <p class="news-body">플리토가 <strong>미국 현지 법인을 설립</strong>하고 <strong>AI 데이터·솔루션 사업 확장</strong>에 나섭니다. 국내 AI 데이터 기업이 직접 미국 시장 거점을 마련하는 행보입니다.</p>
+    <p class="news-note">※ 참고: 법인 설립 규모와 투자 금액은 기사 정보에서 확인되지 않습니다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>AI 학습용 데이터 수요가 몰리는 미국 시장에 현지 법인을 두는 것은 고객 접점을 늘리려는 전략으로 보입니다. 국내 AI 데이터 기업의 해외 진출 확대 흐름을 보여주는 사례입니다.</p>
+    </div>
+    <div class="source-link"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFBnVzJRXzE5ZWZmY3J1WjY2S3pDODFnRVNNSEdCb2FmcnprcXlEZ1ZGN2psN3VsbF9QeTFXcHgwWXZrOFFsM1p2SllUVWJrSlFuR3BTeDhHTjhlVkF6Vml0X1Y5eE1WMlJsNEtB0gFvQVVfeXFMTlUyWDBpQjVGWnBkRFRxSFdnTkUxOUszaEo1NzNCZXhKYnMyWTdTUHNIendzRUtROGFjcUtDNXVnY1l3cXAxMFdaSEVHa2c2Y2xVZlJUVUxZUkFxN1pJczJ6OXItWm9yQWN3d3RYN2Nv?oc=5" target="_blank" rel="noopener noreferrer">출처: 한스경제 →</a></div>
+  </section>
+
+  <div class="bottom-line">
+    <h2>오늘의 핵심 테이크어웨이</h2>
+    <ul class="action-list">
+      <li><strong>테슬라·스페이스X 합병 협상 종료</strong>로 합병 기대감이 꺼지며 테슬라 주가가 9% 급락했고, 국내 우주항공주에도 관심이 쏠립니다.</li>
+      <li><strong>M&A 제도 부담 논쟁</strong>이 이어지고 있어, 지분 100% 매입 의무 같은 규율이 딜 구조에 미칠 영향을 지켜봐야 합니다.</li>
+      <li><strong>AI 인프라·보안 스타트업 투자</strong>가 글로벌에서 계속되고, 美 빅테크는 韓 VC를 통한 AI 스타트업 선점에 나서고 있습니다.</li>
+    </ul>
+  </div>
+  </div><!-- /tab-it -->
+
+  <footer class="footer">
+    <p>AI Daily Briefing — <span class="accent">바쁜 사람을 위한 3분 AI 뉴스</span></p>
+    <p style="margin-top: 8px;">2026.12.08 (화) | 매일 아침 업데이트</p>
+    <p style="margin-top: 8px;">© keyboard@kakao.com</p>
+  </footer>
+</div>
+<audio src="ai_briefing_2026_12_08.mp3" controls style="position:fixed;bottom:20px;right:20px;z-index:100;width:260px;border-radius:12px;box-shadow:0 4px 16px rgba(0,0,0,0.5);"></audio>
+<script>
+  const TAB_TITLES = {
+    'tab-ai': '오늘의 AI, 3분 안에 끝내기',
+    'tab-it': '국내 IT 회사 동향'
+  };
+  function switchTab(btn, id) {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById(id).classList.add('active');
+    document.getElementById('main-title').textContent = TAB_TITLES[id];
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    const audio = document.querySelector('audio');
+    if (audio) {
+      if (id === 'tab-it') {
+        audio.pause();
+        audio.style.display = 'none';
+      } else {
+        audio.style.display = '';
+      }
+    }
+  }
+</script>
+</body>
+</html>

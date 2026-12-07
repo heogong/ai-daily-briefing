@@ -1,0 +1,77 @@
+{
+  "date": "2026.12.08 (화)",
+  "one_liner": "AI 에이전트끼리 대화할 공통 규격이 만들어지는 동안, 구글은 AI 조직을 다시 짜고 미국 정보기관은 AI 연구에 제동을 걸었다.",
+  "news": [
+    {
+      "number": 1,
+      "category": "산업 동향",
+      "title": "엔비디아·MS·OpenAI·노션, 'AI 에이전트 공용어' 만든다... 서로 다른 AI끼리 스킬을 주고받는 시대",
+      "body": "OpenAI, 엔비디아, 마이크로소프트, 노션이 서로 다른 플랫폼의 **AI 에이전트를 연결하는 공동 이니셔티브**를 12월 8일(현지 월요일) 발표했다. 앞서 블룸버그가 먼저 보도한 내용이다. 참여사들은 **'Interoperable Context' 표준**을 새로 만들거나 기존 것을 채택하겠다고 약속했다.\n\n이 표준이 적용되면 에이전트들이 **스킬, 플러그인, 지침**을 서로 다른 AI 에이전트 사이에서 공유할 수 있다. 한 서비스에서 가르친 업무 방식을 다른 서비스의 에이전트가 이어받을 수 있다는 뜻이다.",
+      "note": "",
+      "insight": "그동안 AI 에이전트는 서비스마다 따로 설정하고 가르쳐야 하는 '섬' 같은 존재였다. 칩, 클라우드, 모델, 업무툴을 대표하는 네 곳이 같은 규격을 지지하면 업계 표준으로 굳어질 가능성이 커진다. 직장인 입장에서는 AI를 바꿔도 내가 쌓아 둔 업무 설정을 그대로 가져갈 수 있어 **특정 AI에 묶이는 부담이 줄어든다.**",
+      "isu_area": "AI 사업",
+      "isu_tag": "[제품 강화]",
+      "isu_insight": "챗봇이나 HR AI Package 같은 자체 AI 기능을 외부 에이전트와 연결할 수 있는 규격이 생기는 셈이다. WORKUP의 휴가·급여 조회, 근태 확인 같은 기능을 표준 스킬 형태로 노출하면 고객사가 쓰는 협업툴 에이전트와 연동하는 시나리오를 제안할 수 있다. 지금은 규격 세부 내용과 참여 범위를 지켜보며 연동 가능한 기능부터 골라두는 단계다.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+    },
+    {
+      "number": 2,
+      "category": "산업 동향",
+      "title": "세르게이 브린, 구글 AI로 복귀... 제미나이 리더십 개편에 '주 60시간' 드라이브",
+      "body": "구글 공동 창업자 **세르게이 브린이 구글 AI 조직에 다시 합류**하면서 제미나이(Gemini) 리더십 개편이 이뤄졌다는 보도가 여러 매체에서 나왔다. 일부 매체는 브린이 복귀한 이유를 다루면서 **'주 60시간 근무' 압박**도 함께 언급했다.\n\n금융 매체들은 **알파벳 주가가 고점 대비 여전히 29% 낮은 수준**이라는 점을 짚었다. 제미나이 4 출시 이후 제품 반응은 좋지만, 시장은 아직 주가에 이를 충분히 반영하지 않았다는 시각이다.",
+      "note": "개편의 구체적인 인사 내용은 제목 기준으로만 확인되며, 매체별 보도 범위가 다르다.",
+      "insight": "창업자가 직접 AI 조직으로 돌아왔다는 것은 구글이 AI 경쟁을 **경영 최우선 과제**로 다루고 있다는 신호다. 빅테크의 AI 경쟁이 제품 출시에서 조직·인력·근무 강도 같은 운영 방식 경쟁으로 넘어가고 있다. 사용자 입장에서는 제미나이 업데이트 속도가 더 빨라질 가능성이 있다.",
+      "isu_area": "AI 사업",
+      "isu_tag": "[모니터링]",
+      "isu_insight": "기업용 챗봇과 HR AI에 외부 LLM을 붙이는 구조에서는 구글 모델의 업데이트 주기와 API 정책 변화가 곧바로 제품 로드맵에 영향을 준다. 특정 모델에 종속되지 않도록 여러 모델 중 선택할 수 있는 구조를 유지하고, 고객사 PoC 때 모델별 비교 자료를 준비해 두는 것이 현실적인 대응이다.",
+      "source": "Beinsure",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONVUyTjJtTm5BNnNxc0d2d2ktUVVGMGVndmZFQjBWY1hjXzVidHp2NWd5RkpUUWVleEV0YloxeHFXS2F2ckFORGJYaFd3SW5IU29adTlqVGMzZDEyYUU4akJ4b1lGMFZDYkgxQndoRGxETU43SFR6LWhEQ0Q3MFFWcHBJUQ?oc=5"
+    },
+    {
+      "number": 3,
+      "category": "제품 업데이트",
+      "title": "사이오닉에이아이 '오픈게이트웨이', 출시 첫 달 5조 토큰 처리... 고객 80%가 해외",
+      "body": "국내 AI 스타트업 **사이오닉에이아이의 오픈게이트웨이가 출시 첫 달에 5조 토큰을 처리**했다. 고객의 **약 80%가 해외 기업**인 것으로 알려졌다.\n\n한국 AI 기업이 모델을 직접 만드는 대신 AI 서비스 운영 인프라 영역에서 첫 달 만에 해외 수요를 확인한 사례다.",
+      "note": "",
+      "insight": "국내 AI 기업의 성과가 자체 모델 경쟁이 아니라 **AI를 실제로 굴리는 인프라·운영 서비스**에서 나오고 있다. 출시 첫 달 5조 토큰과 해외 고객 80%라는 숫자는 한국발 AI 서비스도 처음부터 글로벌 시장을 겨냥할 수 있음을 보여준다. 기업들이 여러 AI 모델을 섞어 쓰는 경향이 강해지면서 이를 묶어 관리하는 서비스의 수요도 커지고 있다.",
+      "isu_area": "AI 사업",
+      "isu_tag": "[영업 기회]",
+      "isu_insight": "기업용 AI 플랫폼 제안 시 국내 AI 인프라 스타트업과의 연계 가능성을 검토할 만하다. 고객사가 모델 비용과 사용량 관리를 고민할 때, 이수시스템이 구축·운영을 맡고 외부 서비스를 조합하는 방식으로 제안할 수 있다. 다만 오픈게이트웨이의 세부 기능과 가격 정책은 별도로 확인한 뒤 접근해야 한다.",
+      "source": "스타트업엔(StartupN)",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91b2xJdV9raGlXQTdHeTdRemVHbm9jd1IwcnNNaWpLN1dYbEdPVjBxMUNkbFVYeklKNEFZVnBHdldRZnZaekh6ay11MlQwUS0xYU9WSXJTWmhjc1BFRG00ZWRWUUNEUkVT0gFsQVVfeXFMTzh4aFpaNnJTM1JUeFc3ajZKNFNLYXV1c0ZyRjZXams1WTVwb2hVTGdxWTZtLURSTzVLaEg3QWt2RUFTZlh6NUsyOVdtQVg2M29yVkZhTjBXdkxuRDZScWZTTWJvSXN4dER4dFp3?oc=5"
+    },
+    {
+      "number": 4,
+      "category": "글로벌 이슈",
+      "title": "NSA 요청에 구글·OpenAI·앤스로픽, 'AI 암호 연구' 일시 중단... 보안 인가 도입 검토까지",
+      "body": "로이터 보도에 따르면 **구글, OpenAI, 앤스로픽이 미국 NSA(국가안보국)의 요청으로 민감한 AI 암호 관련 연구를 중단**했다. 이전에는 이들이 AI로 인터넷 암호 체계의 약점을 찾아냈다는 사실이 알려졌는데, 이번에는 **연구 자체가 멈췄다**는 점이 새롭다.\n\nNSA는 AI 암호 연구를 계속하는 사람들에게 **보안 인가(clearance)를 요구하는 방안**을 검토 중이다. 포천은 NSA가 AI 기업과 연구에 대한 통제를 강화하려 한다고 보도했다. 한편 AI 기업들은 이번 연구 제한이 적대 세력의 발견을 막지는 못할 것이라며 우려를 표했다.",
+      "note": "NSA 인가 방안은 검토 단계로 보도됐으며 확정된 제도는 아니다.",
+      "insight": "AI의 코드·암호 분석 능력이 국가 안보 사안으로 다뤄지기 시작했다. 앞으로 AI 연구가 **정부 통제와 허가의 대상**이 될 수 있다는 신호다. 연구를 막아도 다른 나라나 해커가 같은 약점을 찾을 수 있다는 점이 업계가 우려하는 지점이다. 기업 입장에서는 암호 체계 전환 일정을 앞당겨야 한다는 압박이 커진다.",
+      "isu_area": "클라우드 사업",
+      "isu_tag": "[모니터링]",
+      "isu_insight": "NCP 기반 공공·금융 고객에게는 암호 체계 점검과 전환 계획이 새로운 문의 주제가 될 수 있다. 클라우드 마이그레이션과 보안 컨설팅 제안에서 사용 중인 암호 방식을 점검하는 항목을 추가하는 방안을 검토해 볼 만하다. 국내 규제나 지침 발표 여부를 함께 지켜볼 필요가 있다.",
+      "source": "marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWkFkakx3cXhXZDRac1Job3dBcENvTVBKa1JRWC1MbFNhNndGX2dLR3RvTlhWZ3FxYlVSN1RHS05VZTR3WlFKYjEyZ29JaWVTZmlnTWdwZG5HbXFWcldFNnRLZUdSdzktTEVRSndTMFFGSjVXY1JSNjRBbWJZME5zTVZVR3pldGNscmVBQThJbnVWdlZpekpPamhCUXVPaUpjM0Y1cno2Q1k5OGJWcHF3WUZBTkRyUTI3M1N5dDIzVFljNzNwNXpGYg?oc=5"
+    },
+    {
+      "number": 5,
+      "category": "모델 릴리스",
+      "title": "앤트그룹, 'Ling 3.2 Flash' 가중치 공개... '플래시'인데 용량은 575GB",
+      "body": "중국 앤트그룹이 **Ling 3.2 Flash 모델의 가중치(weights)를 공개**했다. 이름은 가볍고 빠른 모델을 뜻하는 'Flash'지만, **모델 파일 크기는 575GB**에 달한다.\n\n가중치가 공개되면 기업이나 개발자가 모델을 내려받아 자체 서버에서 직접 돌릴 수 있다. 중국 기업들의 오픈 모델 공개가 계속 이어지고 있는 흐름이다.",
+      "note": "모델 구조와 성능 수치는 제목 기준으로 확인되지 않아 별도 확인이 필요하다.",
+      "insight": "오픈 모델의 선택지가 계속 늘고 있지만 **'가볍다'는 이름과 실제 운영 부담은 별개**다. 575GB 모델을 돌리려면 상당한 GPU 서버가 필요하다. 개별 기업이 직접 호스팅할지, 클라우드 서비스로 쓸지에 대한 비용 계산이 모델 선택만큼 중요해졌다.",
+      "isu_area": "AI 사업",
+      "isu_tag": "[모니터링]",
+      "isu_insight": "폐쇄망이나 온프레미스를 선호하는 제조·공공 고객은 오픈 모델 도입을 문의할 수 있다. 이때 575GB급 모델은 서버 투자 부담이 커 중견 고객사에게는 현실적이지 않을 수 있다. RAG 챗봇 제안 시 모델 크기별 필요 인프라와 비용을 비교한 자료를 준비해 두면 영업 대응에 도움이 된다.",
+      "source": "Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdXBVTEpXLVFWUjB1dGRZUnlzbGpFUUZYaFBqWVpteWFVa09jOVBUVzFGRVZmcXJFLVE3TklUdU1lSnZFX29QQTY1eDNGUU4wNUhaRlY2WW9vR19aMzVMeHBsUk84UnUzTVFHNHZ1b0tHV19PSU9adWpQY3BBNWFESzRPNXBVSmhRNXZMTWxR?oc=5"
+    }
+  ],
+  "takeaways": [
+    "**AI 에이전트 상호운용 표준**이 엔비디아·MS·OpenAI·노션의 지지로 본격 추진된다. 특정 AI에 갇히지 않고 업무 설정을 옮겨 다닐 수 있는 환경이 가까워지고 있다.",
+    "AI 연구가 **국가 안보 규제 영역**으로 들어왔다. 미국 정보기관 요청으로 주요 AI 기업이 암호 연구를 멈췄고, 앞으로 기업들의 암호 체계 전환 압박도 커질 전망이다.",
+    "한국 AI 스타트업이 **출시 첫 달 5조 토큰, 해외 고객 80%**를 기록했다. 국내 AI의 성장 무대가 모델 개발에서 인프라·운영 서비스로 넓어지고 있다."
+  ],
+  "isu_summary": "에이전트 연동 표준과 AI 인프라 서비스의 성장은 챗봇·HR AI Package 같은 기존 제품을 외부 AI와 연결해 고객사에 제안할 수 있는 근거가 된다. 오픈 모델은 서버 부담이 크기 때문에 고객 인프라 규모에 맞춘 현실적인 구성안이 영업 경쟁력이 될 것이다. AI 암호 연구 제한과 암호 체계 전환 이슈는 NCP 기반 공공·금융 고객의 보안 점검 수요로 이어질 수 있어 계속 지켜볼 필요가 있다."
+}

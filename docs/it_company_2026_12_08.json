@@ -1,0 +1,61 @@
+{
+  "date": "2026.12.08 (화)",
+  "one_liner": "테슬라·스페이스X 합병 협상이 결렬되며 글로벌 빅딜 구상이 흔들린 가운데, 국내에서는 M&A 규제 논쟁과 AI 스타트업 선점 경쟁이 이어졌습니다.",
+  "news": [
+    {
+      "number": 1,
+      "category": "M&A·인수합병",
+      "title": "테슬라·스페이스X 합병 협상 결렬…기업가치 이견에 테슬라 주가 9% 급락",
+      "body": "12/02 합병 추진 보도 이후 후속 전개로, 양사가 **합병 협상을 종료**한 것으로 전해졌습니다. 보도에 따르면 **기업가치에 대한 이견**으로 잠재적 결합 조건에 합의하지 못했습니다. 당시 거론된 통합 기업가치는 **3조 4천억 달러** 규모였습니다.\n\n협상 종료 소식이 알려지자 **테슬라 주가는 약 9% 급락**했습니다. 머스크의 통합 구상에도 차질이 생겼다는 평가가 나옵니다. 국내 증시에서는 이번 결렬이 우주항공 관련주에 미칠 영향이 주목받고 있습니다.",
+      "note": "",
+      "insight": "초대형 합병 구상이 가치평가 이견으로 무산되면서, 합병 추진 소식만으로 움직였던 시장 기대감이 빠르게 되돌려졌습니다. 국내 우주항공 관련주도 해외 빅딜 이슈에 연동돼 변동성이 커질 수 있음을 보여줍니다.",
+      "source": "전남일보|진일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFenROTUZFSVBjRkxqYl82aHF6TWxVSDFkVmNfUDBBVk8zZy1WeTNGSkZzRjJzV3JUQ2VRem5EV3NrX1hjSTJyd0RDUWVpZ2tMT25IZktuWnFpZGlUQmF3ZGtWUUFFVW9rZng0d0IwZw?oc=5"
+    },
+    {
+      "number": 2,
+      "category": "M&A·인수합병",
+      "title": "웃돈 주고 지분 100% 사야 한다니…M&A 위축 우려 제기",
+      "body": "한국경제는 인수 시 **웃돈을 주고 지분 100%를 사야 하는 상황**이 부담이라며 'M&A를 누가 하겠나'라는 업계의 목소리를 전했습니다. 인수 의무 지분 비율과 인수 프리미엄 부담이 M&A 의사결정의 걸림돌이라는 지적입니다.\n\n이 논쟁은 12/03 보도된 한국형 베어허그 논쟁, 12/04 메타바이오메드 지분경쟁 조짐 등 최근 M&A 제도·절차 이슈와 이어집니다.",
+      "note": "기사 제목과 요약만으로는 해당 제도의 구체적 내용과 입법 단계를 확인하기 어렵습니다.",
+      "insight": "인수자에게 지분 전량 매입 부담을 지우는 방향으로 규율이 강화되면 중소·중견 기업 간 M&A와 지분 투자 전략이 위축될 수 있다는 점이 쟁점입니다. 향후 제도 논의 방향에 따라 기업들의 딜 구조 설계가 달라질 수 있습니다.",
+      "source": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uSVpQbl9IWmpvQzlqWE9mdjhfcmNrSVBBQTdlWm81MnZrUXY0VExmMmpvQkYzaHk2Y1VVOHlaZU4xQjVRbExycllJS0FCUWhaRmpWYnl4bG44QQ?oc=5"
+    },
+    {
+      "number": 3,
+      "category": "투자·펀딩",
+      "title": "DatologyAI, 기업가치 10억 달러에 1억 달러 시리즈 B 유치…AI 사업 확장",
+      "body": "AI 데이터 기업 DatologyAI가 **기업가치 10억 달러** 평가로 **1억 달러 규모 시리즈 B** 투자를 유치했습니다. 조달 자금은 **AI 사업 확장**에 투입됩니다.\n\n같은 기간 Kora Security(2,000만 달러), QIZ Security(3,600만 달러), Arondite(시리즈 A 3,000만 달러), Hoid(780만 달러) 등 AI·보안 인프라 스타트업의 투자 유치 소식도 이어졌습니다.",
+      "note": "",
+      "insight": "AI 모델 학습용 데이터 효율화 같은 AI 인프라 영역에도 유니콘급 밸류에이션이 형성되고 있습니다. 국내 AI·데이터 스타트업이 비교할 글로벌 기준점이 되는 사례입니다.",
+      "source": "Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYjhVeTZkYnVZWExYQk9PSUxDM21qTXNwWmRhRGhGRXhIR2ktdTBGNUJ3bnY3OGZ2c1ZDYS1wWURHZUFXYmxqYWptQTk3cEhCQXloZHJFcjJYYXpxa2hBU1VyV1N0WFhjb3VBWURjUEpoOExWbXBzYnMwQkNYV1d2U3Fxd2RnMW1rT0J2RFhiMlJDVW1jYXZyRw?oc=5"
+    },
+    {
+      "number": 4,
+      "category": "투자·펀딩",
+      "title": "韓 VC에 공들이는 美 빅테크…유망 AI 스타트업 선점 포석",
+      "body": "미국 빅테크 기업들이 **국내 벤처캐피털(VC)과의 관계 구축**에 공을 들이고 있는 것으로 전해졌습니다. 이데일리는 이를 **유망 AI 스타트업을 선점하기 위한 포석**으로 분석했습니다.\n\n같은 날 이데일리는 AI에만 쏠렸던 투자 지형이 넘치는 자금 속에 바뀌고 있다는 분석도 내놓았습니다.",
+      "note": "제공된 기사 정보에는 구체적인 기업명과 투자 규모가 없습니다.",
+      "insight": "글로벌 빅테크가 국내 VC 네트워크를 통해 초기 단계부터 AI 스타트업에 접근하면 국내 유망 기업의 협력·투자·인수 기회가 커질 수 있습니다. 반면 핵심 인재와 기술의 해외 쏠림 가능성도 함께 커집니다.",
+      "source": "이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUlRDZnFsYmRnOXhUcXhlb3lwWXcyZVByZndQcWF2WW9sZ0Q0WFZicHZzVXVZZU9kUlRpSUpueTlNWFB0eGRvTUZZMFN2R0lzUDVMUUd2S19idjhxc0NqSVNubDJzSkxibzJ2TWVUX1NQS0ZmYXc1NUEzcXQyQWRWWg?oc=5"
+    },
+    {
+      "number": 5,
+      "category": "사업 전략",
+      "title": "플리토, 美 현지 법인 설립…AI 데이터·솔루션 사업 확장",
+      "body": "플리토가 **미국 현지 법인을 설립**하고 **AI 데이터·솔루션 사업 확장**에 나섭니다. 국내 AI 데이터 기업이 직접 미국 시장 거점을 마련하는 행보입니다.",
+      "note": "법인 설립 규모와 투자 금액은 기사 정보에서 확인되지 않습니다.",
+      "insight": "AI 학습용 데이터 수요가 몰리는 미국 시장에 현지 법인을 두는 것은 고객 접점을 늘리려는 전략으로 보입니다. 국내 AI 데이터 기업의 해외 진출 확대 흐름을 보여주는 사례입니다.",
+      "source": "한스경제",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnVzJRXzE5ZWZmY3J1WjY2S3pDODFnRVNNSEdCb2FmcnprcXlEZ1ZGN2psN3VsbF9QeTFXcHgwWXZrOFFsM1p2SllUVWJrSlFuR3BTeDhHTjhlVkF6Vml0X1Y5eE1WMlJsNEtB0gFvQVVfeXFMTlUyWDBpQjVGWnBkRFRxSFdnTkUxOUszaEo1NzNCZXhKYnMyWTdTUHNIendzRUtROGFjcUtDNXVnY1l3cXAxMFdaSEVHa2c2Y2xVZlJUVUxZUkFxN1pJczJ6OXItWm9yQWN3d3RYN2Nv?oc=5"
+    }
+  ],
+  "takeaways": [
+    "**테슬라·스페이스X 합병 협상 종료**로 합병 기대감이 꺼지며 테슬라 주가가 9% 급락했고, 국내 우주항공주에도 관심이 쏠립니다.",
+    "**M&A 제도 부담 논쟁**이 이어지고 있어, 지분 100% 매입 의무 같은 규율이 딜 구조에 미칠 영향을 지켜봐야 합니다.",
+    "**AI 인프라·보안 스타트업 투자**가 글로벌에서 계속되고, 美 빅테크는 韓 VC를 통한 AI 스타트업 선점에 나서고 있습니다."
+  ]
+}
