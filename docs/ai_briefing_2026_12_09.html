@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Daily Briefing — 2026.12.09 (수)</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:title" content="AI Daily Briefing — 2026.12.09 (수)">
+<meta property="og:description" content="바쁜 사람을 위한 3분 AI 뉴스">
+<meta property="og:image" content="og-image.png">
+<meta property="og:type" content="article">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Playfair+Display:wght@700;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0a0a0f;
+    --surface: #12121a;
+    --surface-2: #1a1a26;
+    --accent: #00e5a0;
+    --accent-dim: rgba(0,229,160,0.12);
+    --accent-glow: rgba(0,229,160,0.25);
+    --text: #e8e8ed;
+    --text-dim: #8888a0;
+    --text-muted: #555568;
+    --orange: #ff8844;
+    --blue: #4488ff;
+    --pink: #ff4488;
+    --yellow: #ffcc00;
+    --border: rgba(255,255,255,0.06);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Noto Sans KR', sans-serif;
+    font-weight: 400;
+    line-height: 1.75;
+    min-height: 100vh;
+    padding-bottom: 0;
+  }
+  .container { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+  .header {
+    padding: 60px 0 40px;
+    border-bottom: 1px solid var(--border);
+    position: relative;
+    overflow: hidden;
+  }
+  .header::before {
+    content: '';
+    position: absolute;
+    top: -100px; right: -100px;
+    width: 300px; height: 300px;
+    background: radial-gradient(circle, var(--accent-glow) 0%, transparent 70%);
+    pointer-events: none;
+    animation: pulse 4s ease-in-out infinite;
+  }
+  @keyframes pulse { 0%, 100% { opacity: 0.3; } 50% { opacity: 0.6; } }
+  .header-top { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
+  .logo-mark {
+    width: 36px; height: 36px;
+    background: var(--accent);
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 500; font-size: 14px; color: var(--bg);
+  }
+  .brand-name {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px; font-weight: 500;
+    color: var(--text-dim);
+    letter-spacing: 2px; text-transform: uppercase;
+  }
+  .header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px; font-weight: 900; line-height: 1.15;
+    margin-bottom: 12px;
+    background: linear-gradient(135deg, var(--text) 0%, var(--accent) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .date-line {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px; color: var(--text-muted);
+    display: flex; align-items: center; gap: 12px;
+  }
+  .date-line .dot {
+    width: 6px; height: 6px;
+    background: var(--accent); border-radius: 50%;
+    animation: blink 2s ease-in-out infinite;
+  }
+  @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+  .tldr { padding: 32px 0; border-bottom: 1px solid var(--border); }
+  .tldr-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px; color: var(--accent);
+    letter-spacing: 3px; text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+  .tldr p { font-size: 17px; font-weight: 500; line-height: 1.8; }
+  .section { padding: 40px 0; border-bottom: 1px solid var(--border); }
+  .section:last-child { border-bottom: none; }
+  .section-header { display: flex; align-items: center; gap: 12px; margin-bottom: 28px; }
+  .section-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px; font-weight: 900; color: var(--accent); line-height: 1;
+  }
+  .section-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px; letter-spacing: 2px; text-transform: uppercase;
+    padding: 4px 10px; border-radius: 4px; font-weight: 500;
+  }
+  .tag-model { background: rgba(68,136,255,0.15); color: var(--blue); }
+  .tag-product { background: rgba(0,229,160,0.12); color: var(--accent); }
+  .tag-society { background: rgba(255,68,136,0.15); color: var(--pink); }
+  .tag-industry { background: rgba(255,136,68,0.15); color: var(--orange); }
+  .tag-insight { background: rgba(255,204,0,0.15); color: var(--yellow); }
+  .news-title { font-size: 22px; font-weight: 700; line-height: 1.4; margin-bottom: 16px; }
+  .news-body {
+    font-size: 15px; line-height: 1.85; margin-bottom: 16px; font-weight: 300;
+    overflow-wrap: break-word; word-break: break-word;
+  }
+  .news-body strong { color: var(--accent); font-weight: 500; }
+  .news-note {
+    font-size: 12.5px; line-height: 1.7; color: var(--text-dim);
+    margin: -6px 0 16px; font-weight: 300;
+  }
+  .insight-box {
+    background: var(--surface-2);
+    border-left: 3px solid var(--accent);
+    padding: 16px 20px; border-radius: 0 8px 8px 0; margin-top: 16px;
+  }
+  .insight-box .label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px; color: var(--accent);
+    letter-spacing: 2px; text-transform: uppercase; margin-bottom: 8px;
+  }
+  .insight-box p { font-size: 14px; line-height: 1.75; font-weight: 400; }
+  .isu-box {
+    background: rgba(255,136,68,0.08);
+    border-left: 3px solid var(--orange);
+    padding: 10px 14px; border-radius: 0 6px 6px 0; margin-top: 12px;
+  }
+  .isu-box .isu-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px; color: var(--orange);
+    letter-spacing: 2px; text-transform: uppercase; margin-bottom: 6px;
+  }
+  .isu-area-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px; padding: 2px 8px; border-radius: 3px;
+    background: rgba(255,136,68,0.15); color: var(--orange);
+    margin-right: 6px;
+  }
+  .isu-opp-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px; padding: 2px 8px; border-radius: 3px;
+    background: rgba(255,204,0,0.15); color: var(--yellow);
+  }
+  .source-link { margin-top: 10px; text-align: right; }
+  .source-link a { font-size: 12px; color: var(--text-muted); text-decoration: none; }
+  .source-link a:hover { color: var(--text-dim); }
+  .isu-section {
+    padding: 40px 0; border-top: 2px solid var(--orange); margin-top: 20px;
+  }
+  .isu-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px; font-weight: 700; margin-bottom: 16px; color: var(--orange);
+  }
+  .isu-section p { font-size: 15px; line-height: 1.85; font-weight: 300; }
+  .bottom-line {
+    padding: 40px 0; border-top: 2px solid var(--accent); margin-top: 20px;
+  }
+  .bottom-line h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px; font-weight: 700; margin-bottom: 20px; color: var(--accent);
+  }
+  .bottom-line p { font-size: 15px; line-height: 1.85; font-weight: 300; margin-bottom: 12px; }
+  .action-list { list-style: none; margin-top: 20px; }
+  .action-list li {
+    position: relative; padding: 10px 0 10px 24px;
+    font-size: 14px; font-weight: 400; line-height: 1.7;
+  }
+  .action-list li::before {
+    content: '→'; position: absolute; left: 0;
+    color: var(--accent); font-family: 'JetBrains Mono', monospace; font-weight: 500;
+  }
+  .action-list li strong { color: var(--accent); font-weight: 500; }
+  .footer {
+    padding: 40px 0; text-align: center;
+    color: var(--text-muted); font-size: 12px;
+    font-family: 'JetBrains Mono', monospace;
+    border-top: 1px solid var(--border);
+  }
+  .footer .accent { color: var(--accent); }
+  .tab-nav {
+    display: flex;
+    gap: 0;
+    border-bottom: 2px solid var(--border);
+    margin-top: 8px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--bg);
+  }
+  .tab-btn {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase;
+    padding: 16px 20px;
+    background: none; border: none;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -2px;
+    color: var(--text-muted);
+    cursor: pointer;
+    transition: color 0.2s, border-color 0.2s;
+    white-space: nowrap;
+  }
+  .tab-btn.active { color: var(--accent); border-bottom-color: var(--accent); }
+  .tab-btn:hover:not(.active) { color: var(--text-dim); }
+  .tab-pane { display: none; }
+  .tab-pane.active { display: block; }
+  .tab-empty {
+    padding: 80px 0; text-align: center;
+    color: var(--text-muted);
+    font-family: 'JetBrains Mono', monospace; font-size: 13px;
+  }
+  .tab-empty .empty-icon { font-size: 36px; margin-bottom: 16px; opacity: 0.3; }
+  .tab-empty p { line-height: 2; }
+  .tab-empty .coming { color: var(--accent); }
+  @media (max-width: 600px) {
+    .header h1 { font-size: 30px; }
+    .news-title { font-size: 19px; }
+    .container { padding: 0 16px; }
+    .header { padding: 40px 0 30px; }
+    .tab-btn { font-size: 10px; padding: 14px 14px; letter-spacing: 1px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="header-top">
+      <div class="logo-mark">AI</div>
+      <span class="brand-name">Daily Briefing</span>
+    </div>
+    <h1 id="main-title">오늘의 AI, 3분 안에 끝내기</h1>
+    <div class="date-line">
+      <span class="dot"></span>
+      <span>2026.12.09 (수) — 바쁜 당신을 위한 AI 핵심 브리핑</span>
+    </div>
+  </header>
+
+  <nav class="tab-nav">
+    <button class="tab-btn active" onclick="switchTab(this,'tab-ai')">오늘의 AI 브리핑</button>
+    <button class="tab-btn" onclick="switchTab(this,'tab-it')">국내 IT 회사 동향</button>
+  </nav>
+
+  <div id="tab-ai" class="tab-pane active">
+  <div class="tldr">
+    <div class="tldr-label">오늘의 한 줄</div>
+    <p>구글은 '내 스타일'을 기억하는 이미지 AI를, 캔바는 플랫폼 전체를 다루는 디자인 에이전트를 내놓았고, 마이크로소프트 사장은 'AI 통제권을 잃었다'며 입법을 촉구했다.</p>
+  </div>
+
+  
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">01</span>
+      <span class="section-tag tag-model">모델 릴리스</span>
+    </div>
+    <h3 class="news-title">구글 '나노 바나나 3' 공개... 내 스타일을 기억하는 이미지 AI</h3>
+    <p class="news-body">구글이 새 이미지 생성 모델 <strong>나노 바나나 3(Nano Banana 3)</strong>를 공개하고, 제미나이 앱의 이미지 생성 경험도 함께 개편했다. 가장 큰 변화는 <strong>'커스텀 스타일'</strong> 기능이다. 사용자가 원하는 화풍이나 분위기를 직접 만들어 두고 이후 이미지 생성에 계속 적용할 수 있다.
+
+포토샵이나 캔바 같은 편집 툴에서 하던 <strong>간단한 수정 작업</strong>도 제미나이 안에서 할 수 있게 됐다. 이미지를 새로 뽑고 다른 툴로 옮겨 고치던 두 단계가 한 화면에서 끝나는 셈이다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>이미지 AI의 경쟁 축이 '한 장을 얼마나 잘 그리나'에서 '같은 톤을 반복해서 유지하나'로 옮겨가고 있다. 브랜드 이미지나 사내 자료처럼 일관성이 필요한 업무에서는 스타일 고정 기능이 실사용 장벽을 낮춘다. 편집 기능이 챗봇 안으로 들어오면서 전문 편집 툴과의 경계도 흐려지고 있다.</p>
+    </div>
+    <div class="isu-box">
+      <div class="isu-label">
+        <span class="isu-area-tag">AI 사업</span>
+        <span class="isu-opp-tag">[모니터링]</span>
+      </div>
+      <p>생성형 AI 활용 폭이 텍스트에서 이미지까지 넓어지는 흐름이다. WORKUP·Smart HR 고객사가 채용공고 배너나 사내 공지 이미지를 만들 때 쓰는 외부 이미지 AI의 보안·사용 정책을 먼저 정리해 두면 HR AI Package 영업 대화의 소재가 된다. 당장 제품에 넣기보다 고객 문의가 늘어나는지 지켜보는 단계다.</p>
+    </div>
+    <div class="source-link"><a href="https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator" target="_blank" rel="noopener noreferrer">출처: The Verge →</a></div>
+  </section>
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">02</span>
+      <span class="section-tag tag-model">모델 릴리스</span>
+    </div>
+    <h3 class="news-title">알리바바, AI 영상 모델 '해피완' 출시... 더 길고 더 싼 영상으로 바이트댄스 정조준</h3>
+    <p class="news-body">알리바바가 AI 영상 생성 모델 <strong>'해피완(HappyWan)'</strong>을 출시했다. 중국 매체들은 이를 <strong>바이트댄스가 앞서온 AI 영상 시장</strong>에 던진 도전장으로 보도했다.
+
+핵심 차별점은 <strong>더 긴 클립</strong>과 <strong>더 낮은 비용</strong>이다. 영상 생성은 길이가 길어질수록 연산 비용이 급격히 늘기 때문에, 이 두 가지를 함께 내세운 것은 가격 경쟁에 나서겠다는 신호로 읽힌다.</p>
+    <p class="news-note">※ 참고: 구체적인 영상 길이, 가격 등 세부 수치는 기사 요약에서 확인되지 않았다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>AI 영상 시장이 화질 경쟁에서 길이와 단가 경쟁으로 넘어가고 있다. 단가가 내려가면 마케팅·교육·사내 커뮤니케이션 영상을 AI로 만드는 기업이 늘어날 수 있다. 영상 모델에서도 중국 빅테크 간 경쟁이 가열되면서 선택지는 늘고 가격은 내려가는 흐름이다.</p>
+    </div>
+    <div class="isu-box">
+      <div class="isu-label">
+        <span class="isu-area-tag">안전 사업</span>
+        <span class="isu-opp-tag">[모니터링]</span>
+      </div>
+      <p>영상 생성 비용이 내려가면 고객사의 안전교육·작업 절차 안내 영상을 AI로 만드는 수요가 생길 수 있다. Smart & Safety와 BizPTT를 쓰는 제조·건설 현장에 교육 콘텐츠 제작을 연계하는 시나리오를 검토해볼 만하다. 다만 중국산 모델은 데이터 반출과 보안 이슈가 있어 고객사 도입 시 별도 검토가 필요하다.</p>
+    </div>
+    <div class="source-link"><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nUnJUbjZxTzBaNmRabXhaNkNCRHR0MU41ZmFscWh0Q21pRXQ3bFdLLWptTU5XbmlrTExJV2d6di1yUUx0elJQbHJUclNMWWJOTVBvQVFYY1g2aHlK?oc=5" target="_blank" rel="noopener noreferrer">출처: 뉴스핌 →</a></div>
+  </section>
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">03</span>
+      <span class="section-tag tag-product">제품 업데이트</span>
+    </div>
+    <h3 class="news-title">캔바, 플랫폼 전체를 설계하는 AI 에이전트 '코라' 공개... 발표자료부터 영상까지 한 번에</h3>
+    <p class="news-body">캔바가 플랫폼 전반을 업그레이드하며 새 AI 에이전트 <strong>'코라(Cora)'</strong>를 선보였다. 코라는 캔바의 <strong>포맷과 툴을 깊이 이해</strong>하도록 설계돼, 더 효율적으로 더 나은 디자인을 만든다는 것이 회사 설명이다.
+
+코라는 캔바의 크리에이티브 스위트를 활용해 <strong>프레젠테이션, 문서, 시트, 웹사이트, SNS 게시물, 영상</strong> 등을 생성한다. 결과물 하나가 아니라 여러 형식을 하나의 에이전트가 넘나들며 만든다는 점이 특징이다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>SaaS 툴들이 기능 메뉴 중심 인터페이스에서 '에이전트에게 맡기는' 방식으로 옮겨가고 있다. 문서·시트·웹사이트까지 아우르는 에이전트는 오피스 업무 전반의 자동화로 이어진다. 직장인에게는 자료 제작 시간이 줄어드는 대신, 무엇을 만들지 지시하고 검수하는 능력이 더 중요해진다.</p>
+    </div>
+    <div class="isu-box">
+      <div class="isu-label">
+        <span class="isu-area-tag">HR 사업</span>
+        <span class="isu-opp-tag">[제품 강화]</span>
+      </div>
+      <p>기존 SaaS가 자사 데이터를 이해하는 에이전트를 붙이는 흐름은 WORKUP의 로드맵에도 참고가 된다. 인사 현황 요약, 근태 리포트, 결재 문서 초안 작성처럼 HR 데이터 위에서 돌아가는 에이전트형 기능을 외부 LLM과 연동해 단계적으로 추가하는 시나리오를 검토할 수 있다. HR 레퍼런스 500곳 이상의 업무 패턴이 기능 설계의 기반이 된다.</p>
+    </div>
+    <div class="source-link"><a href="https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch" target="_blank" rel="noopener noreferrer">출처: The Verge →</a></div>
+  </section>
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">04</span>
+      <span class="section-tag tag-industry">산업 동향</span>
+    </div>
+    <h3 class="news-title">다음, 600억 원 확보... '한국형 AI 검색' 속도 낸다</h3>
+    <p class="news-body">서울경제는 <strong>다음(Daum)이 600억 원의 투자금을 확보</strong>하고 <strong>'한국형 AI 검색'</strong> 개발에 속도를 낸다고 단독 보도했다. 글로벌 빅테크의 AI 검색 서비스가 국내 이용자를 빠르게 흡수하는 가운데, 국내 포털이 자금을 바탕으로 반격에 나서는 모습이다.
+
+검색 시장이 키워드 검색에서 AI가 답을 직접 정리해주는 방식으로 바뀌는 시점에서, 한국어 맥락과 국내 콘텐츠에 특화한 서비스를 앞세우겠다는 전략으로 해석된다.</p>
+    <p class="news-note">※ 참고: 투자금의 조달 주체와 구체적 사용 계획은 원문 확인이 필요하다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>AI 검색은 구글, OpenAI 등 글로벌 사업자가 선점한 영역이지만, 한국어 데이터와 국내 정보 접근성에서는 국내 사업자도 승부를 볼 여지가 있다. 600억 원은 글로벌 빅테크의 투자 규모와는 차이가 크므로, 전면전보다는 특화 영역 중심의 차별화가 현실적이다. 검색 방식 변화는 기업의 정보 탐색 방식에도 영향을 준다.</p>
+    </div>
+    <div class="isu-box">
+      <div class="isu-label">
+        <span class="isu-area-tag">AI 사업</span>
+        <span class="isu-opp-tag">[영업 기회]</span>
+      </div>
+      <p>AI 검색이 일상화되면 고객사 임직원도 사내 규정·인사 정보·업무 매뉴얼을 검색창에 묻듯 찾으려 한다. RAG 기반 챗봇과 HR AI Package를 사내 지식 검색 용도로 제안할 수 있는 시점이다. 제조·건설·금융 고객사의 규정 검색, 인사 FAQ 자동 응답을 중심으로 영업 시나리오를 준비할 만하다.</p>
+    </div>
+    <div class="source-link"><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE10WS1SbG1RWnFleGxzYzRQQl9SMjNWZjdyRXRrVW92UHloUTZ5TWV2OHFhQ0RxbzR6a1BiajBKd3ZBWmJaMndRNEY0TVJnS3hOenfSAVNBVV95cUxOdzNxOVRpUGFZclNlaC13bkMtNGFvSlFfRTRLM1FVaEIwazRoTnBhSG5NUkEtbGNSVm9DdmdodjZ1MUVNN1BfZ3d1N1ZvVEdxM0VLaw?oc=5" target="_blank" rel="noopener noreferrer">출처: 서울경제 →</a></div>
+  </section>
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">05</span>
+      <span class="section-tag tag-insight">글로벌 이슈</span>
+    </div>
+    <h3 class="news-title">MS 브래드 스미스 '인류는 AI에 대한 통제력을 잃었다'... 의회에 신속한 입법 촉구</h3>
+    <p class="news-body">마이크로소프트 사장 브래드 스미스가 화요일 워싱턴DC 행사에서 <strong>'우리가 만든 AI에 대해 인류는 집단적으로 통제력을 잃었다'</strong>고 경고했다. 그는 이에 대한 대응으로 <strong>신속한 입법</strong>을 주문했다.
+
+스미스는 미 의회의 <strong>권력 균형이 바뀌는 시점</strong>이라는 점을 언급하며 입법 논의의 적기임을 시사했다. 대학, 전력·수도 같은 유틸리티 등 <strong>모든 분야의 IT 팀</strong>이 AI를 둘러싼 부담을 안고 있다는 점도 짚었다.</p>
+    <p class="news-note">※ 참고: 스미스가 제안한 구체적인 입법 내용은 기사 요약에서 확인되지 않았다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>AI 모델을 만드는 빅테크의 핵심 인사가 공개적으로 규제를 요구했다는 점이 눈에 띈다. 12월 초 암호 체계 결함 공동 성명 등 최근 이어진 보안 이슈와 맞물려 AI 거버넌스 논의가 힘을 얻는 흐름이다. 기업 입장에서는 AI 도입 속도와 함께 책임·통제 체계를 갖췄는지가 점점 더 중요한 평가 기준이 된다.</p>
+    </div>
+    <div class="isu-box">
+      <div class="isu-label">
+        <span class="isu-area-tag">AI 사업</span>
+        <span class="isu-opp-tag">[리스크]</span>
+      </div>
+      <p>AI 규제 논의가 커질수록 고객사는 AI 도입 시 접근 권한, 로그 기록, 답변 근거 추적 같은 통제 기능을 요구할 가능성이 높다. 챗봇과 AI 플랫폼에 사용 이력 관리와 출처 표시 기능을 갖추면 제안 단계에서 차별 포인트가 될 수 있다. 반대로 이런 기능이 부족하면 금융·공공 고객 대상 영업에서 불리해질 수 있다.</p>
+    </div>
+    <div class="source-link"><a href="https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety" target="_blank" rel="noopener noreferrer">출처: The Verge →</a></div>
+  </section>
+  
+  <div class="isu-section">
+    <h2>이수시스템 인사이트</h2>
+    <p>오늘 뉴스는 이미지·영상·디자인 에이전트처럼 생성형 AI 활용이 업무 전반으로 번지는 흐름과, 통제와 규제를 요구하는 목소리가 동시에 커지는 흐름을 보여준다. 이수시스템은 다음의 AI 검색 투자로 커지는 사내 지식 검색 수요를 RAG 챗봇·HR AI Package 영업에 연결하고, 캔바 코라 같은 에이전트형 UX를 WORKUP 기능 로드맵에 참고할 수 있다. 동시에 고객사가 요구할 AI 통제·로그 관리 기능을 제품에 갖추는 것이 제조·금융·공공 영업의 경쟁력이 될 것이다.</p>
+  </div>
+
+  <div class="bottom-line">
+    <h2>오늘의 핵심 테이크어웨이</h2>
+    <ul class="action-list">
+      <li>AI 이미지와 디자인 툴은 <strong>'한 번 잘 만드는 것'에서 '내 스타일로 계속 만드는 것'</strong>으로 진화 중이다. 구글 나노 바나나 3의 커스텀 스타일과 캔바 코라가 같은 방향을 가리킨다.</li>
+      <li>AI 영상 시장은 화질 경쟁에서 <strong>길이와 가격 경쟁</strong>으로 넘어가고 있다. 알리바바 해피완이 바이트댄스를 겨냥했다.</li>
+      <li>국내에서는 다음이 <strong>600억 원을 확보해 한국형 AI 검색</strong>에 속도를 낸다. 검색 방식 변화는 사내 지식 검색 수요로도 이어진다.</li>
+      <li>MS 사장이 <strong>'통제력을 잃었다'며 입법을 촉구</strong>했다. AI 도입 시 권한·로그·책임 체계가 기업의 필수 요건이 될 수 있다.</li>
+    </ul>
+  </div>
+  </div><!-- /tab-ai -->
+
+  <div id="tab-it" class="tab-pane">
+  <div class="tldr">
+    <div class="tldr-label">오늘의 한 줄</div>
+    <p>삼성의 휴머노이드 참전으로 로봇 생태계 경쟁이 달아오르는 가운데, 대동은 1조 원 부채에 비상경영으로 대응하고 글로벌 AI 반도체·투자 리서치 스타트업은 대형 투자를 유치했다.</p>
+  </div>
+
+  
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">01</span>
+      <span class="section-tag tag-model">투자·펀딩</span>
+    </div>
+    <h3 class="news-title">포토닉 AI 칩 스타트업 Ceres, 6,500만 달러 시리즈 A 유치…상용화 가속</h3>
+    <p class="news-body">포토닉(광 기반) AI 칩을 개발하는 <strong>Ceres</strong>가 <strong>6,500만 달러</strong> 규모 <strong>시리즈 A</strong> 투자를 유치했다고 발표했다. 보도는 2026년 12월 9일 Unite.AI를 통해 전해졌다.
+
+이번 자금은 <strong>포토닉 AI 칩의 상용화</strong>에 쓰인다. 시리즈 A 단계에서 6,500만 달러는 비교적 큰 규모다.</p>
+    <p class="news-note">※ 참고: 투자 참여사와 기업가치 등 세부 조건은 제목 외 정보가 제공되지 않았다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>AI 연산 수요가 커지면서 전력·발열 한계를 넘기 위한 광 기반 반도체에 대한 투자가 늘고 있다. 국내 반도체·데이터센터 업계도 차세대 AI 칩 대안 기술의 상용화 속도를 눈여겨볼 필요가 있다.</p>
+    </div>
+    <div class="source-link"><a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxNYTk0TzhwRTh6MGNiemp3YWlONWpPcnZacFJjeUJJOTEzaEM0ejVPSnBJM1BSN1YwTzdQajdCX0VIZFVFQzlKZ2NaR0VtdFY5c3Zhc3FXT1JsR1JTUHYySlZjU3cyNkZNekNMZUhkZVNGMV9JWnNGZ2pCUldCVVVCR09FRno1a3JQUUk0Nzg3dTZBUQ?oc=5" target="_blank" rel="noopener noreferrer">출처: Unite.AI →</a></div>
+  </section>
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">02</span>
+      <span class="section-tag tag-model">투자·펀딩</span>
+    </div>
+    <h3 class="news-title">AI 투자 리서치 Reflexivity, 시리즈 C 5,200만 달러 조달…서비스 확대</h3>
+    <p class="news-body">AI 기반 투자 리서치 서비스 기업 <strong>Reflexivity</strong>가 <strong>시리즈 C</strong> 라운드에서 <strong>5,200만 달러</strong>를 조달했다. 2026년 12월 8일 보도됐다.
+
+조달 자금은 <strong>AI 투자 리서치 사업 확대</strong>에 투입된다. 금융 분석 분야에서 AI 활용이 확산되는 흐름을 보여주는 사례다.</p>
+    <p class="news-note">※ 참고: 주도 투자사와 기업가치 등은 확인되지 않았다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>금융·투자 리서치가 AI의 주요 상용화 영역으로 자리 잡고 있다. 국내 증권사와 핀테크도 AI 리서치 도구 도입과 내재화 전략을 점검할 시점이다.</p>
+    </div>
+    <div class="source-link"><a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxNNlgtQXRWb0h0T1IzWmtJekc5QkpyWm41RkZLVFdFY0ROeGpMT1FBVUhYbnlXM19fUkdxVEFTYXlSQ3ZZTFpDYWt3djZaVTFfU3hXS2lObDNiYlNsUkUzeUhGcWNoX21Lem5XSjZmR01IeDREU3RVU2g0SW1yandFWXVvZmg2TDl0MVlTXzBoVEh6UQ?oc=5" target="_blank" rel="noopener noreferrer">출처: Unite.AI →</a></div>
+  </section>
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">03</span>
+      <span class="section-tag tag-society">경영·인사</span>
+    </div>
+    <h3 class="news-title">대동, 1조 원 빚에 비상경영 돌입…임원 급여 반토막·희망퇴직 단행</h3>
+    <p class="news-body"><strong>대동</strong>이 약 <strong>1조 원</strong> 규모의 부채 부담 속에 <strong>비상경영</strong>에 들어갔다. 임원 급여를 <strong>절반으로 줄이고</strong> <strong>희망퇴직</strong>을 시행하기로 했다고 한국경제가 2026년 12월 8일 보도했다.
+
+임원 보수 삭감과 인력 구조조정을 동시에 꺼내 든 만큼 재무 부담 완화가 최우선 과제로 부상한 것으로 읽힌다.</p>
+    <p class="news-note">※ 참고: 희망퇴직 규모와 구체적인 재무 개선 계획은 확인되지 않았다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>고금리와 투자 부담이 이어지면서 스마트 농기계·미래 모빌리티 등 신사업에 자금을 쓰던 기업도 비용 구조 재점검에 나서고 있다. 향후 사업 포트폴리오 조정이나 자산 매각 등 후속 움직임이 이어질지 주목된다.</p>
+    </div>
+    <div class="source-link"><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE01TG5PWFRPR0RHTzJRTHRmODhtTVJHOEdlQ2Vkc3FDNmhKVTFpNWp0ZkFXSW5ISW9USmZDNDRXM29BRnk0STVoMDhwLTZHRlY0c1B1Y09HaG9pdw?oc=5" target="_blank" rel="noopener noreferrer">출처: 한국경제 →</a></div>
+  </section>
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">04</span>
+      <span class="section-tag tag-insight">사업 전략</span>
+    </div>
+    <h3 class="news-title">[단독] 삼성 휴머노이드 참전…로봇 협력사 쟁탈전 가열</h3>
+    <p class="news-body"><strong>삼성</strong>이 <strong>휴머노이드 로봇</strong> 개발에 본격 뛰어들면서 국내 <strong>로봇 협력사 확보 경쟁</strong>이 뜨거워지고 있다고 한국경제가 2026년 12월 8일 단독 보도했다.
+
+삼성의 참전으로 부품·소프트웨어 등 로봇 공급망 기업을 선점하려는 경쟁이 이전보다 치열해졌다.</p>
+    <p class="news-note">※ 참고: 협력사 명단과 삼성의 구체적 투자 규모는 확인되지 않았다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>대기업이 휴머노이드 시장에 가세하면 국내 로봇 부품·솔루션 기업에는 대형 고객 확보 기회가 생긴다. 한편 협력사 쟁탈전이 지분 투자나 인수합병 등으로 이어질 가능성도 열려 있다.</p>
+    </div>
+    <div class="source-link"><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KSmU2UkVWMnFkd0F1MFRXMS10RXk1VVN3N0JUUmpFQTFKY3MtNlZBd05kbE1VTU9MamlCUWo0dGljdXJfTlMtblFfZ1JlQ2lTZmRWN1dmaXpCQQ?oc=5" target="_blank" rel="noopener noreferrer">출처: 한국경제 →</a></div>
+  </section>
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">05</span>
+      <span class="section-tag tag-insight">사업 전략</span>
+    </div>
+    <h3 class="news-title">옐로펀트로봇 전영범 대표, 내년 로봇 판매·구독 사업 본격화…글로벌 원년 선언</h3>
+    <p class="news-body"><strong>옐로펀트로봇</strong>의 전영범 대표가 파이낸셜포스트 인터뷰에서 내년을 <strong>글로벌 원년</strong>으로 삼고 <strong>로봇 판매·구독 사업</strong>을 본격화하겠다고 밝혔다. 기사는 2026년 12월 9일 게재됐다.
+
+판매와 구독을 병행하는 사업 모델을 앞세워 해외 시장 공략에 나선다는 전략이다.</p>
+    <p class="news-note">※ 참고: 대상 시장과 목표 매출 등 구체적 수치는 확인되지 않았다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>초기 도입 비용 부담을 낮추는 구독형 모델은 로봇 산업의 확산 방식으로 주목받고 있다. 대기업의 휴머노이드 진출과 맞물려 국내 로봇 스타트업의 글로벌 진출 전략도 한층 구체화될 전망이다.</p>
+    </div>
+    <div class="source-link"><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE5jakxlbnFKdXNDUmw5WTJvV2VfWmJCWU02cVRobzdiTTFPdjVtcmtOaWxZWnhCbjRid0I5MW05TElXTEJEZWJ6MkNmV3Y1YlZQMDYtM3pDa0lXaFQ0aFZSNGZoaDZMc0hpQXhNLVR4LW1YU0FD?oc=5" target="_blank" rel="noopener noreferrer">출처: 파이낸셜포스트 →</a></div>
+  </section>
+
+  <div class="bottom-line">
+    <h2>오늘의 핵심 테이크어웨이</h2>
+    <ul class="action-list">
+      <li><strong>삼성의 휴머노이드 참전</strong>으로 국내 로봇 공급망 협력사 확보 경쟁이 본격화되고 있다.</li>
+      <li><strong>광 기반 AI 칩(Ceres 6,500만 달러)</strong>과 <strong>AI 투자 리서치(Reflexivity 5,200만 달러)</strong> 등 AI 인프라·응용 양쪽에서 대형 투자가 이어지고 있다.</li>
+      <li><strong>대동의 비상경영</strong>에서 보듯 고부채 기업은 비용 절감과 구조조정으로 방향을 틀고 있어, 업계 재편 가능성에 주목할 필요가 있다.</li>
+    </ul>
+  </div>
+  </div><!-- /tab-it -->
+
+  <footer class="footer">
+    <p>AI Daily Briefing — <span class="accent">바쁜 사람을 위한 3분 AI 뉴스</span></p>
+    <p style="margin-top: 8px;">2026.12.09 (수) | 매일 아침 업데이트</p>
+    <p style="margin-top: 8px;">© keyboard@kakao.com</p>
+  </footer>
+</div>
+<audio src="ai_briefing_2026_12_09.mp3" controls style="position:fixed;bottom:20px;right:20px;z-index:100;width:260px;border-radius:12px;box-shadow:0 4px 16px rgba(0,0,0,0.5);"></audio>
+<script>
+  const TAB_TITLES = {
+    'tab-ai': '오늘의 AI, 3분 안에 끝내기',
+    'tab-it': '국내 IT 회사 동향'
+  };
+  function switchTab(btn, id) {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById(id).classList.add('active');
+    document.getElementById('main-title').textContent = TAB_TITLES[id];
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    const audio = document.querySelector('audio');
+    if (audio) {
+      if (id === 'tab-it') {
+        audio.pause();
+        audio.style.display = 'none';
+      } else {
+        audio.style.display = '';
+      }
+    }
+  }
+</script>
+</body>
+</html>
