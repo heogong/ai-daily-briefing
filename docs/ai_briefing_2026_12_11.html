@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Daily Briefing — 2026.12.11 (금)</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:title" content="AI Daily Briefing — 2026.12.11 (금)">
+<meta property="og:description" content="바쁜 사람을 위한 3분 AI 뉴스">
+<meta property="og:image" content="og-image.png">
+<meta property="og:type" content="article">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Playfair+Display:wght@700;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0a0a0f;
+    --surface: #12121a;
+    --surface-2: #1a1a26;
+    --accent: #00e5a0;
+    --accent-dim: rgba(0,229,160,0.12);
+    --accent-glow: rgba(0,229,160,0.25);
+    --text: #e8e8ed;
+    --text-dim: #8888a0;
+    --text-muted: #555568;
+    --orange: #ff8844;
+    --blue: #4488ff;
+    --pink: #ff4488;
+    --yellow: #ffcc00;
+    --border: rgba(255,255,255,0.06);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Noto Sans KR', sans-serif;
+    font-weight: 400;
+    line-height: 1.75;
+    min-height: 100vh;
+    padding-bottom: 0;
+  }
+  .container { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+  .header {
+    padding: 60px 0 40px;
+    border-bottom: 1px solid var(--border);
+    position: relative;
+    overflow: hidden;
+  }
+  .header::before {
+    content: '';
+    position: absolute;
+    top: -100px; right: -100px;
+    width: 300px; height: 300px;
+    background: radial-gradient(circle, var(--accent-glow) 0%, transparent 70%);
+    pointer-events: none;
+    animation: pulse 4s ease-in-out infinite;
+  }
+  @keyframes pulse { 0%, 100% { opacity: 0.3; } 50% { opacity: 0.6; } }
+  .header-top { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
+  .logo-mark {
+    width: 36px; height: 36px;
+    background: var(--accent);
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 500; font-size: 14px; color: var(--bg);
+  }
+  .brand-name {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px; font-weight: 500;
+    color: var(--text-dim);
+    letter-spacing: 2px; text-transform: uppercase;
+  }
+  .header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px; font-weight: 900; line-height: 1.15;
+    margin-bottom: 12px;
+    background: linear-gradient(135deg, var(--text) 0%, var(--accent) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .date-line {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px; color: var(--text-muted);
+    display: flex; align-items: center; gap: 12px;
+  }
+  .date-line .dot {
+    width: 6px; height: 6px;
+    background: var(--accent); border-radius: 50%;
+    animation: blink 2s ease-in-out infinite;
+  }
+  @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+  .tldr { padding: 32px 0; border-bottom: 1px solid var(--border); }
+  .tldr-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px; color: var(--accent);
+    letter-spacing: 3px; text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+  .tldr p { font-size: 17px; font-weight: 500; line-height: 1.8; }
+  .section { padding: 40px 0; border-bottom: 1px solid var(--border); }
+  .section:last-child { border-bottom: none; }
+  .section-header { display: flex; align-items: center; gap: 12px; margin-bottom: 28px; }
+  .section-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px; font-weight: 900; color: var(--accent); line-height: 1;
+  }
+  .section-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px; letter-spacing: 2px; text-transform: uppercase;
+    padding: 4px 10px; border-radius: 4px; font-weight: 500;
+  }
+  .tag-model { background: rgba(68,136,255,0.15); color: var(--blue); }
+  .tag-product { background: rgba(0,229,160,0.12); color: var(--accent); }
+  .tag-society { background: rgba(255,68,136,0.15); color: var(--pink); }
+  .tag-industry { background: rgba(255,136,68,0.15); color: var(--orange); }
+  .tag-insight { background: rgba(255,204,0,0.15); color: var(--yellow); }
+  .news-title { font-size: 22px; font-weight: 700; line-height: 1.4; margin-bottom: 16px; }
+  .news-body {
+    font-size: 15px; line-height: 1.85; margin-bottom: 16px; font-weight: 300;
+    overflow-wrap: break-word; word-break: break-word;
+  }
+  .news-body strong { color: var(--accent); font-weight: 500; }
+  .news-note {
+    font-size: 12.5px; line-height: 1.7; color: var(--text-dim);
+    margin: -6px 0 16px; font-weight: 300;
+  }
+  .insight-box {
+    background: var(--surface-2);
+    border-left: 3px solid var(--accent);
+    padding: 16px 20px; border-radius: 0 8px 8px 0; margin-top: 16px;
+  }
+  .insight-box .label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px; color: var(--accent);
+    letter-spacing: 2px; text-transform: uppercase; margin-bottom: 8px;
+  }
+  .insight-box p { font-size: 14px; line-height: 1.75; font-weight: 400; }
+  .isu-box {
+    background: rgba(255,136,68,0.08);
+    border-left: 3px solid var(--orange);
+    padding: 10px 14px; border-radius: 0 6px 6px 0; margin-top: 12px;
+  }
+  .isu-box .isu-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px; color: var(--orange);
+    letter-spacing: 2px; text-transform: uppercase; margin-bottom: 6px;
+  }
+  .isu-area-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px; padding: 2px 8px; border-radius: 3px;
+    background: rgba(255,136,68,0.15); color: var(--orange);
+    margin-right: 6px;
+  }
+  .isu-opp-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px; padding: 2px 8px; border-radius: 3px;
+    background: rgba(255,204,0,0.15); color: var(--yellow);
+  }
+  .source-link { margin-top: 10px; text-align: right; }
+  .source-link a { font-size: 12px; color: var(--text-muted); text-decoration: none; }
+  .source-link a:hover { color: var(--text-dim); }
+  .isu-section {
+    padding: 40px 0; border-top: 2px solid var(--orange); margin-top: 20px;
+  }
+  .isu-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px; font-weight: 700; margin-bottom: 16px; color: var(--orange);
+  }
+  .isu-section p { font-size: 15px; line-height: 1.85; font-weight: 300; }
+  .bottom-line {
+    padding: 40px 0; border-top: 2px solid var(--accent); margin-top: 20px;
+  }
+  .bottom-line h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px; font-weight: 700; margin-bottom: 20px; color: var(--accent);
+  }
+  .bottom-line p { font-size: 15px; line-height: 1.85; font-weight: 300; margin-bottom: 12px; }
+  .action-list { list-style: none; margin-top: 20px; }
+  .action-list li {
+    position: relative; padding: 10px 0 10px 24px;
+    font-size: 14px; font-weight: 400; line-height: 1.7;
+  }
+  .action-list li::before {
+    content: '→'; position: absolute; left: 0;
+    color: var(--accent); font-family: 'JetBrains Mono', monospace; font-weight: 500;
+  }
+  .action-list li strong { color: var(--accent); font-weight: 500; }
+  .footer {
+    padding: 40px 0; text-align: center;
+    color: var(--text-muted); font-size: 12px;
+    font-family: 'JetBrains Mono', monospace;
+    border-top: 1px solid var(--border);
+  }
+  .footer .accent { color: var(--accent); }
+  .tab-nav {
+    display: flex;
+    gap: 0;
+    border-bottom: 2px solid var(--border);
+    margin-top: 8px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--bg);
+  }
+  .tab-btn {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase;
+    padding: 16px 20px;
+    background: none; border: none;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -2px;
+    color: var(--text-muted);
+    cursor: pointer;
+    transition: color 0.2s, border-color 0.2s;
+    white-space: nowrap;
+  }
+  .tab-btn.active { color: var(--accent); border-bottom-color: var(--accent); }
+  .tab-btn:hover:not(.active) { color: var(--text-dim); }
+  .tab-pane { display: none; }
+  .tab-pane.active { display: block; }
+  .tab-empty {
+    padding: 80px 0; text-align: center;
+    color: var(--text-muted);
+    font-family: 'JetBrains Mono', monospace; font-size: 13px;
+  }
+  .tab-empty .empty-icon { font-size: 36px; margin-bottom: 16px; opacity: 0.3; }
+  .tab-empty p { line-height: 2; }
+  .tab-empty .coming { color: var(--accent); }
+  @media (max-width: 600px) {
+    .header h1 { font-size: 30px; }
+    .news-title { font-size: 19px; }
+    .container { padding: 0 16px; }
+    .header { padding: 40px 0 30px; }
+    .tab-btn { font-size: 10px; padding: 14px 14px; letter-spacing: 1px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="header-top">
+      <div class="logo-mark">AI</div>
+      <span class="brand-name">Daily Briefing</span>
+    </div>
+    <h1 id="main-title">오늘의 AI, 3분 안에 끝내기</h1>
+    <div class="date-line">
+      <span class="dot"></span>
+      <span>2026.12.11 (금) — 바쁜 당신을 위한 AI 핵심 브리핑</span>
+    </div>
+  </header>
+
+  <nav class="tab-nav">
+    <button class="tab-btn active" onclick="switchTab(this,'tab-ai')">오늘의 AI 브리핑</button>
+    <button class="tab-btn" onclick="switchTab(this,'tab-it')">국내 IT 회사 동향</button>
+  </nav>
+
+  <div id="tab-ai" class="tab-pane active">
+  <div class="tldr">
+    <div class="tldr-label">오늘의 한 줄</div>
+    <p>AI가 말을 받아적고, 위험한 대화를 끊고, 세금신고까지 대신 도와주는 단계로 넘어가면서 전기·물 사용량 같은 비용 공개 압박도 함께 커지고 있습니다.</p>
+  </div>
+
+  
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">01</span>
+      <span class="section-tag tag-model">모델 릴리스</span>
+    </div>
+    <h3 class="news-title">구글, 제미나이 앱에 음성 받아쓰기 전용 모델 2종 탑재... 전문용어 1,000개까지 등록</h3>
+    <p class="news-body">구글이 오디오 전사(받아쓰기)용 AI 모델 2종, <strong>Gemini Transcribe Live 1</strong>과 <strong>Gemini Transcribe 1</strong>을 공개했습니다. 두 모델은 제미나이 앱 안에서 바로 쓸 수 있습니다.
+
+구글은 두 모델이 <strong>더 높은 정확도</strong>를 제공하며, 사용자가 최대 <strong>1,000개의 맞춤 용어</strong>를 추가할 수 있다고 밝혔습니다. 회사 고유 용어나 제품명, 인명처럼 일반 모델이 자주 틀리는 단어를 미리 등록해 인식률을 높이는 방식입니다. 이름에서 보이듯 실시간 전사용(Live)과 일반 전사용 모델로 나뉩니다.</p>
+    <p class="news-note">※ 참고: 앱 내 제공은 확인되나 기업용 API 제공 여부와 한국어 지원 수준은 별도 확인이 필요합니다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>범용 챗봇 안에 받아쓰기 전용 모델이 들어오면서 회의록, 통화 기록, 인터뷰 정리 같은 업무가 별도 도구 없이 처리되는 흐름이 강해집니다. 맞춤 용어 등록은 업종별 전문용어 때문에 음성 AI 도입을 망설이던 현장의 걸림돌을 줄여줍니다. 직장인에게는 회의록 작성 같은 반복 업무가 더 빨리 자동화된다는 뜻이고, 음성 인식은 이제 모델 성능보다 우리 회사 용어를 얼마나 잘 반영하느냐로 경쟁하는 국면입니다.</p>
+    </div>
+    <div class="isu-box">
+      <div class="isu-label">
+        <span class="isu-area-tag">AI 사업</span>
+        <span class="isu-opp-tag">[제품 강화]</span>
+      </div>
+      <p>HR AI Package와 RAG 챗봇에 음성 입력·회의 기록 기능을 붙일 때 참고할 수 있는 사례입니다. 맞춤 용어 사전 방식은 고객사별 조직명, 직급, 사내 제도명을 등록해 인식률을 올리는 기능으로 응용할 수 있습니다. 제조·건설 고객의 현장 회의나 면접 녹취 정리 시나리오를 제안할 때 외부 전사 모델을 연동하는 형태로 접근하는 것이 현실적입니다.</p>
+    </div>
+    <div class="source-link"><a href="https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model" target="_blank" rel="noopener noreferrer">출처: The Verge →</a></div>
+  </section>
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">02</span>
+      <span class="section-tag tag-product">제품 업데이트</span>
+    </div>
+    <h3 class="news-title">ChatGPT, 폭력 위험 대화에 경고 띄우고 대화 종료·계정 정지까지... 테스트에서 위험 메시지 43% 감소</h3>
+    <p class="news-body">OpenAI가 ChatGPT에 <strong>폭력 위험이 있는 대화</strong>를 다루는 새 안전장치를 공개했습니다. 사용자가 폭력에 대해 지속적이고 우려스러운 관심을 보이면 <strong>대화창 내 자동 경고</strong>를 띄우고, 대화를 종료하거나 <strong>계정 이용을 일시 정지</strong>할 수 있습니다.
+
+OpenAI는 테스트에서 이 보호 기능이 켜진 계정이 타인에게 해를 끼칠 위험을 시사하는 것으로 분류된 메시지를 <strong>43% 적게</strong> 보냈다고 밝혔습니다. 같은 날 미국에서는 법원이 8명을 숨지게 한 10대 총격범과 ChatGPT의 대화 일부를 공개했다는 보도도 나왔습니다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>AI 챗봇이 단순 답변 도구를 넘어 위험 징후를 감지하고 개입하는 주체로 요구받는 흐름이 뚜렷해졌습니다. 챗봇 대화가 법정에서 증거로 공개되는 사례까지 나오면서 서비스 사업자의 책임 범위가 넓어지고 있습니다. 이제 위험 대화 감지, 대화 차단, 계정 제한은 챗봇 서비스의 기본 요건이 되어가고 있습니다. 사내 챗봇을 도입하는 기업도 직원이 입력한 민감한 내용을 어떻게 다룰지 정책을 정해야 합니다.</p>
+    </div>
+    <div class="isu-box">
+      <div class="isu-label">
+        <span class="isu-area-tag">AI 사업</span>
+        <span class="isu-opp-tag">[제품 강화]</span>
+      </div>
+      <p>RAG 챗봇과 HR AI Package를 고객사에 공급할 때 위험·부적절 대화 감지와 담당자 에스컬레이션 기능을 기본 옵션으로 제안할 수 있는 근거입니다. 직장 내 괴롭힘이나 고충 상담 챗봇에서 심각한 표현이 나오면 인사 담당자에게 알림을 보내는 시나리오를 WORKUP 상담 기능과 묶어 설명하기 좋습니다. 대화 로그 보관과 열람 권한 정책도 함께 정리해 두면 보안 민감도가 높은 금융·공공 고객 대응에 도움이 됩니다.</p>
+    </div>
+    <div class="source-link"><a href="https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations" target="_blank" rel="noopener noreferrer">출처: The Verge →</a></div>
+  </section>
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">03</span>
+      <span class="section-tag tag-industry">산업 동향</span>
+    </div>
+    <h3 class="news-title">OpenAI, 'ChatGPT 질문 하나에 전기·물 얼마나 쓰는지' 공개... AI의 숨은 비용에 숫자가 붙었다</h3>
+    <p class="news-body">OpenAI가 ChatGPT에서 <strong>질문 한 건당 소비되는 전력과 물의 양</strong>을 공개했다고 여러 매체가 전했습니다. 그동안 AI 사업자들은 서비스 단위의 에너지·물 사용량을 구체적으로 밝히지 않아 외부 추정치에 의존해 왔습니다.
+
+뉴스레터 Superpower Daily는 이를 'OpenAI가 ChatGPT의 전력 사용에 숫자를 붙였다'고 소개했습니다. 데이터센터 전력난과 지역 반발이 커지는 상황에서 AI 서비스의 환경 비용이 처음으로 사업자 발표 수치로 논의 대상이 됐습니다.</p>
+    <p class="news-note">※ 참고: 기사 요약에서 구체적인 수치는 확인되지 않아 원문 수치 확인이 필요합니다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>AI 사용량이 늘수록 전기와 물 소비가 커지는 만큼, 사업자 공식 수치가 나오면 기업이 AI 사용에 따른 환경 영향을 계산하고 공시에 반영하기 쉬워집니다. 앞으로 AI 서비스 비교 기준에 성능과 가격뿐 아니라 에너지 효율이 들어올 가능성이 큽니다. 직장인 입장에서도 AI를 많이 쓰는 조직일수록 비용과 탄소 관리 항목이 하나 더 생긴다는 의미입니다.</p>
+    </div>
+    <div class="isu-box">
+      <div class="isu-label">
+        <span class="isu-area-tag">ESG 사업</span>
+        <span class="isu-opp-tag">[모니터링]</span>
+      </div>
+      <p>ESGable의 온실가스 관리(Scope 1·2·3) 항목에 고객사의 클라우드·AI 서비스 사용에 따른 간접 배출을 반영할 수 있는지 검토해 볼 만한 계기입니다. 고객사가 AI를 본격 도입하면 이 부분 산정 문의가 늘 수 있습니다. 당장은 공개 수치의 단위와 산정 방식을 확인하고 NCP 등 클라우드 사업자별 배출 데이터 제공 여부를 점검하는 정도가 현실적입니다.</p>
+    </div>
+    <div class="source-link"><a href="https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRm9DdHdvODFNeVB2QnRtY3llb3JDNnJBTlIyM21jN2hfb0tZeXdDdXB6TmFGS0hUai13OFkwVkgzZGJzR3hOaXk4aWVfN0d6U1pOMjJaQWpqX01zbnM5b2dVVDFETmhwcHc5Y05ubWc2LTVUY09iRmtMajZIcmR6RlAxWEdCM050VEg2bEdJUDdVdDU3SkhINkd6NElNbXBOWk1kQVlnTlg4d0h3OXpTUm5ZWTF0OFpKaGdZbHNTaHZhQlhZOWFUNzljT0hRUjRCZWxsVGpkNmRXdUtBVThnV2E2T1RNQlNabzdJZ0Q4TQ?oc=5" target="_blank" rel="noopener noreferrer">출처: Bankingnews →</a></div>
+  </section>
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">04</span>
+      <span class="section-tag tag-society">일자리·사회</span>
+    </div>
+    <h3 class="news-title">'AI와 대화만으로 세금신고 끝'... 국세청, 2027년부터 대화형 신고 시스템 구축</h3>
+    <p class="news-body">국세청이 <strong>AI와 대화만으로 세금신고를 마칠 수 있는 시스템</strong>을 <strong>2027년부터</strong> 구축한다고 조세정책 TF 콜로키움에서 소개됐습니다. 복잡한 신고서를 직접 채우지 않고 AI와 질의응답을 주고받으며 신고를 진행하는 방식입니다.
+
+세무 행정에서도 AI가 사람을 대신해 안내와 서류 작성을 돕는 서비스가 정부 차원의 구축 과제로 올라왔다는 점이 핵심입니다. 납세자는 세법 용어를 몰라도 말로 설명하면 신고를 끝낼 수 있게 됩니다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>정부가 대화형 AI를 핵심 대민 서비스에 도입하기 시작하면 공공 부문의 AI 전환 수요가 민원·세무·복지 등 다른 분야로 번질 가능성이 큽니다. 세금신고는 정확성과 개인정보 보호 요구가 높은 영역이라 공공 챗봇의 신뢰성 기준이 이 사례를 중심으로 만들어질 수 있습니다. 일반 직장인에게는 연말정산이나 종합소득세 신고가 점점 질문하고 답하는 방식으로 바뀐다는 뜻입니다.</p>
+    </div>
+    <div class="isu-box">
+      <div class="isu-label">
+        <span class="isu-area-tag">AI 사업</span>
+        <span class="isu-opp-tag">[정부 사업]</span>
+      </div>
+      <p>공공 부문의 대화형 AI 수요가 구체화되는 신호이므로 공공 고객 대상 RAG 챗봇 제안에 활용할 수 있습니다. 규정·법령 문서를 근거로 답하는 RAG 방식은 세무·민원 분야와 잘 맞아 기존 챗봇 레퍼런스를 앞세운 영업 시나리오를 만들 수 있습니다. 민간에서는 WORKUP 고객을 대상으로 연말정산 질의응답 챗봇을 제안하는 소규모 영업 아이템으로 이어 볼 수 있습니다. 다만 국세청 사업 자체는 대형 SI 중심으로 발주될 가능성이 높아 하도급이나 파트너 참여 형태를 먼저 살펴보는 것이 현실적입니다.</p>
+    </div>
+    <div class="source-link"><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE9McnVSMFFkYTM1d05CWXpFaHRNNUJkRmJGT0piUU05VEd3NENTZXZrYUloZ241Z3BYM2FWR2wzOWFGbWVkTmxXZG5SanlYTk5Tb3B4STdtYjBaZEFqbTZWRlNHaw?oc=5" target="_blank" rel="noopener noreferrer">출처: 조세금융신문 →</a></div>
+  </section>
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">05</span>
+      <span class="section-tag tag-industry">산업 동향</span>
+    </div>
+    <h3 class="news-title">타임지 '올해의 인물'에 앤스로픽 CEO 다리오 아모데이... AI 안전 담론의 중심에 서다</h3>
+    <p class="news-body">타임(TIME)이 앤스로픽의 공동창업자이자 CEO인 <strong>다리오 아모데이</strong>를 <strong>2026년 올해의 인물</strong>로 선정했다고 여러 매체가 전했습니다. AI 기업 경영자가 올해의 인물로 꼽힌 것은 AI가 산업과 사회 전반의 핵심 주제가 됐음을 보여줍니다.
+
+같은 시기 앤스로픽을 둘러싼 이슈도 이어지고 있습니다. 미국 FLI의 AI 안전 평가에서 앤스로픽이 C 등급으로 1위를 했고 OpenAI는 3위로 내려갔다는 보도가 나왔습니다. 하버드 법대 교수가 설계한 앤스로픽의 독특한 지배구조(장기이익신탁이 이사 다수를 선임·해임)도 조명되고 있습니다.</p>
+    <p class="news-note">※ 참고: 타임 선정 사유의 세부 내용은 기사 요약에서 확인되지 않았습니다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>기업용 AI 시장에서 모델 성능만큼 안전성과 지배구조, 신뢰성이 선택 기준으로 떠오르고 있습니다. 1위조차 C 등급이라는 FLI 평가는 업계 전반의 안전 수준이 아직 낮다는 신호이기도 합니다. 기업 고객이 AI 공급사를 고를 때 사고 대응과 투명성 같은 항목을 계약 단계에서 따져볼 필요가 커졌습니다. 한 회사에 의존하기보다 여러 모델을 상황에 따라 바꿔 쓰는 구조가 안전한 선택으로 여겨지는 배경입니다.</p>
+    </div>
+    <div class="isu-box">
+      <div class="isu-label">
+        <span class="isu-area-tag">AI 사업</span>
+        <span class="isu-opp-tag">[모니터링]</span>
+      </div>
+      <p>기업용 AI 플랫폼과 챗봇을 제안할 때 특정 LLM에 묶이지 않고 Claude 등 여러 외부 모델을 교체해 연결할 수 있는 구조를 강점으로 설명할 수 있습니다. 금융·공공 고객은 모델 안전성과 공급사 신뢰도를 따지는 경우가 많아, 모델별 안전 평가와 데이터 처리 방식을 비교한 자료를 영업 단계에서 준비해 두면 유용합니다. 당장 제품 변경은 필요 없으며 모델 공급사별 정책 변화를 모니터링하는 수준으로 충분합니다.</p>
+    </div>
+    <div class="source-link"><a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxNS3p6RnFaS2traE5nbXFJU0c1UGJrMEpfMktjelB0U0UwM0dUa2xnRFFlY0NmZVJFMi1jWnVLVzYxZF9UQThQTmFiN2NDeGgybkJ6OGpRWkdodHNHNS1aOXptOEN0aWxuNW1WVVAzR1BKcE9iNU5aeWNnemNja1YwdGhSR1kta1VnY3JmUlZnSXVJN003Qnc?oc=5" target="_blank" rel="noopener noreferrer">출처: Pasquale Pillitteri →</a></div>
+  </section>
+  
+  <div class="isu-section">
+    <h2>이수시스템 인사이트</h2>
+    <p>오늘 뉴스는 AI 챗봇의 안전 장치와 공공 서비스 도입이 구체화되는 흐름을 보여줍니다. 국세청 대화형 세금신고는 공공 대상 RAG 챗봇 영업의 명분이 되고, 위험 대화 대응 사례는 HR AI Package와 WORKUP 상담 기능에 에스컬레이션 옵션을 더하는 근거가 됩니다. 한편 AI의 전기·물 사용량 공개는 ESGable의 Scope 3 항목과 연결해 지켜볼 만한 주제입니다.</p>
+  </div>
+
+  <div class="bottom-line">
+    <h2>오늘의 핵심 테이크어웨이</h2>
+    <ul class="action-list">
+      <li><strong>음성 받아쓰기도 범용 AI 앱 안으로</strong> 들어왔습니다. 회사 전문용어 1,000개를 등록할 수 있어 회의록·통화 기록 자동화가 한 걸음 가까워졌습니다.</li>
+      <li>AI 챗봇에게 <strong>위험 대화를 감지해 개입할 책임</strong>이 요구되고 있습니다. 사내 챗봇을 쓰는 기업은 위험 대화 대응과 로그 관리 정책을 미리 정해야 합니다.</li>
+      <li><strong>국세청이 2027년부터 대화형 세금신고</strong>를 구축합니다. 공공 서비스의 AI 전환이 민원 분야 전반으로 번질 신호로 볼 수 있습니다.</li>
+    </ul>
+  </div>
+  </div><!-- /tab-ai -->
+
+  <div id="tab-it" class="tab-pane">
+  <div class="tldr">
+    <div class="tldr-label">오늘의 한 줄</div>
+    <p>글로벌 AI 스타트업에 수억 달러 규모 투자가 몰리는 가운데, 국내 금융권은 CEO 교체와 AI 전담 조직 확대로 연말 인사 시즌을 맞았습니다.</p>
+  </div>
+
+  
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">01</span>
+      <span class="section-tag tag-model">투자·펀딩</span>
+    </div>
+    <h3 class="news-title">금융 AI 스타트업 Rogo, 기업가치 37억 5천만 달러에 4억 달러 시리즈 E 유치</h3>
+    <p class="news-body">금융 AI 기업 <strong>Rogo</strong>가 <strong>4억 달러</strong> 규모 <strong>시리즈 E</strong> 투자를 유치했습니다. 투자 후 기업가치는 <strong>37억 5천만 달러</strong>입니다. 조달 자금은 금융 AI 사업 확장에 쓰일 예정입니다.
+
+시리즈 E 단계에서 4억 달러 규모의 라운드가 성사됐다는 점에서, 금융 특화 AI 솔루션에 대한 투자 수요가 크다는 것을 알 수 있습니다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>범용 AI 모델 경쟁에서 금융 같은 전문 영역에 특화한 AI로 투자 관심이 옮겨가고 있습니다. 국내 금융권의 AI 전환 수요와 핀테크·AI 스타트업의 사업 방향에도 참고가 될 만합니다.</p>
+    </div>
+    <div class="source-link"><a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxQRW55QzlleS1IV000ZHZhWVdkRThLaHNqX05pY04tRWlXNF8yVDNBNkYtOFlJaGJoZmVPV0s2a1V6OGxlSFZ2bUlGazhBVV9vd3EwNU1oNWptM1BEMnBVck83Um9PSENiS1JIX2x3VDZWTlJjV1ZleGotR0JMY2lxUVZrSWJORzBRSTdYR0NJd1lwNzBUcGFN?oc=5" target="_blank" rel="noopener noreferrer">출처: Unite.AI →</a></div>
+  </section>
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">02</span>
+      <span class="section-tag tag-model">투자·펀딩</span>
+    </div>
+    <h3 class="news-title">ZaiNar, 기업가치 35억 달러에 1억 9천만 달러 시리즈 A2 유치…통신사 배포 확대</h3>
+    <p class="news-body"><strong>ZaiNar</strong>가 <strong>1억 9천만 달러</strong> 규모 <strong>시리즈 A2</strong> 투자를 유치했습니다. 투자 후 기업가치는 <strong>35억 달러</strong>입니다.
+
+회사는 이번 자금을 <strong>통신사 대상 배포 확대</strong>에 활용할 계획입니다. 초기 라운드 단계에서 통신 인프라 기술이 대형 가치평가를 받았다는 점이 눈에 띕니다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>통신 인프라 기술이 AI 시대의 핵심 투자처로 부상하고 있습니다. 통신사와의 협력을 전제로 한 기술 기업에 대한 평가가 높아지고 있어, 국내 통신 3사의 해외 기술 파트너십 전략에도 영향을 줄 수 있습니다.</p>
+    </div>
+    <div class="source-link"><a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxPbkNwTF9xSlVSTklFNjVoU1lzZDdMY0M3M1ZUX0c2bFhlOFVtWnRUc2FrTmdUUFdsWWFsSGlLSnA1ZTUyMnRweDdmQzJWM2FGMEpLX1J5Sk5wd0VWX0phRG8ydFo0RHp1eGtoSHVIcXc4UFJFckh3M0RXRDBrSE96RlNmZHNiTHZqT3EtX0VZSEtuX3dM?oc=5" target="_blank" rel="noopener noreferrer">출처: Unite.AI →</a></div>
+  </section>
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">03</span>
+      <span class="section-tag tag-model">투자·펀딩</span>
+    </div>
+    <h3 class="news-title">투자부터 IPO까지…대만, 韓 기업·시장에 러브콜</h3>
+    <p class="news-body">대만 자본과 기업이 <strong>투자부터 IPO까지</strong> 여러 방식으로 <strong>한국 시장</strong>에 접근하고 있다는 보도가 나왔습니다. 대만이 한국을 협력 및 자금 조달 거점으로 보고 있다는 내용입니다.
+
+한국 증시와 기업에 대한 대만 측의 관심이 투자와 상장 등 다양한 형태로 구체화되고 있습니다.</p>
+    <p class="news-note">※ 참고: 구체적인 투자 규모와 대상 기업은 원문에서 확인이 필요합니다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>대만은 반도체와 IT 하드웨어 공급망의 핵심 축입니다. 한국과 대만 간 자본 교류가 늘면 반도체·AI 인프라 분야의 합작 투자와 지분 제휴가 확대될 가능성이 있습니다.</p>
+    </div>
+    <div class="source-link"><a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxQd3RBd2xrRnYxajltem9XVk44Zm9KeVJqT3E1SktXQ3ZWNUhLeEFNNWU5NkFPbFdoMXVxWDFxZ3Nld0hMTnNLSnNOR0FEZ254QXZsc19hREJrRnpoLUFpYlUwZU5vS1BfbnFkRlZlejlDNER6d2xHZVVwOGVGT1M0cQ?oc=5" target="_blank" rel="noopener noreferrer">출처: 이데일리 →</a></div>
+  </section>
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">04</span>
+      <span class="section-tag tag-society">경영·인사</span>
+    </div>
+    <h3 class="news-title">KB금융, 손보·신탁·데이타시스템 CEO 교체…증권은 강진두 단독대표 체제</h3>
+    <p class="news-body"><strong>KB금융</strong>이 계열사 CEO 인사를 단행했습니다. <strong>손해보험·신탁·KB데이타시스템</strong>의 대표가 교체됩니다. <strong>KB증권</strong>은 <strong>강진두 단독대표 체제</strong>로 운영됩니다.
+
+IT 계열사인 <strong>KB데이타시스템</strong>의 수장이 바뀌면서 그룹 차원의 IT·디지털 전략에 변화가 생길지 관심이 쏠립니다.</p>
+    <p class="news-note">※ 참고: 신임 대표의 이름과 약력은 원문에서 확인이 필요합니다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>금융지주의 연말 CEO 인사는 그룹의 AI·디지털 전환 방향을 보여주는 신호입니다. 증권 부문이 단독대표 체제로 정리된 점은 의사결정 구조를 단순화하려는 흐름으로 읽힙니다.</p>
+    </div>
+    <div class="source-link"><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE81aXlRUjVuUHB2blVJbzFDUm56LUNDVVVoZ1dOQnJ1UUJ0enZDa21rR0FITFJiWXAtZV9XakJwLUV4ZDFadEV3Y1czYzNUQWpFb3oxdUdXTGJWNUFpLU5VNzZGRnhKSmRFbzV4NWNVTjk3N0NR?oc=5" target="_blank" rel="noopener noreferrer">출처: 뉴데일리 경제 →</a></div>
+  </section>
+  <section class="section">
+    <div class="section-header">
+      <span class="section-number">05</span>
+      <span class="section-tag tag-society">경영·인사</span>
+    </div>
+    <h3 class="news-title">NH투자증권, 2027년 조직개편·임원인사 단행…AI 전담 조직 확대</h3>
+    <p class="news-body"><strong>NH투자증권</strong>이 <strong>2027년 조직개편과 임원인사</strong>를 단행했습니다. 핵심은 <strong>AI 전담 조직 확대</strong>로, 회사는 <strong>AI 전환 가속화</strong>를 내세웠습니다.
+
+증권업계에서 AI를 별도 조직 단위로 키우는 움직임이 이어지고 있으며, NH투자증권도 인사와 조직 개편에 이를 반영했습니다.</p>
+    <div class="insight-box">
+      <div class="label">시사점</div>
+      <p>금융사가 AI를 일부 부서의 실험이 아니라 전사 조직 개편의 축으로 삼고 있습니다. 증권업계의 AI 인력 확보 경쟁과 IT 솔루션 수요 확대로 이어질 수 있습니다.</p>
+    </div>
+    <div class="source-link"><a href="https://news.google.com/rss/articles/CBMickFVX3lxTE42MFR6VW9SN1JBSVM4QjZiai13LWRObHRUUHZmcUQxd1FoaDZlMmxDcVRtSzlzbEh2aDA4Z2NfcHMwU3VnVmhwTlJxTThVYWx0bGhKQnVST3dITy1zUk5lRFNUMU1Zb3ZJWDlUODNNaFMxQdIBdkFVX3lxTE1CdUthUmw4VmZFOUhrVndoZUZMUTdBbnkzZXNMOERuSW5JVlc5b1VfTTkwWEdVVFJJMUw4S2xJeF9PSG15SlNaVnpPSnBZdjk1TGVXZjdHNEU3UTZlRnpYODBFdWFzeUxGWlJoWjdfVENXMUtSX1E?oc=5" target="_blank" rel="noopener noreferrer">출처: 포춘코리아 →</a></div>
+  </section>
+
+  <div class="bottom-line">
+    <h2>오늘의 핵심 테이크어웨이</h2>
+    <ul class="action-list">
+      <li><strong>Rogo(4억 달러)·ZaiNar(1억 9천만 달러)</strong> 등 AI·통신 인프라 기업에 대형 투자가 이어지며, 투자 관심이 전문 분야 특화 기술로 이동하고 있습니다.</li>
+      <li><strong>대만 자본의 한국 투자·IPO 접근</strong>이 늘면서 반도체·AI 공급망 중심의 한-대만 협력 확대 가능성이 커졌습니다.</li>
+      <li><strong>KB금융 CEO 교체와 NH투자증권의 AI 전담 조직 확대</strong>는 금융권 연말 인사가 AI 전환에 맞춰지고 있음을 보여줍니다.</li>
+    </ul>
+  </div>
+  </div><!-- /tab-it -->
+
+  <footer class="footer">
+    <p>AI Daily Briefing — <span class="accent">바쁜 사람을 위한 3분 AI 뉴스</span></p>
+    <p style="margin-top: 8px;">2026.12.11 (금) | 매일 아침 업데이트</p>
+    <p style="margin-top: 8px;">© keyboard@kakao.com</p>
+  </footer>
+</div>
+<audio src="ai_briefing_2026_12_11.mp3" controls style="position:fixed;bottom:20px;right:20px;z-index:100;width:260px;border-radius:12px;box-shadow:0 4px 16px rgba(0,0,0,0.5);"></audio>
+<script>
+  const TAB_TITLES = {
+    'tab-ai': '오늘의 AI, 3분 안에 끝내기',
+    'tab-it': '국내 IT 회사 동향'
+  };
+  function switchTab(btn, id) {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById(id).classList.add('active');
+    document.getElementById('main-title').textContent = TAB_TITLES[id];
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    const audio = document.querySelector('audio');
+    if (audio) {
+      if (id === 'tab-it') {
+        audio.pause();
+        audio.style.display = 'none';
+      } else {
+        audio.style.display = '';
+      }
+    }
+  }
+</script>
+</body>
+</html>
