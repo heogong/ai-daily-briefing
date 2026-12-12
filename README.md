@@ -12,6 +12,7 @@ ai_daily_briefing/
 ├── briefing_core.py            # 공통 로직 (RSS, 프롬프트, 파싱, TTS, 흐름 짚기)
 ├── briefing_html.py            # 웹·메일 HTML 렌더러 (매거진 스프레드 디자인)
 ├── send_email.py               # 구독자 이메일 발송
+├── prune_audio.py              # 오래된 mp3 정리 (기본 30일 보관)
 ├── .github/workflows/
 │   └── daily-briefing.yml      # GitHub Actions 자동화
 ├── docs/                       # GitHub Pages 배포 디렉토리
@@ -140,7 +141,7 @@ flowchart TD
 | `GMAIL_ADDRESS` | 발송 Gmail 주소 (이메일 발송 시) |
 | `GMAIL_APP_PASSWORD` | Gmail 앱 비밀번호 (이메일 발송 시) |
 
-실행 순서: 브리핑 생성 → docs/ 복사 → commit & push → 이메일 발송
+실행 순서: 브리핑 생성 → docs/ 복사 → 오래된 mp3 정리 → commit & push → 이메일 발송
 
 ## 비용
 
@@ -167,6 +168,14 @@ flowchart TD
 ### 디자인
 웹·메일 HTML은 `briefing_html.py`에 있습니다. 메일은 Gmail 호환을 위해 표 레이아웃과 인라인 스타일만 씁니다.
 메일 본문의 '웹에서 보기' 링크는 `BRIEFING_WEB_URL`(기본 `https://heogong.github.io/ai-daily-briefing/`)로 바꿀 수 있습니다.
+
+### mp3 보관 기간
+매일 실행 때 `prune_audio.py`가 `docs/`(staging/, preview/ 포함)의 `ai_briefing_YYYY_MM_DD.mp3` 중 오늘 포함 최근 N일치만 남기고 지웁니다. 날짜는 파일명 기준(KST)입니다.
+mp3가 없어진 지난 페이지에서는 오디오 플레이어를 걷어내고, 기사 본문은 그대로 둡니다.
+- 저장소 변수(Settings → Secrets and variables → Actions → Variables) `AUDIO_RETENTION_DAYS`로 일수를 바꿀 수 있습니다 (기본 30).
+- 로컬 확인: `python prune_audio.py --dry-run`
+
+이 정리는 `docs/` 크기만 줄입니다. 이미 커밋된 mp3는 git 이력에 남아 있어 저장소(.git) 크기는 줄지 않습니다.
 
 ### TTS 목소리 변경
 `generate_tts_audio()`의 `voice.name` 수정:

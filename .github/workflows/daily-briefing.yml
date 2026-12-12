@@ -55,6 +55,14 @@ jobs:
             exit 1
           fi
 
+      - name: Prune old MP3 archives
+        # 파일명 날짜 기준 최근 N일(기본 30) mp3만 남기고, 지운 mp3를 가리키던 페이지의 플레이어도 제거
+        # 보관 일수는 저장소 변수 AUDIO_RETENTION_DAYS로 바꿀 수 있음. 실패해도 브리핑 발행은 계속함
+        continue-on-error: true
+        env:
+          AUDIO_RETENTION_DAYS: ${{ vars.AUDIO_RETENTION_DAYS || '30' }}
+        run: python prune_audio.py
+
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"

@@ -47,9 +47,10 @@ The main pipeline (`ai_daily_briefing.py`) runs in 4 steps:
 | `ai_daily_briefing_openai.py` | Alternative generator (OpenAI) |
 | `briefing_html.py` | Web and email HTML renderers |
 | `send_email.py` | Gmail SMTP distribution (renders email HTML from JSON) |
+| `prune_audio.py` | Deletes `docs/**/ai_briefing_YYYY_MM_DD.mp3` older than `AUDIO_RETENTION_DAYS` (default 30, by filename date, KST) and strips the audio player from pages whose mp3 is gone |
 | `subscribers.txt` | One email per line; lines starting with `#` are comments |
 | `docs/` | GitHub Pages output (HTML, JSON, MP3 archives + index.html) |
-| `.github/workflows/daily-briefing.yml` | CI/CD (`workflow_dispatch` only, `concurrency` guarded): generate → copy to docs/ → commit & push → send emails |
+| `.github/workflows/daily-briefing.yml` | CI/CD (`workflow_dispatch` only, `concurrency` guarded): generate → copy to docs/ → prune old mp3 → commit & push → send emails |
 | `SCHEDULING.md` | External scheduler (cron-job.org) setup guide |
 
 ## JSON Output Schema
