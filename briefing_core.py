@@ -6,7 +6,7 @@ API 클라이언트에 의존하지 않는 모든 공통 코드:
   - 시스템 프롬프트 빌더
   - JSON 파싱 (fix_fn 주입 방식)
   - TTS 생성
-  - HTML 렌더링
+  - HTML 렌더링 (briefing_html.py 위임)
 """
 
 import feedparser
@@ -21,22 +21,15 @@ from pathlib import Path
 # ============================================================
 # 설정
 # ============================================================
-MAX_TOKENS = 8192
+MAX_TOKENS = 12000  # 개발자 영향·흐름 짚기 필드가 늘어 여유를 둔다 (실제 사용량만 과금)
 MAX_FETCH_HOURS = 72  # 기사 부족 시 수집 기간 확장 상한 (24h → 48h → 72h)
 OUTPUT_DIR = Path("output")
-ISU_CONTEXT_PATH = Path("ISU_COMPANY.md")
 KST = timezone(timedelta(hours=9))
 RSS_USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
     "AppleWebKit/537.36 (KHTML, like Gecko) "
     "Chrome/124.0.0.0 Safari/537.36"
 )
-
-
-def load_isu_context() -> str:
-    if ISU_CONTEXT_PATH.exists():
-        return ISU_CONTEXT_PATH.read_text(encoding="utf-8")
-    return ""
 
 
 # ============================================================
@@ -181,7 +174,10 @@ def format_articles_text(articles: list) -> str:
 
 
 ARCHIVE_DIR = Path("docs")
-RECENT_COVERAGE_DAYS = 7
+# 중복 선별 방지와 '흐름 짚기'에 함께 쓰는 과거 브리핑 범위 (일). 환경변수로 조정 가능.
+RECENT_COVERAGE_DAYS = int(os.environ.get("BRIEFING_LOOKBACK_DAYS", "7"))
+# 과거 기사마다 넘길 정보: title(제목·날짜·카테고리, 기본) | insight(시사점 한 줄 추가, 입력 토큰 약 3~4배)
+FLOW_CONTEXT = os.environ.get("BRIEFING_FLOW_CONTEXT", "title").strip().lower()
 
 FRESHNESS_RULES = (
     "신선도 규칙 (반드시 지킬 것):\n"
@@ -193,33 +189,92 @@ FRESHNESS_RULES = (
 )
 
 
-def build_recent_coverage_text(prefix: str = "ai_briefing", days: int = RECENT_COVERAGE_DAYS) -> str:
-    """최근 N일 브리핑 아카이브(docs/, output/)에서 이미 다룬 뉴스 제목 목록을 만든다."""
+def load_recent_index(prefix: str = "ai_briefing", days: int = RECENT_COVERAGE_DAYS) -> list[dict]:
+    """최근 N일 브리핑 아카이브(output/, docs/)의 기사 목록.
+
+    각 항목: ref('MMDD-번호'), date(date), category, title, insight, page(해당일 HTML 파일명)
+    """
     today = _kst_now().date()
-    lines = []
+    index = []
     for offset in range(1, days + 1):
         d = today - timedelta(days=offset)
-        name = f"{prefix}_{d.strftime('%Y_%m_%d')}.json"
+        stem = f"{prefix}_{d.strftime('%Y_%m_%d')}"
         for base in (OUTPUT_DIR, ARCHIVE_DIR):
-            path = base / name
+            path = base / f"{stem}.json"
             if not path.exists():
                 continue
             try:
                 data = json.loads(path.read_text(encoding="utf-8"))
             except Exception:
                 break
-            for item in data.get("news", []):
+            for i, item in enumerate(data.get("news", []), 1):
                 title = item.get("title", "").strip()
-                if title:
-                    lines.append(f"- {d.strftime('%m/%d')}: {title}")
+                if not title:
+                    continue
+                index.append({
+                    "ref": f"{d.strftime('%m%d')}-{item.get('number', i)}",
+                    "date": d,
+                    "category": item.get("category", "").strip(),
+                    "title": title,
+                    "insight": re.sub(r"\*\*", "", item.get("insight", "")).strip(),
+                    "page": f"{prefix}_{d.strftime('%Y_%m_%d')}.html",
+                })
             break
+    return index
+
+
+def build_recent_coverage_text(prefix: str = "ai_briefing", days: int = RECENT_COVERAGE_DAYS) -> str:
+    """중복 선별 방지 + 흐름 짚기용 과거 기사 목록 (ref로 지목할 수 있게 번호를 붙인다)."""
+    lines = []
+    for it in load_recent_index(prefix, days):
+        line = f"- [{it['ref']}] {it['date'].strftime('%m/%d')} · {it['category']} · {it['title']}"
+        if FLOW_CONTEXT == "insight" and it["insight"]:
+            line += f"\n    시사점: {it['insight'][:160]}"
+        lines.append(line)
     if not lines:
         return ""
-    return "최근 브리핑에서 이미 다룬 뉴스 (중복 선별 금지):\n" + "\n".join(lines) + "\n"
+    return ("최근 브리핑에서 이미 다룬 뉴스 (중복 선별 금지 · 흐름 짚기에서 [번호]로 지목):\n"
+            + "\n".join(lines) + "\n")
 
 
 def build_freshness_block(prefix: str = "ai_briefing") -> str:
     return FRESHNESS_RULES + "\n" + build_recent_coverage_text(prefix)
+
+
+def resolve_flow_refs(news_data: dict, prefix: str = "ai_briefing") -> dict:
+    """모델이 지목한 과거 기사 ref를 실제 아카이브와 대조해 '흐름 짚기' 타임라인으로 바꾼다.
+
+    입력(모델 출력): flow = {"summary", "refs": [{"ref", "label"}], "today": "오늘 단계 라벨"}
+    출력(저장·렌더링): flow = {"summary", "steps": [{"date", "title", "page"}..., {"date", "title", "now": True}]}
+    아카이브에 없는 ref는 버리고, 남는 과거 단계가 없으면 flow 자체를 지운다 (없는 과거를 지어내지 않게).
+    """
+    index = {it["ref"]: it for it in load_recent_index(prefix)}
+    today = _kst_now()
+    for item in news_data.get("news", []):
+        flow = item.get("flow")
+        if not isinstance(flow, dict):
+            item.pop("flow", None)
+            continue
+        steps, seen = [], set()
+        for r in flow.get("refs") or []:
+            ref = str((r or {}).get("ref", "")).strip().strip("[]") if isinstance(r, dict) else str(r).strip("[] ")
+            hit = index.get(ref)
+            if not hit or ref in seen:
+                continue
+            seen.add(ref)
+            label = (r.get("label") if isinstance(r, dict) else "") or hit["title"]
+            steps.append({"date": hit["date"].strftime("%m/%d"), "title": label.strip(),
+                          "page": hit["page"], "_d": hit["date"]})
+        steps.sort(key=lambda x: x.pop("_d"))
+        steps = steps[-3:]
+        summary = str(flow.get("summary", "")).strip()
+        if not steps or not summary:
+            item.pop("flow", None)
+            continue
+        steps.append({"date": today.strftime("%m/%d"),
+                      "title": str(flow.get("today") or item.get("title", "")).strip(), "now": True})
+        item["flow"] = {"summary": summary, "steps": steps}
+    return news_data
 
 
 def inject_article_urls(news_data: dict, articles: list) -> dict:
@@ -236,12 +291,12 @@ def inject_article_urls(news_data: dict, articles: list) -> dict:
 # ============================================================
 # Step 2: 시스템 프롬프트 빌더
 # ============================================================
-def build_ai_briefing_prompt(today: str, isu_context: str) -> str:
+def build_ai_briefing_prompt(today: str) -> str:
     return f"""당신은 AI 산업 전문 뉴스레터 에디터입니다.
 오늘은 {today}입니다.
 
 대상 독자:
-- AI에 관심은 있지만 너무 바빠서 뉴스를 못 보는 직장인
+- AI에 관심은 있지만 너무 바빠서 뉴스를 못 보는 직장인, 특히 현업 개발자
 - 기술적 깊이보다는 "그래서 나한테 뭐가 달라지는데?"를 궁금해하는 사람
 
 뉴스 선별 기준 (중요도 순):
@@ -256,6 +311,9 @@ def build_ai_briefing_prompt(today: str, isu_context: str) -> str:
 - 제목 (한국어, 임팩트 있게)
 - 본문 요약 (2~3문단, 핵심 숫자/사실 포함)
 - 시사점: 업계 전반에 어떤 변화를 의미하는지, 독자가 알아야 할 맥락 (특정 회사 관점 아닌 해당 뉴스 시사점)
+- 개발자에게 미치는 영향: 이 뉴스로 현업 개발자(백엔드·프론트엔드·데이터·인프라)의 일에서 실제로 달라지는 것
+- 지금 해볼 것: 개발자가 오늘 30분 안에 해볼 수 있는 구체적인 행동 1가지
+- 흐름 짚기: 최근 브리핑 목록에 이 뉴스와 이어지는 기사가 있을 때만, 그 흐름
 
 최종 출력 형식 (반드시 이 JSON 형식으로):
 ```json
@@ -269,10 +327,17 @@ def build_ai_briefing_prompt(today: str, isu_context: str) -> str:
       "title": "뉴스 제목",
       "body": "본문 요약. 핵심 키워드는 **별표두개**로 강조. 큰따옴표 대신 작은따옴표 사용.",
       "note": "기사 정보의 한계·추가 확인 필요 사항이 있을 때만 1문장 (없으면 빈 문자열)",
-      "insight": "이 뉴스가 업계 전반에 미치는 의미와 맥락 (이수시스템 언급 금지)",
-      "isu_area": "AI 사업",
-      "isu_tag": "[핵심 기회]",
-      "isu_insight": "이수시스템 관점 인사이트",
+      "insight": "이 뉴스가 업계 전반에 미치는 의미와 맥락",
+      "dev_tag": "[바로 써보기]",
+      "dev_impact": "개발자의 일에서 달라지는 것 2~3문장. 핵심은 **별표두개**로 강조 가능",
+      "dev_try": "오늘 해볼 구체적 행동 1문장 (~보기, ~하기로 끝냄)",
+      "flow": {{
+        "summary": "과거 기사들과 이어 보면 보이는 흐름 1문장",
+        "refs": [
+          {{"ref": "1203-1", "label": "그 기사를 25자 안팎으로 줄인 라벨"}}
+        ],
+        "today": "오늘 뉴스를 25자 안팎으로 줄인 라벨"
+      }},
       "article_ref": 3,
       "source": "출처명 (예: TechCrunch, VentureBeat, Google News)"
     }}
@@ -281,8 +346,7 @@ def build_ai_briefing_prompt(today: str, isu_context: str) -> str:
     "핵심 테이크어웨이 1 (**별표두개**로 강조 가능)",
     "핵심 테이크어웨이 2",
     "핵심 테이크어웨이 3"
-  ],
-  "isu_summary": "이수시스템 관점의 오늘 AI 뉴스 종합 인사이트 (2~3문장)"
+  ]
 }}
 ```
 
@@ -290,19 +354,20 @@ def build_ai_briefing_prompt(today: str, isu_context: str) -> str:
 - JSON 문자열 값 안에서 큰따옴표(")를 절대 사용하지 마세요. 작은따옴표(')를 쓰세요.
 - HTML 태그를 사용하지 마세요. 강조는 **별표두개**만 사용하세요.
 - JSON이 유효한지 반드시 확인 후 출력하세요.
-- insight 필드에는 이수시스템을 절대 언급하지 마세요. ISU 관련 내용은 오직 isu_insight에만 작성합니다.
 - article_ref 는 해당 뉴스의 원본 기사 번호([1], [2], ... 형식)를 정수로 입력하세요.
 - body에는 기사에서 확인된 사실만 쓰세요. '제목과 짧은 요약만 확인되어', '세부 내용은 원문 확인이 필요합니다', '구체적인 내용은 알려지지 않았습니다'처럼 정보 출처의 한계나 추가 확인 필요성을 언급하는 문장은 body·insight에 절대 쓰지 말고, 꼭 필요할 때만 note 필드에 1문장으로 작성하세요.
 
---- 이수시스템 컨텍스트 ---
-insight 필드는 기사 자체의 업계 시사점이므로 절대 수정하지 않는다. ISU 관점은 isu_insight와 isu_summary에만 작성한다.
+개발자 섹션 규칙:
+- dev_tag는 [바로 써보기] [공부해 둘 것] [주의] [지켜보기] 중 1개.
+  바로 써보기=오늘 써 볼 수 있는 도구·API, 공부해 둘 것=곧 필요해질 개념·기술, 주의=비용·보안·라이선스·계약 위험, 지켜보기=아직 영향이 불확실한 변화.
+- dev_impact는 기사 사실에 근거해 쓰고, 과장하거나 기사에 없는 기능·수치를 지어내지 마세요.
+- dev_try는 특정 회사 내부 사정을 가정하지 말고 누구나 할 수 있는 행동으로 쓰세요. URL, 설치 명령어, 패키지 이름을 지어내지 마세요.
+- 개발과 거리가 먼 뉴스(규제·인사 등)라도 개발자가 챙길 점(데이터 처리 기준, 로그, 비용 등)을 찾아 쓰되, 억지로 연결하지 마세요.
 
-{isu_context}
-
-각 뉴스에 isu_area, isu_tag, isu_insight 필드를 추가하고,
-마지막에 isu_summary로 이수시스템 관점 종합 인사이트를 작성하라.
-isu_area는 6대 영역(AI 사업 / 디지털서비스 사업 / ESG 사업 / HR 사업 / 안전 사업 / 클라우드 사업) 중 가장 연관도 높은 것 1개 선택.
-isu_tag는 [핵심 기회] [제품 강화] [영업 기회] [리스크] [모니터링] [정부 사업] 중 1개."""
+흐름 짚기 규칙:
+- refs의 ref는 사용자 메시지의 '최근 브리핑에서 이미 다룬 뉴스' 목록에 있는 [번호]만 그대로 쓰세요. 목록에 없는 번호를 만들지 마세요.
+- 같은 주제·회사·기술로 실제로 이어지는 과거 기사만 1~2개 고르세요. 억지로 연결해야 하면 flow를 빈 객체 {{}}로 두세요.
+- summary는 과거에서 오늘로 이어지는 변화를 한 문장으로 쓰세요."""
 
 
 def build_it_company_prompt(today: str) -> str:
@@ -620,439 +685,12 @@ def md_to_html(text: str) -> str:
 
 
 def generate_html(data: dict, it_data: dict = None, audio_filename=None) -> str:
-    audio_tag = (
-        f'<audio src="{audio_filename}" controls style="position:fixed;bottom:20px;'
-        f'right:20px;z-index:100;width:260px;border-radius:12px;box-shadow:0 4px 16px rgba(0,0,0,0.5);"></audio>'
-        if audio_filename else ""
-    )
+    """웹(GitHub Pages)용 HTML. 디자인은 briefing_html.py 에 있다."""
+    from briefing_html import render_web
+    return render_web(data, it_data=it_data, audio_filename=audio_filename)
 
-    category_tags = {
-        "모델 릴리스":  ("tag-model",    "#4488ff"),
-        "제품 업데이트": ("tag-product",  "#00e5a0"),
-        "일자리·사회":  ("tag-society",  "#ff4488"),
-        "산업 동향":    ("tag-industry", "#ff8844"),
-        "글로벌 이슈":  ("tag-insight",  "#ffcc00"),
-    }
 
-    news_sections = ""
-    for item in data["news"]:
-        cat = item.get("category", "산업 동향")
-        tag_class, _ = category_tags.get(cat, ("tag-industry", "#ff8844"))
-        isu_area = item.get("isu_area", "")
-        isu_tag = item.get("isu_tag", "")
-        isu_insight = item.get("isu_insight", "")
-
-        isu_box = ""
-        if isu_area or isu_insight:
-            isu_box = f"""
-    <div class="isu-box">
-      <div class="isu-label">
-        <span class="isu-area-tag">{isu_area}</span>
-        <span class="isu-opp-tag">{isu_tag}</span>
-      </div>
-      <p>{isu_insight}</p>
-    </div>"""
-
-        body, note = get_body_and_note(item)
-        note_html = f"""
-    <p class="news-note">※ 참고: {md_to_html(note)}</p>""" if note else ""
-        url = item.get("url", "")
-        source = item.get("source", "")
-        source_link = ""
-        if url:
-            source_label = source if source else "원문 보기"
-            source_link = f"""
-    <div class="source-link"><a href="{url}" target="_blank" rel="noopener noreferrer">출처: {source_label} →</a></div>"""
-
-        news_sections += f"""
-  <section class="section">
-    <div class="section-header">
-      <span class="section-number">{item['number']:02d}</span>
-      <span class="section-tag {tag_class}">{cat}</span>
-    </div>
-    <h3 class="news-title">{item['title']}</h3>
-    <p class="news-body">{md_to_html(body)}</p>{note_html}
-    <div class="insight-box">
-      <div class="label">시사점</div>
-      <p>{md_to_html(item['insight'])}</p>
-    </div>{isu_box}{source_link}
-  </section>"""
-
-    takeaway_items = "".join(f"\n      <li>{md_to_html(t)}</li>" for t in data.get("takeaways", []))
-
-    isu_summary = data.get("isu_summary", "")
-    isu_summary_section = ""
-    if isu_summary:
-        isu_summary_section = f"""
-  <div class="isu-section">
-    <h2>이수시스템 인사이트</h2>
-    <p>{isu_summary}</p>
-  </div>"""
-
-    it_category_tags = {
-        "M&A·인수합병": "tag-industry",
-        "투자·펀딩":    "tag-model",
-        "경영·인사":    "tag-society",
-        "사업 전략":    "tag-insight",
-        "시장 동향":    "tag-product",
-    }
-
-    if it_data:
-        it_news_sections = ""
-        for item in it_data.get("news", []):
-            cat = item.get("category", "시장 동향")
-            tag_class = it_category_tags.get(cat, "tag-industry")
-            body, note = get_body_and_note(item)
-            note_html = f"""
-    <p class="news-note">※ 참고: {md_to_html(note)}</p>""" if note else ""
-            url = item.get("url", "")
-            source = item.get("source", "")
-            source_link = ""
-            if url:
-                source_label = source if source else "원문 보기"
-                source_link = f"""
-    <div class="source-link"><a href="{url}" target="_blank" rel="noopener noreferrer">출처: {source_label} →</a></div>"""
-
-            it_news_sections += f"""
-  <section class="section">
-    <div class="section-header">
-      <span class="section-number">{item['number']:02d}</span>
-      <span class="section-tag {tag_class}">{cat}</span>
-    </div>
-    <h3 class="news-title">{item['title']}</h3>
-    <p class="news-body">{md_to_html(body)}</p>{note_html}
-    <div class="insight-box">
-      <div class="label">시사점</div>
-      <p>{md_to_html(item['insight'])}</p>
-    </div>{source_link}
-  </section>"""
-
-        it_takeaway_items = "".join(f"\n      <li>{md_to_html(t)}</li>" for t in it_data.get("takeaways", []))
-        tab_it_content = f"""
-  <div class="tldr">
-    <div class="tldr-label">오늘의 한 줄</div>
-    <p>{it_data.get('one_liner', '')}</p>
-  </div>
-
-  {it_news_sections}
-
-  <div class="bottom-line">
-    <h2>오늘의 핵심 테이크어웨이</h2>
-    <ul class="action-list">{it_takeaway_items}
-    </ul>
-  </div>"""
-    else:
-        tab_it_content = """
-    <div class="tab-empty">
-      <div class="empty-icon">📊</div>
-      <p>국내 IT 회사 동향 <span class="coming">준비 중</span></p>
-      <p>M&amp;A · 투자 · 경영 · 경제 소식이 곧 업데이트됩니다</p>
-    </div>"""
-
-    return f"""<!DOCTYPE html>
-<html lang="ko">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI Daily Briefing — {data['date']}</title>
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
-<meta property="og:title" content="AI Daily Briefing — {data['date']}">
-<meta property="og:description" content="바쁜 사람을 위한 3분 AI 뉴스">
-<meta property="og:image" content="og-image.png">
-<meta property="og:type" content="article">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Playfair+Display:wght@700;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>
-  :root {{
-    --bg: #0a0a0f;
-    --surface: #12121a;
-    --surface-2: #1a1a26;
-    --accent: #00e5a0;
-    --accent-dim: rgba(0,229,160,0.12);
-    --accent-glow: rgba(0,229,160,0.25);
-    --text: #e8e8ed;
-    --text-dim: #8888a0;
-    --text-muted: #555568;
-    --orange: #ff8844;
-    --blue: #4488ff;
-    --pink: #ff4488;
-    --yellow: #ffcc00;
-    --border: rgba(255,255,255,0.06);
-  }}
-  * {{ margin: 0; padding: 0; box-sizing: border-box; }}
-  body {{
-    background: var(--bg);
-    color: var(--text);
-    font-family: 'Noto Sans KR', sans-serif;
-    font-weight: 400;
-    line-height: 1.75;
-    min-height: 100vh;
-    padding-bottom: 0;
-  }}
-  .container {{ max-width: 720px; margin: 0 auto; padding: 0 24px; }}
-  .header {{
-    padding: 60px 0 40px;
-    border-bottom: 1px solid var(--border);
-    position: relative;
-    overflow: hidden;
-  }}
-  .header::before {{
-    content: '';
-    position: absolute;
-    top: -100px; right: -100px;
-    width: 300px; height: 300px;
-    background: radial-gradient(circle, var(--accent-glow) 0%, transparent 70%);
-    pointer-events: none;
-    animation: pulse 4s ease-in-out infinite;
-  }}
-  @keyframes pulse {{ 0%, 100% {{ opacity: 0.3; }} 50% {{ opacity: 0.6; }} }}
-  .header-top {{ display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }}
-  .logo-mark {{
-    width: 36px; height: 36px;
-    background: var(--accent);
-    border-radius: 8px;
-    display: flex; align-items: center; justify-content: center;
-    font-family: 'JetBrains Mono', monospace;
-    font-weight: 500; font-size: 14px; color: var(--bg);
-  }}
-  .brand-name {{
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 13px; font-weight: 500;
-    color: var(--text-dim);
-    letter-spacing: 2px; text-transform: uppercase;
-  }}
-  .header h1 {{
-    font-family: 'Playfair Display', serif;
-    font-size: 42px; font-weight: 900; line-height: 1.15;
-    margin-bottom: 12px;
-    background: linear-gradient(135deg, var(--text) 0%, var(--accent) 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-  }}
-  .date-line {{
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 13px; color: var(--text-muted);
-    display: flex; align-items: center; gap: 12px;
-  }}
-  .date-line .dot {{
-    width: 6px; height: 6px;
-    background: var(--accent); border-radius: 50%;
-    animation: blink 2s ease-in-out infinite;
-  }}
-  @keyframes blink {{ 0%, 100% {{ opacity: 1; }} 50% {{ opacity: 0.3; }} }}
-  .tldr {{ padding: 32px 0; border-bottom: 1px solid var(--border); }}
-  .tldr-label {{
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px; color: var(--accent);
-    letter-spacing: 3px; text-transform: uppercase;
-    margin-bottom: 12px;
-  }}
-  .tldr p {{ font-size: 17px; font-weight: 500; line-height: 1.8; }}
-  .section {{ padding: 40px 0; border-bottom: 1px solid var(--border); }}
-  .section:last-child {{ border-bottom: none; }}
-  .section-header {{ display: flex; align-items: center; gap: 12px; margin-bottom: 28px; }}
-  .section-number {{
-    font-family: 'Playfair Display', serif;
-    font-size: 28px; font-weight: 900; color: var(--accent); line-height: 1;
-  }}
-  .section-tag {{
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 10px; letter-spacing: 2px; text-transform: uppercase;
-    padding: 4px 10px; border-radius: 4px; font-weight: 500;
-  }}
-  .tag-model {{ background: rgba(68,136,255,0.15); color: var(--blue); }}
-  .tag-product {{ background: rgba(0,229,160,0.12); color: var(--accent); }}
-  .tag-society {{ background: rgba(255,68,136,0.15); color: var(--pink); }}
-  .tag-industry {{ background: rgba(255,136,68,0.15); color: var(--orange); }}
-  .tag-insight {{ background: rgba(255,204,0,0.15); color: var(--yellow); }}
-  .news-title {{ font-size: 22px; font-weight: 700; line-height: 1.4; margin-bottom: 16px; }}
-  .news-body {{
-    font-size: 15px; line-height: 1.85; margin-bottom: 16px; font-weight: 300;
-    overflow-wrap: break-word; word-break: break-word;
-  }}
-  .news-body strong {{ color: var(--accent); font-weight: 500; }}
-  .news-note {{
-    font-size: 12.5px; line-height: 1.7; color: var(--text-dim);
-    margin: -6px 0 16px; font-weight: 300;
-  }}
-  .insight-box {{
-    background: var(--surface-2);
-    border-left: 3px solid var(--accent);
-    padding: 16px 20px; border-radius: 0 8px 8px 0; margin-top: 16px;
-  }}
-  .insight-box .label {{
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 10px; color: var(--accent);
-    letter-spacing: 2px; text-transform: uppercase; margin-bottom: 8px;
-  }}
-  .insight-box p {{ font-size: 14px; line-height: 1.75; font-weight: 400; }}
-  .isu-box {{
-    background: rgba(255,136,68,0.08);
-    border-left: 3px solid var(--orange);
-    padding: 10px 14px; border-radius: 0 6px 6px 0; margin-top: 12px;
-  }}
-  .isu-box .isu-label {{
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 10px; color: var(--orange);
-    letter-spacing: 2px; text-transform: uppercase; margin-bottom: 6px;
-  }}
-  .isu-area-tag {{
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 10px; padding: 2px 8px; border-radius: 3px;
-    background: rgba(255,136,68,0.15); color: var(--orange);
-    margin-right: 6px;
-  }}
-  .isu-opp-tag {{
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 10px; padding: 2px 8px; border-radius: 3px;
-    background: rgba(255,204,0,0.15); color: var(--yellow);
-  }}
-  .source-link {{ margin-top: 10px; text-align: right; }}
-  .source-link a {{ font-size: 12px; color: var(--text-muted); text-decoration: none; }}
-  .source-link a:hover {{ color: var(--text-dim); }}
-  .isu-section {{
-    padding: 40px 0; border-top: 2px solid var(--orange); margin-top: 20px;
-  }}
-  .isu-section h2 {{
-    font-family: 'Playfair Display', serif;
-    font-size: 24px; font-weight: 700; margin-bottom: 16px; color: var(--orange);
-  }}
-  .isu-section p {{ font-size: 15px; line-height: 1.85; font-weight: 300; }}
-  .bottom-line {{
-    padding: 40px 0; border-top: 2px solid var(--accent); margin-top: 20px;
-  }}
-  .bottom-line h2 {{
-    font-family: 'Playfair Display', serif;
-    font-size: 24px; font-weight: 700; margin-bottom: 20px; color: var(--accent);
-  }}
-  .bottom-line p {{ font-size: 15px; line-height: 1.85; font-weight: 300; margin-bottom: 12px; }}
-  .action-list {{ list-style: none; margin-top: 20px; }}
-  .action-list li {{
-    position: relative; padding: 10px 0 10px 24px;
-    font-size: 14px; font-weight: 400; line-height: 1.7;
-  }}
-  .action-list li::before {{
-    content: '→'; position: absolute; left: 0;
-    color: var(--accent); font-family: 'JetBrains Mono', monospace; font-weight: 500;
-  }}
-  .action-list li strong {{ color: var(--accent); font-weight: 500; }}
-  .footer {{
-    padding: 40px 0; text-align: center;
-    color: var(--text-muted); font-size: 12px;
-    font-family: 'JetBrains Mono', monospace;
-    border-top: 1px solid var(--border);
-  }}
-  .footer .accent {{ color: var(--accent); }}
-  .tab-nav {{
-    display: flex;
-    gap: 0;
-    border-bottom: 2px solid var(--border);
-    margin-top: 8px;
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    background: var(--bg);
-  }}
-  .tab-btn {{
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase;
-    padding: 16px 20px;
-    background: none; border: none;
-    border-bottom: 2px solid transparent;
-    margin-bottom: -2px;
-    color: var(--text-muted);
-    cursor: pointer;
-    transition: color 0.2s, border-color 0.2s;
-    white-space: nowrap;
-  }}
-  .tab-btn.active {{ color: var(--accent); border-bottom-color: var(--accent); }}
-  .tab-btn:hover:not(.active) {{ color: var(--text-dim); }}
-  .tab-pane {{ display: none; }}
-  .tab-pane.active {{ display: block; }}
-  .tab-empty {{
-    padding: 80px 0; text-align: center;
-    color: var(--text-muted);
-    font-family: 'JetBrains Mono', monospace; font-size: 13px;
-  }}
-  .tab-empty .empty-icon {{ font-size: 36px; margin-bottom: 16px; opacity: 0.3; }}
-  .tab-empty p {{ line-height: 2; }}
-  .tab-empty .coming {{ color: var(--accent); }}
-  @media (max-width: 600px) {{
-    .header h1 {{ font-size: 30px; }}
-    .news-title {{ font-size: 19px; }}
-    .container {{ padding: 0 16px; }}
-    .header {{ padding: 40px 0 30px; }}
-    .tab-btn {{ font-size: 10px; padding: 14px 14px; letter-spacing: 1px; }}
-  }}
-</style>
-</head>
-<body>
-<div class="container">
-  <header class="header">
-    <div class="header-top">
-      <div class="logo-mark">AI</div>
-      <span class="brand-name">Daily Briefing</span>
-    </div>
-    <h1 id="main-title">오늘의 AI, 3분 안에 끝내기</h1>
-    <div class="date-line">
-      <span class="dot"></span>
-      <span>{data['date']} — 바쁜 당신을 위한 AI 핵심 브리핑</span>
-    </div>
-  </header>
-
-  <nav class="tab-nav">
-    <button class="tab-btn active" onclick="switchTab(this,'tab-ai')">오늘의 AI 브리핑</button>
-    <button class="tab-btn" onclick="switchTab(this,'tab-it')">국내 IT 회사 동향</button>
-  </nav>
-
-  <div id="tab-ai" class="tab-pane active">
-  <div class="tldr">
-    <div class="tldr-label">오늘의 한 줄</div>
-    <p>{data['one_liner']}</p>
-  </div>
-
-  {news_sections}
-  {isu_summary_section}
-
-  <div class="bottom-line">
-    <h2>오늘의 핵심 테이크어웨이</h2>
-    <ul class="action-list">{takeaway_items}
-    </ul>
-  </div>
-  </div><!-- /tab-ai -->
-
-  <div id="tab-it" class="tab-pane">{tab_it_content}
-  </div><!-- /tab-it -->
-
-  <footer class="footer">
-    <p>AI Daily Briefing — <span class="accent">바쁜 사람을 위한 3분 AI 뉴스</span></p>
-    <p style="margin-top: 8px;">{data['date']} | 매일 아침 업데이트</p>
-    <p style="margin-top: 8px;">© keyboard@kakao.com</p>
-  </footer>
-</div>
-{audio_tag}
-<script>
-  const TAB_TITLES = {{
-    'tab-ai': '오늘의 AI, 3분 안에 끝내기',
-    'tab-it': '국내 IT 회사 동향'
-  }};
-  function switchTab(btn, id) {{
-    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-    document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
-    btn.classList.add('active');
-    document.getElementById(id).classList.add('active');
-    document.getElementById('main-title').textContent = TAB_TITLES[id];
-    window.scrollTo({{ top: 0, behavior: 'smooth' }});
-    const audio = document.querySelector('audio');
-    if (audio) {{
-      if (id === 'tab-it') {{
-        audio.pause();
-        audio.style.display = 'none';
-      }} else {{
-        audio.style.display = '';
-      }}
-    }}
-  }}
-</script>
-</body>
-</html>"""
+def generate_email_html(data: dict, it_data: dict = None, web_url: str = "") -> str:
+    """메일(Gmail 등)용 HTML. 인라인 스타일·표 레이아웃만 쓴다."""
+    from briefing_html import render_email
+    return render_email(data, it_data=it_data, web_url=web_url)
