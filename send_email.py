@@ -16,15 +16,19 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 KST = timezone(timedelta(hours=9))
+WEB_URL = os.environ.get("BRIEFING_WEB_URL", "https://heogong.github.io/ai-daily-briefing/")
 
 
 def to_email_html(html: str) -> str:
-    """웹용 HTML을 메일 클라이언트용으로 변환.
+    """(폴백) 웹용 HTML을 메일 클라이언트용으로 변환.
 
-    메일 클라이언트는 <script>를 제거하므로 탭 전환이 동작하지 않는다.
+    기본 경로는 JSON에서 메일 전용 HTML을 새로 그리는 build_email_html()이다.
+    JSON이 없거나 렌더링에 실패했을 때만 쓴다. 메일 클라이언트는 <script>를 제거하므로
     탭 네비게이션/오디오/스크립트를 제거하고 두 탭을 모두 펼쳐서 보여준다.
     """
     html = re.sub(r'<nav class="tab-nav">.*?</nav>', '', html, flags=re.DOTALL)
+    html = re.sub(r'<!--listen-->.*?<!--/listen-->', '', html, flags=re.DOTALL)
+    html = html.replace('<div id="read-bar" aria-hidden="true"></div>', '')
     html = re.sub(r'<script>.*?</script>', '', html, flags=re.DOTALL)
     html = re.sub(r'<audio\b[^>]*>.*?</audio>', '', html, flags=re.DOTALL)
     html = html.replace(
@@ -57,23 +61,43 @@ def get_subscribers() -> list[str]:
     return emails
 
 
+def build_email_html(json_path: Path) -> str:
+    """브리핑 JSON(과 같은 날짜의 국내 IT 동향 JSON)으로 메일 전용 HTML을 만든다."""
+    from briefing_core import generate_email_html
+
+    data = json.loads(json_path.read_text(encoding="utf-8"))
+    it_data = None
+    it_path = json_path.with_name(json_path.name.replace("ai_briefing_", "it_company_"))
+    if it_path.exists():
+        try:
+            it_data = json.loads(it_path.read_text(encoding="utf-8"))
+        except json.JSONDecodeError:
+            pass
+    return generate_email_html(data, it_data=it_data, web_url=WEB_URL)
+
+
 def get_latest_briefing() -> tuple[str, str]:
-    """최신 HTML 브리핑과 JSON 요약 로드"""
+    """최신 브리핑을 메일용 HTML과 한 줄 요약으로 로드"""
     html_files = sorted(glob.glob("output/ai_briefing_*.html"), reverse=True)
     json_files = sorted(glob.glob("output/ai_briefing_*.json"), reverse=True)
 
-    if not html_files:
-        raise FileNotFoundError("output/ 폴더에 HTML 파일이 없습니다.")
-
-    html_content = to_email_html(Path(html_files[0]).read_text(encoding="utf-8"))
+    if not html_files and not json_files:
+        raise FileNotFoundError("output/ 폴더에 브리핑 파일이 없습니다.")
 
     one_liner = ""
+    html_content = ""
     if json_files:
         try:
             data = json.loads(Path(json_files[0]).read_text(encoding="utf-8"))
             one_liner = data.get("one_liner", "")
-        except (json.JSONDecodeError, KeyError):
-            pass
+            html_content = build_email_html(Path(json_files[0]))
+        except Exception as e:  # 메일 렌더링 실패 시 웹 HTML 변환으로 폴백
+            print(f"⚠️ 메일 전용 HTML 생성 실패, 웹 HTML로 대체: {e}")
+
+    if not html_content:
+        if not html_files:
+            raise FileNotFoundError("output/ 폴더에 HTML 파일이 없습니다.")
+        html_content = to_email_html(Path(html_files[0]).read_text(encoding="utf-8"))
 
     return html_content, one_liner
 
@@ -109,7 +133,7 @@ def send_emails(
             text_part = MIMEText(
                 f"AI Daily Briefing — {today}\n\n"
                 f"{one_liner}\n\n"
-                f"전체 브리핑 보기: https://heogong.github.io/ai-daily-briefing/",
+                f"전체 브리핑 보기: {WEB_URL}",
                 "plain",
                 "utf-8",
             )

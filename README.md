@@ -9,9 +9,9 @@ GitHub Actions로 매일 아침 6시(KST)에 자동 실행되어 GitHub Pages에
 ai_daily_briefing/
 ├── ai_daily_briefing.py        # 메인 스크립트 (Anthropic Claude)
 ├── ai_daily_briefing_openai.py # OpenAI 버전
-├── briefing_core.py            # 공통 로직 (RSS, 프롬프트, 파싱, TTS, HTML)
+├── briefing_core.py            # 공통 로직 (RSS, 프롬프트, 파싱, TTS, 흐름 짚기)
+├── briefing_html.py            # 웹·메일 HTML 렌더러 (매거진 스프레드 디자인)
 ├── send_email.py               # 구독자 이메일 발송
-├── isu_context.md              # 회사 맞춤 인사이트 컨텍스트
 ├── .github/workflows/
 │   └── daily-briefing.yml      # GitHub Actions 자동화
 ├── docs/                       # GitHub Pages 배포 디렉토리
@@ -64,7 +64,7 @@ flowchart TD
             RSS1["RSS 6개 수집<br/>Google News x3, TechCrunch,<br/>VentureBeat, The Verge"]
             FILTER1{"기간 내 기사<br/>5개 이상?"}
             EXPAND1["기간 2배 확장<br/>24h → 48h → 72h"]
-            PROMPT1["시스템 프롬프트 생성<br/>+ ISU_COMPANY.md"]
+            PROMPT1["시스템 프롬프트 생성<br/>+ 최근 7일 기사 목록"]
             CLAUDE1["Claude API<br/>5개 선별 + 분석"]
             RAW1[("raw.txt 저장")]
             RSS1 --> FILTER1
@@ -77,7 +77,7 @@ flowchart TD
             FIXSTR["fix_json_string<br/>제어문자, 끝 쉼표 정리"]
             LOAD{"json.loads<br/>성공?"}
             FIXLLM["Claude에 JSON 수리 요청"]
-            INJECT["inject_article_urls<br/>article_ref → 원문 url"]
+            INJECT["inject_article_urls · resolve_flow_refs<br/>원문 url, 흐름 짚기 검증"]
             EXTRACT --> FIXSTR --> LOAD
             LOAD -- 아니오 --> FIXLLM --> INJECT
             LOAD -- 예 --> INJECT
@@ -102,7 +102,7 @@ flowchart TD
         end
 
         subgraph S4["④ 렌더링"]
-            HTML["generate_html<br/>탭1: AI 브리핑<br/>탭2: IT 동향 또는 빈 화면"]
+            HTML["generate_html (briefing_html)<br/>탭1: AI 브리핑<br/>탭2: IT 동향 또는 빈 화면"]
             OUT[("output/<br/>html, json, mp3")]
             HTML --> OUT
         end
@@ -119,13 +119,13 @@ flowchart TD
     OUT --> COPY["output → docs/ 복사<br/>최신본 → docs/index.html"]
     COPY --> PUSH["git commit & push"]
     PUSH --> PAGES["🌐 GitHub Pages"]
-    PUSH --> EMAIL["send_email.py<br/>메일용 HTML 변환 후<br/>subscribers.txt 전원 발송"]
+    PUSH --> EMAIL["send_email.py<br/>JSON으로 메일 전용 HTML 생성<br/>subscribers.txt 전원 발송"]
 
     PREVIEW_WF -.-> PREV_OUT["main의 docs/preview/에 배포"]
 ```
 
 - 별도의 뉴스 API 없이 Google RSS 피드로 수집
-- 회사 맞춤 인사이트는 `isu_context.md`에 컨텍스트 정의
+- 기사마다 '개발자에게 미치는 영향'·'지금 해볼 것'·'흐름 짚기'를 붙이고, 하단에 '오늘 해볼 것' 체크리스트를 모아 보여줌
 
 ## GitHub Actions 자동화
 
@@ -157,8 +157,16 @@ flowchart TD
 ### 뉴스 주제 변경
 `collect_and_analyze_news()`의 `system_prompt`를 수정.
 
-### 회사 맞춤 인사이트
-`isu_context.md`에 회사/조직 컨텍스트를 작성하면 각 뉴스에 맞춤 인사이트가 추가됩니다.
+### 흐름 짚기 범위
+환경변수로 과거 브리핑을 얼마나 읽을지 정합니다 (중복 선별 방지에도 같은 목록을 씁니다).
+- `BRIEFING_LOOKBACK_DAYS` (기본 7): 읽어 올 과거 일수
+- `BRIEFING_FLOW_CONTEXT` (기본 `title`): `title`은 날짜·카테고리·제목만, `insight`는 시사점 한 줄을 더해 넘김 (입력 토큰 약 3배)
+
+모델이 지목한 과거 기사 번호는 `resolve_flow_refs()`가 아카이브와 대조하고, 없는 번호는 버립니다.
+
+### 디자인
+웹·메일 HTML은 `briefing_html.py`에 있습니다. 메일은 Gmail 호환을 위해 표 레이아웃과 인라인 스타일만 씁니다.
+메일 본문의 '웹에서 보기' 링크는 `BRIEFING_WEB_URL`(기본 `https://heogong.github.io/ai-daily-briefing/`)로 바꿀 수 있습니다.
 
 ### TTS 목소리 변경
 `generate_tts_audio()`의 `voice.name` 수정:

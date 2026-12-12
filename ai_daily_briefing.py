@@ -15,10 +15,10 @@ import sys
 
 from briefing_core import (
     MAX_TOKENS, OUTPUT_DIR,
-    load_isu_context, get_today_str, get_news_window_str, get_file_date,
+    get_today_str, get_news_window_str, get_file_date,
     fetch_rss_articles, fetch_it_company_articles, format_articles_text,
     build_ai_briefing_prompt, build_it_company_prompt,
-    parse_news_json, inject_article_urls, build_freshness_block,
+    parse_news_json, inject_article_urls, resolve_flow_refs, build_freshness_block,
     build_tts_text, generate_tts_audio,
     generate_html,
 )
@@ -32,7 +32,6 @@ MODEL = "claude-sonnet-5-5"
 def collect_and_analyze_news(client: anthropic.Anthropic) -> tuple[str, list]:
     today = get_today_str()
     news_window = get_news_window_str()
-    isu_context = load_isu_context()
 
     print("   📡 RSS 피드 수집 중...")
     articles = fetch_rss_articles()
@@ -40,7 +39,7 @@ def collect_and_analyze_news(client: anthropic.Anthropic) -> tuple[str, list]:
     if not articles:
         raise ValueError("RSS에서 수집된 기사가 없습니다.")
 
-    system_prompt = build_ai_briefing_prompt(today, isu_context)
+    system_prompt = build_ai_briefing_prompt(today)
     user_message = (
         f"아래는 {news_window} 사이에 RSS 피드에서 수집한 AI 뉴스 {len(articles)}개입니다.\n"
         f"이 중에서 가장 중요한 5개를 선별하고, 각 뉴스를 분석해서 JSON으로 정리해주세요.\n\n"
@@ -138,6 +137,7 @@ def main():
     try:
         news_data = parse_news_json(raw_response, fix_fn=fix_json_with_claude)
         news_data = inject_article_urls(news_data, ai_articles)
+        news_data = resolve_flow_refs(news_data, 'ai_briefing')
     except (json.JSONDecodeError, ValueError) as e:
         print(f"\n❌ JSON 파싱 최종 실패: {e}")
         print(f"   원본 응답은 {raw_path} 에서 확인하세요.")
