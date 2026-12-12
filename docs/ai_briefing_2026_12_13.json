@@ -1,0 +1,136 @@
+{
+  "date": "2026.12.13 (일)",
+  "one_liner": "작은 검색 모델은 최상위 모델을 쫓아가고, 제미나이는 앱 안에 플러그인을 들이고, OpenAI는 목표 미달 보도로 흔들리는 하루",
+  "news": [
+    {
+      "number": 1,
+      "category": "모델 릴리스",
+      "title": "데이터브릭스 '작은 검색 모델 Instructed-Retriever-2, 검색 성능은 Opus 5.5 턱밑까지'",
+      "body": "데이터브릭스가 소형 검색 모델 **Instructed-Retriever-2**를 내놓고, 검색(search) 과제에서 **Opus 5.5에 근접한 성능**을 냈다고 밝혔습니다. 대형 범용 모델이 아니라 검색에 특화한 작은 모델이라는 점이 핵심입니다.\n\n회사 측 주장은 '작은 모델도 검색 작업만 놓고 보면 최상위 모델에 가까워질 수 있다'는 것입니다. RAG처럼 검색이 품질을 좌우하는 시스템에서 모델 크기와 비용을 다시 따져볼 근거가 생겼습니다.",
+      "note": "제조사 발표 기준이며 구체적인 벤치마크 종류와 점수는 원문 확인이 필요합니다.",
+      "insight": "모든 단계에 가장 큰 모델을 쓰던 방식에서, 검색·재순위화 같은 단계별로 작은 전용 모델을 배치하는 방식으로 설계 기준이 옮겨가고 있습니다. 모델 성능 경쟁이 '누가 제일 큰가'에서 '어느 단계에 무엇을 쓰는가'로 바뀌는 신호입니다.",
+      "dev_tag": "[공부해 둘 것]",
+      "dev_impact": "RAG 파이프라인에서 검색 단계가 비용과 지연의 큰 몫을 차지한다면 **소형 전용 검색 모델로 교체할 여지**가 생깁니다. 다만 '근접'은 회사 발표이므로 내 데이터에서 직접 검증해야 합니다.",
+      "dev_try": "지금 운영 중이거나 만들어 둔 RAG 파이프라인에서 검색 단계의 비용·지연·정답률을 각각 한 줄씩 기록해 보기",
+      "source": "MLQ.ai (Google News)",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdnVJWUJxMjJOSDhLaHdXWjdNdTZFTjVLenJBY2dueE5BYVVaNWR0MjhQTWZrS0hFZ3pzVXBPNU1senR4eG4xTTZvUTFMMWVDajIwZUcybGRaQmlBZTdqbjlSUDVoSGdvcmVYUUdCOE9PaFZ1RkJKdlBzRWVBcjRWZXM0TElyaXhsZmk3MDVZeHVhcUU?oc=5"
+    },
+    {
+      "number": 2,
+      "category": "제품 업데이트",
+      "title": "제미나이 앱에 '플러그인' 도입... 연결 앱과 스킬을 주제별로 묶어 쓴다",
+      "body": "구글이 제미나이 앱에 **플러그인** 기능을 추가했습니다. 연결 앱(Connected Apps)과 스킬을 **주제별 묶음**으로 제공하는 방식입니다. 별도 보도에서는 외부 서비스 7곳이 제미나이 어시스턴트의 연결 앱으로 추가됐다고 전했습니다.\n\n이용자는 서비스를 하나씩 연결하는 대신, 목적에 맞는 묶음을 한 번에 켜는 구조로 쓰게 됩니다.",
+      "note": "",
+      "insight": "챗봇이 외부 서비스와 스킬을 불러다 쓰는 구조가 개별 연동에서 '묶음 단위 배포'로 넘어가고 있습니다. 앱 안에 일종의 확장 생태계가 생기면 AI 서비스의 경쟁력은 모델 성능만이 아니라 연결된 서비스의 폭으로도 갈립니다.",
+      "dev_tag": "[바로 써보기]",
+      "dev_impact": "**내가 만든 서비스를 AI 앱의 연결 대상으로 노출하는 일**이 점점 현실적인 과제가 됩니다. API 인증, 권한 범위, 응답 형식이 에이전트가 호출하기 쉬운 형태인지 점검해 둘 필요가 있습니다.",
+      "dev_try": "제미나이 앱에서 플러그인 메뉴를 열어 어떤 묶음이 제공되는지 확인하고, 업무에서 쓰는 서비스 하나를 연결해 보기",
+      "flow": {
+        "summary": "구글이 에이전트를 공개하고 업계가 스킬 공용어를 논의한 데 이어, 이제 스킬이 제미나이 앱 안에서 주제별 묶음으로 일반 이용자에게 내려왔습니다.",
+        "steps": [
+          {
+            "date": "12/08",
+            "title": "에이전트 스킬 공용어 추진",
+            "page": "ai_briefing_2026_12_08.html"
+          },
+          {
+            "date": "12/10",
+            "title": "구글 업무용 Gemini 에이전트 공개",
+            "page": "ai_briefing_2026_12_10.html"
+          },
+          {
+            "date": "12/13",
+            "title": "제미나이 앱에 주제별 플러그인 도입",
+            "now": true
+          }
+        ]
+      },
+      "source": "Wisevoter (Google News)",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE51aFB0OVlsSzVEZWdMWXhKNmxhYkRLRHZXdENYNXVzd3VVbjRlU3Jic2pya2tmUmJFaHY2b0J1Zmg5UnhxN01kakxMVlBZUmlwekN5MXFtYThJb19VNjZjYkgzcWlzQmtqdnZjTUctTlVNR1FLN2wtV0VtTVc?oc=5"
+    },
+    {
+      "number": 3,
+      "category": "산업 동향",
+      "title": "OpenAI, 11월 목표 거의 전부 놓쳤다는 보도... 그래도 2027 IPO는 노린다",
+      "body": "더 디코더(The Decoder)는 OpenAI가 **11월 목표 대부분을 달성하지 못했다**고 보도했습니다. 그런데도 회사는 **2027년 IPO**를 계속 염두에 두고 있다는 내용입니다.\n\n같은 시기 다른 매체에서는 OpenAI의 대형 고객들이 GPT-6.2 사용을 줄이고 있다는 분석도 나왔습니다. 다만 매출 미달 수치를 다룬 일부 보도는 출처의 신뢰도를 확인하기 어렵습니다.",
+      "note": "'거의 모든 목표 미달'이라는 보도로, 어떤 목표가 얼마나 빗나갔는지는 원문 확인이 필요합니다.",
+      "insight": "모델 공개 속도는 빠르지만 사업 목표 달성은 별개라는 점이 드러납니다. 기업 API 지출 쏠림이나 유료 가입자 이탈 이야기와 겹치면, 선두 업체의 재무 압박이 가격 정책과 제품 우선순위에 영향을 줄 수 있습니다.",
+      "dev_tag": "[주의]",
+      "dev_impact": "특정 한 업체의 모델과 가격에만 기대면 **정책·가격·제품 우선순위 변경의 충격**을 그대로 받습니다. 공급사 재무 이슈가 곧바로 서비스 중단을 뜻하지는 않지만, 교체 가능한 구조를 갖춰 두는 편이 안전합니다.",
+      "dev_try": "우리 코드에서 모델 호출부가 한 곳에 모여 있는지 확인하고, 다른 공급사로 바꿀 때 수정할 파일 수를 세어 보기",
+      "flow": {
+        "summary": "기업 API 지출이 앤스로픽으로 쏠리고 유료 이용자 이탈이 큰 흐름에서, 오늘은 OpenAI의 목표 미달 보도가 더해졌습니다.",
+        "steps": [
+          {
+            "date": "12/07",
+            "title": "AI 유료 가입자 2.9%, 이탈 심각",
+            "page": "ai_briefing_2026_12_07.html"
+          },
+          {
+            "date": "12/12",
+            "title": "기업 API 지출 55% 앤스로픽",
+            "page": "ai_briefing_2026_12_12.html"
+          },
+          {
+            "date": "12/13",
+            "title": "OpenAI 11월 목표 대부분 미달",
+            "now": true
+          }
+        ]
+      },
+      "source": "The Decoder (Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeDJZcWhWSG1GSmNoa1JhSWZWelgtR09RQm82RGFST2szSXlyYWFISDBITlFiRGNCNTFHOTVRUmpmMXFjVmtDMlFTbW9FZXJuYWdpZ2d2cGRqV2JPblNBV095SFFtbXA2djJDVUt4NnRFOHR5YXdobGtlNU9MRFZsSjFHM2huX0hGSnpUQmRtZ0RBT0l2TUowdDFVS1Jta3BLM1k0NE9PU3N3anM?oc=5"
+    },
+    {
+      "number": 4,
+      "category": "글로벌 이슈",
+      "title": "OpenAI·앤스로픽 안전팀 출신들, 옛 직장 규제해 달라며 의원들 찾았다",
+      "body": "테크크런치에 따르면 **OpenAI와 앤스로픽의 전직 안전 담당자들**이 의원들을 찾아가 옛 직장에 대한 규제를 요구하고 있습니다. 내부 사정을 아는 사람들이 직접 입법 논의에 뛰어들었다는 점이 눈에 띕니다.\n\n최근 의회에서는 AI 기업 경영진의 형사 책임을 거론한 발언이 나오고, 빅테크 경영진이 신속한 입법을 촉구하는 등 규제 논의가 이어지는 중입니다.",
+      "note": "",
+      "insight": "AI 규제 논의의 주체가 정치인과 학계에서 '현장을 경험한 내부자'로 넓어지고 있습니다. 내부 사정에 기반한 증언은 입법에 무게를 싣기 때문에 규제의 구체성이 높아질 수 있습니다.",
+      "dev_tag": "[지켜보기]",
+      "dev_impact": "당장 코드가 바뀌지는 않지만 안전성 평가, 사고 보고, 로그 보존 같은 요건이 **업체 쪽에서 고객 쪽으로 요구 사항으로 내려올 가능성**이 있습니다. 프롬프트·응답 로그를 어떻게 남기는지가 나중에 중요해질 수 있습니다.",
+      "dev_try": "우리 서비스가 AI 호출 로그를 어디에, 얼마나 오래, 어떤 개인정보와 함께 저장하는지 확인해 메모해 두기",
+      "flow": {
+        "summary": "상원의 경영진 형사 책임 발언과 빅테크의 입법 촉구에 이어, 내부 출신 인사들까지 규제 요구에 나서며 압박의 주체가 넓어졌습니다.",
+        "steps": [
+          {
+            "date": "12/09",
+            "title": "MS 스미스 '의회가 입법해야'",
+            "page": "ai_briefing_2026_12_09.html"
+          },
+          {
+            "date": "12/12",
+            "title": "워런 '경영진 형사 책임도'",
+            "page": "ai_briefing_2026_12_12.html"
+          },
+          {
+            "date": "12/13",
+            "title": "전직 안전 담당자들 의회 로비",
+            "now": true
+          }
+        ]
+      },
+      "source": "TechCrunch (Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWjJJaXhRQld0NVFoejE0eFBUaUJLYXpPMmNsRWg0cExQQlViekUxTktyYS1yQXlsMVVVU0UwWmUtMjRXN0w3QlVSVFRuX0dIVUxMbHg4cXhLVG1mOUttRnJwZFJrTTFieFhCNEhod29hQU05dWVYNFd0YXRuUE02azY1aUpYVXpUalM2QXdFVmJYZVdvdTdUQVk2WGhEOGVmNGg5S1gyV1loXzJkRVlUTDcySzBOaWZJTDJSTXlPc0dURHdxLVJhc1hTb1ZETWgwREtjYWlkT2RDSHREazJEYzYtWVhaajMy?oc=5"
+    },
+    {
+      "number": 5,
+      "category": "산업 동향",
+      "title": "클라이온-텐 맞손... '기업 GPU를 효율적으로 나눠 AX 극대화'",
+      "body": "국내 기업 **클라이온과 텐이 협력**에 나섰습니다. 목표는 **기업이 가진 GPU 자원을 효율적으로 배분**해 AX(AI 전환)를 극대화하는 것입니다.\n\nAI 도입이 확산되면서 GPU를 확보하는 일만큼 이미 가진 GPU를 부서·프로젝트별로 얼마나 알뜰하게 나눠 쓰느냐가 과제로 떠오르고 있습니다.",
+      "note": "제목 기준 정보로, 협력의 구체적 범위와 제품 구성은 원문 확인이 필요합니다.",
+      "insight": "국내 AI 시장의 관심이 모델 도입에서 인프라 운영 효율로 옮겨가고 있습니다. GPU는 비싸고 구하기 어려워서, 쓰는 방식을 최적화하는 솔루션이 AX의 다음 병목 해결책으로 주목받습니다.",
+      "dev_tag": "[공부해 둘 것]",
+      "dev_impact": "인프라·데이터 담당자라면 **GPU 스케줄링, 할당량, 공유 방식**이 앞으로 자주 나올 주제입니다. 사내 AI 도입이 늘수록 GPU를 누가 얼마나 쓰는지 가시화하는 일이 업무가 될 수 있습니다.",
+      "dev_try": "사내나 클라우드에서 쓰는 GPU 인스턴스의 최근 한 달 사용률을 확인해 놀고 있는 시간이 얼마나 되는지 적어 보기",
+      "source": "머니투데이 (Google 뉴스)",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YMmp0YVg4UVNLM0xia25xRHZmVUQ4b01ER1hIQkJ3QTNwT3RGQmphWFhYTFpvczJqbmR0NUstSkNVazA0dS1uTVM5RHZMNGFZQVB6VFo4OGhma29jZ1BkNGRnUXN3RTM5RVHSAW9BVV95cUxNQk9RN1VsVUtmcHA3UGI0cXYzU3IyMWw1R1FNMGw2SjU5aHdxQVlrY1ZWTzJpYkVTQVJxcWtXVDJWOHpaQVlscVY3REQ3dzV1Y2tkaTA2NUNLRk9hd2pzWjNhcV9JWG9wSjVBVklZdG8?oc=5"
+    }
+  ],
+  "takeaways": [
+    "**작은 전용 모델의 추격**: 데이터브릭스의 소형 검색 모델은 단계별로 모델을 달리 쓰는 설계가 현실적인 선택지가 됐음을 보여줍니다.",
+    "**AI 앱은 확장 생태계로**: 제미나이 플러그인처럼 연결 앱과 스킬이 묶음으로 배포되면서 내 서비스를 AI가 호출하기 쉽게 만드는 일이 중요해지고 있습니다.",
+    "**공급사 리스크 점검**: OpenAI 목표 미달 보도와 규제 압박이 겹치는 만큼, 특정 업체 의존도와 로그 관리 방식을 한 번 확인해 두세요."
+  ]
+}

@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#111111">
+<meta name="color-scheme" content="light">
+<title>AI Daily Briefing — 2026.12.13 (일)</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:title" content="AI Daily Briefing — 2026.12.13 (일)">
+<meta property="og:description" content="작은 검색 모델은 최상위 모델을 쫓아가고, 제미나이는 앱 안에 플러그인을 들이고, OpenAI는 목표 미달 보도로 흔들리는 하루">
+<meta property="og:image" content="og-image.png">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111111;--paper:#ffffff;--yellow:#ffd400;--tomato:#ff3d1f;--cobalt:#2335ff;--pink:#ffb6d3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:60px;background:var(--ink)}
+body{margin:0;background:var(--paper);color:var(--ink);overflow-x:clip;
+  font:16px/1.75 "Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+  word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+p{margin:0}a{color:inherit}
+h1,h2,h3{margin:0;font-weight:900;letter-spacing:-.045em}
+.in{position:relative;z-index:1;max-width:1280px;margin:0 auto;padding-left:max(5vw,20px);padding-right:max(5vw,20px)}
+
+/* 상단 막대 */
+.bar{position:sticky;top:0;z-index:60;background:var(--ink);color:#fff}
+.bar .in{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:15px;letter-spacing:-.02em}
+.brand i{font-style:normal;font-family:Archivo,sans-serif;font-weight:900;font-size:13px;background:var(--yellow);color:var(--ink);
+  padding:4px 7px 3px;border-radius:4px;transform:rotate(-6deg)}
+.tab-nav{display:flex;gap:4px}
+.tab-btn{font:inherit;font-size:14px;font-weight:800;color:#bdbdbd;background:none;border:0;border-radius:999px;
+  padding:0 14px;min-height:38px;cursor:pointer}
+.tab-btn.active{background:var(--yellow);color:var(--ink)}
+.tab-btn:focus-visible{outline:2px solid var(--yellow);outline-offset:2px}
+.tab-pane{display:none}.tab-pane.active{display:block}
+#read-bar{position:absolute;left:0;right:0;bottom:-3px;height:3px;background:var(--yellow);transform:scaleX(0);transform-origin:0 50%}
+a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+
+/* 표지 */
+.cover{position:relative;overflow:hidden;background:var(--yellow);color:var(--ink);
+  padding:clamp(28px,4vw,48px) 0 clamp(190px,30.5vw,460px)}
+.cover.it{background:var(--cobalt);color:#fff}
+.cover .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;font-size:14px;font-weight:700;
+  border-top:3px solid currentColor;padding-top:12px}
+.sticker{display:inline-block;font-size:15px;font-weight:900;letter-spacing:-.02em;padding:7px 14px 6px;
+  background:var(--ink);color:#fff;transform:rotate(-3deg);transform-origin:left center}
+.cover .sticker{margin:clamp(32px,5vw,72px) 0 22px;background:var(--tomato);color:#fff;font-size:17px}
+.cover h1{font-size:clamp(34px,5.6vw,80px);line-height:1.2;max-width:15em}
+.cover h1 span{background:var(--paper);color:var(--ink);padding:0 .14em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.cover.it h1 span{background:var(--ink);color:#fff}
+.giant{position:absolute;left:-.04em;bottom:-.2em;z-index:0;font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;
+  font-size:clamp(200px,40vw,600px);line-height:.86;letter-spacing:-.025em;color:var(--ink);white-space:nowrap;
+  pointer-events:none;user-select:none}
+.cover.it .giant{color:#3b4cff}
+.giant small{font-size:.2em;letter-spacing:-.03em;margin-left:.2em;vertical-align:2.1em}
+
+/* 오디오 */
+.listen{display:flex;align-items:center;gap:14px;margin-top:32px;max-width:460px;background:var(--ink);color:#fff;
+  border-radius:999px;padding:8px 22px 8px 8px}
+.play{flex:none;width:48px;height:48px;border-radius:50%;border:0;background:var(--yellow);color:var(--ink);cursor:pointer;
+  display:grid;place-items:center}
+.play svg{width:20px;height:20px;fill:currentColor}
+.play .i-pause,.play.on .i-play{display:none}.play.on .i-pause{display:inline}
+.play:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.ltxt{display:flex;flex-direction:column;line-height:1.3;flex:none}
+.ltxt b{font-size:14px}.ltxt span{font-size:12.5px;color:#bdbdbd;font-variant-numeric:tabular-nums}
+.prog{flex:1;height:6px;border-radius:3px;background:#333;cursor:pointer;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--yellow)}
+
+/* 차례 */
+.toc{background:var(--ink);color:#fff;padding:clamp(40px,5vw,64px) 0}
+.toc h2{font-size:15px;font-weight:800;color:#bdbdbd;letter-spacing:-.01em;margin-bottom:20px}
+.toc .row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0}
+.toc a{display:block;text-decoration:none;padding:18px 22px 22px 0;border-top:3px solid #fff;margin-right:22px}
+.toc a:last-child{margin-right:0}
+.toc .n{display:block;font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;font-size:72px;line-height:.9;color:var(--yellow);
+  letter-spacing:-.01em;margin-bottom:14px}
+.toc a:nth-child(2) .n{color:var(--tomato)}.toc a:nth-child(3) .n{color:var(--pink)}
+.toc a:nth-child(4) .n{color:#7d89ff}.toc a:nth-child(5) .n{color:#fff}
+.toc .c{display:block;font-size:12.5px;font-weight:700;color:#9a9a9a;margin-bottom:6px}
+.toc b{display:block;font-size:16px;line-height:1.5;letter-spacing:-.02em}
+.toc a:hover b{text-decoration:underline;text-underline-offset:4px}
+
+/* 기사 지면 */
+.spread{position:relative;overflow:hidden;background:var(--bg);color:var(--fg);padding:clamp(56px,8vw,120px) 0}
+.spread .big{position:absolute;left:calc(max(5vw,20px) - .03em);bottom:-.13em;z-index:0;font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;
+  font-size:clamp(260px,40vw,580px);line-height:.86;letter-spacing:-.03em;color:var(--n);pointer-events:none;user-select:none}
+.spread .top{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-bottom:clamp(28px,3.4vw,44px);border-top:3px solid currentColor;padding-top:18px}
+.spread .folio{margin-left:auto;font-family:Archivo,sans-serif;font-weight:700;font-size:13px;letter-spacing:.06em}
+.spread .folio b{font-weight:900}
+.spread .sticker{background:var(--sb);color:var(--sf)}
+.spread .src{font-size:14px;font-weight:700;text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:1px}
+.spread .src:hover{opacity:.7}
+.spread h2{font-size:clamp(34px,5.4vw,78px);line-height:1.12;max-width:13.5em}
+.spread .cols{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px 64px;margin-top:clamp(36px,5vw,64px)}
+.body{font-size:17.5px;line-height:1.85;font-weight:450;max-width:36em}
+.body p+p{margin-top:1.05em}
+.body p:first-child{font-size:clamp(19px,1.7vw,21px);line-height:1.7;font-weight:650;letter-spacing:-.02em}
+.body strong{font-weight:800;color:var(--hlf);background:linear-gradient(transparent 58%,var(--hl) 58%);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.note{margin-top:24px;padding-top:14px;border-top:1px solid currentColor;font-size:14px;line-height:1.7;opacity:.8}
+.note b{margin-right:6px}
+.quote::before{content:"\201C";display:block;height:.46em;margin:-.04em 0 18px -.04em;font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;
+  font-size:104px;line-height:.8;color:var(--acc)}
+.quote .lb{display:inline-block;font-size:13.5px;font-weight:900;letter-spacing:-.01em;border-bottom:2px solid currentColor;padding-bottom:2px;margin-bottom:14px}
+.quote p{font-size:clamp(20px,2.1vw,25px);line-height:1.55;font-weight:800;letter-spacing:-.03em}
+
+/* 개발자에게 미치는 영향 */
+.stamp{margin-top:36px;border:3px solid currentColor;padding:20px 22px;transform:rotate(-1deg)}
+.stamp .lb{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font-size:14px;font-weight:900;margin-bottom:10px}
+.chip{font-size:12.5px;font-weight:800;background:var(--fg);color:var(--bg);padding:2px 9px}
+.stamp p{font-size:16px;line-height:1.8;font-weight:500}
+.stamp .try{margin-top:14px;padding-top:12px;border-top:2px dashed currentColor;font-weight:700}
+.stamp .try b{display:block;font-size:13px;font-weight:900;margin-bottom:2px}
+
+/* 흐름 짚기 */
+.flow{margin-top:clamp(36px,4vw,52px);max-width:36em;position:relative}
+.flow .lb{display:inline-block;font-size:13.5px;font-weight:900;border-bottom:2px solid currentColor;padding-bottom:2px;margin-bottom:12px}
+.flow .fs{font-size:16.5px;line-height:1.7;font-weight:700;letter-spacing:-.02em;margin-bottom:18px}
+.flow ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid currentColor}
+.flow ol.n3{grid-template-columns:repeat(3,minmax(0,1fr))}.flow ol.n2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.flow li{position:relative;padding:16px 14px 0 0;font-size:14px;line-height:1.5}
+.flow li::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid currentColor}
+.flow li.now::before{background:var(--acc);border-color:var(--acc)}
+.flow .d{display:block;font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;font-size:22px;line-height:1;margin-bottom:6px;opacity:.6}
+.flow li.now .d{opacity:1;color:var(--acc)}
+.flow li.now .tt{font-weight:800}
+.flow a.tt{text-decoration:none;border-bottom:1px solid transparent}
+.flow a.tt:hover{border-bottom-color:currentColor}
+
+/* 개발자 체크리스트 */
+.todo-sec{background:var(--paper);padding:clamp(64px,9vw,128px) 0 0;position:relative;overflow:hidden}
+.todo-sec .sticker{background:var(--cobalt);color:#fff}
+.todo-sec h2{font-size:clamp(34px,5vw,64px);line-height:1.1;margin:22px 0 clamp(24px,3vw,40px)}
+.todo-sec .word{display:block;margin:clamp(40px,6vw,88px) 0 -.2em -.04em;font-family:Archivo,sans-serif;font-weight:900;
+  font-size:clamp(84px,21vw,310px);line-height:1;letter-spacing:-.06em;color:#f0f0ec;white-space:nowrap;pointer-events:none;user-select:none}
+.todo{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.todo a{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;text-decoration:none;border-top:3px solid var(--ink);padding:18px 0 24px}
+.todo .k{font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;font-size:44px;line-height:.9;color:var(--cobalt)}
+.todo .t{font-size:18px;line-height:1.6;font-weight:700;letter-spacing:-.02em}
+.todo .t strong{font-weight:900}
+.todo small{display:block;margin-top:6px;font-size:13px;font-weight:700;color:#777}
+.todo a:hover .t{text-decoration:underline;text-underline-offset:4px}
+
+/* 테이크어웨이 */
+.take{background:var(--tomato);color:var(--ink);padding:clamp(64px,9vw,128px) 0}
+.take h2{font-size:clamp(40px,7vw,96px);line-height:1.02;margin-bottom:36px}
+.take ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.take li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;border-top:3px solid var(--ink);padding:20px 0 28px;
+  font-size:18px;line-height:1.65;font-weight:600}
+.take li::before{content:"\2192";font-family:Archivo,sans-serif;font-weight:900;font-size:22px;line-height:1.3}
+.take strong{font-weight:900;background:var(--ink);color:#fff;padding:0 .12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+
+.footer{background:var(--ink);color:#9a9a9a;padding:36px 0 56px;font-size:13px}
+.footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+.footer b{color:#fff;font-size:17px;margin-right:10px;letter-spacing:-.03em}
+.empty{padding:120px 0;text-align:center}
+
+@media (max-width:1000px){
+  .toc .row{grid-template-columns:minmax(0,1fr)}
+  .toc a{margin-right:0;display:grid;grid-template-columns:72px minmax(0,1fr);column-gap:16px;padding:16px 0}
+  .toc .n{grid-row:span 2;font-size:44px;margin:0}
+  .spread .cols{grid-template-columns:minmax(0,1fr)}
+  .take ul,.todo{grid-template-columns:minmax(0,1fr)}
+  .flow ol,.flow ol.n2,.flow ol.n3{grid-template-columns:minmax(0,1fr);border-top:0;border-left:2px solid currentColor;margin-left:6px}
+  .flow li{padding:0 0 16px 22px}
+  .flow li::before{top:2px;left:-7px}
+}
+@media (max-width:600px){
+  .brand span{display:none}
+  .tab-btn{padding:0 12px;font-size:13.5px}
+  .listen{padding-right:16px}
+  .cover{padding-bottom:calc(36vw + 28px)}
+  .giant{font-size:44vw;bottom:-.2em}
+  .spread .folio{display:none}
+  .quote::before{font-size:84px}
+  .stamp{transform:none}
+}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header class="bar"><div id="read-bar" aria-hidden="true"></div><div class="in"><a class="brand" href="#top"><i>AI</i><span>데일리 브리핑</span></a>
+    <nav class="tab-nav">
+      <button class="tab-btn active" id="btn-ai" onclick="switchTab(this,'tab-ai')">AI 브리핑</button>
+      <button class="tab-btn" id="btn-it" onclick="switchTab(this,'tab-it')">국내 IT 동향</button>
+    </nav>
+</div></header>
+<main id="top">
+<div id="tab-ai" class="tab-pane active">
+<section class="cover ">
+  <div class="in">
+    <div class="meta"><span>2026.12.13 (일)</span><span>매일 아침 6시 · 3분 읽기</span></div>
+    <span class="sticker">오늘의 한 줄</span>
+    <h1><span>작은 검색 모델은 최상위 모델을 쫓아가고, 제미나이는 앱 안에 플러그인을 들이고, OpenAI는 목표 미달 보도로 흔들리는 하루</span></h1><!--listen--><div class="listen"><button type="button" class="play" id="play-btn" aria-label="재생"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4.5v15l13-7.5z"/><path class="i-pause" d="M6 4.5h4.2v15H6zM13.8 4.5H18v15h-4.2z"/></svg></button><div class="ltxt"><b>오늘 브리핑 듣기</b><span class="time" id="play-time">0:00</span></div><div class="prog" id="play-prog"><i></i></div><audio src="ai_briefing_2026_12_13.mp3" preload="metadata"></audio></div><!--/listen-->
+  </div>
+  <div class="giant" aria-hidden="true">12.13<small>일</small></div>
+</section>
+<section class="toc"><div class="in"><h2>오늘의 기사 5건</h2><div class="row"><a href="#ai-1"><span class="n">1</span><span class="c">모델 릴리스</span><b>데이터브릭스 '작은 검색 모델 Instructed-Retriever-2, 검색 성능은 Opus 5.5 턱밑까지'</b></a><a href="#ai-2"><span class="n">2</span><span class="c">제품 업데이트</span><b>제미나이 앱에 '플러그인' 도입... 연결 앱과 스킬을 주제별로 묶어 쓴다</b></a><a href="#ai-3"><span class="n">3</span><span class="c">산업 동향</span><b>OpenAI, 11월 목표 거의 전부 놓쳤다는 보도... 그래도 2027 IPO는 노린다</b></a><a href="#ai-4"><span class="n">4</span><span class="c">글로벌 이슈</span><b>OpenAI·앤스로픽 안전팀 출신들, 옛 직장 규제해 달라며 의원들 찾았다</b></a><a href="#ai-5"><span class="n">5</span><span class="c">산업 동향</span><b>클라이온-텐 맞손... '기업 GPU를 효율적으로 나눠 AX 극대화'</b></a></div></div></section>
+
+<article class="spread" id="ai-1" style="--bg:#2335ff;--fg:#ffffff;--n:#3b4cff;--sb:#ffd400;--sf:#111111;--acc:#ffd400;--hl:transparent;--hlf:#ffd400">
+  <div class="big" aria-hidden="true">1</div>
+  <div class="in">
+    <div class="top"><span class="sticker">모델 릴리스</span><a class="src" href="https://news.google.com/rss/articles/CBMikwFBVV95cUxOdnVJWUJxMjJOSDhLaHdXWjdNdTZFTjVLenJBY2dueE5BYVVaNWR0MjhQTWZrS0hFZ3pzVXBPNU1senR4eG4xTTZvUTFMMWVDajIwZUcybGRaQmlBZTdqbjlSUDVoSGdvcmVYUUdCOE9PaFZ1RkJKdlBzRWVBcjRWZXM0TElyaXhsZmk3MDVZeHVhcUU?oc=5" target="_blank" rel="noopener noreferrer">MLQ.ai (Google News) 원문 보기 ↗</a><span class="folio"><b>01</b> / 05</span></div>
+    <h2>데이터브릭스 '작은 검색 모델 Instructed-Retriever-2, 검색 성능은 Opus 5.5 턱밑까지'</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>데이터브릭스가 소형 검색 모델 <strong>Instructed-Retriever-2</strong>를 내놓고, 검색(search) 과제에서 <strong>Opus 5.5에 근접한 성능</strong>을 냈다고 밝혔습니다. 대형 범용 모델이 아니라 검색에 특화한 작은 모델이라는 점이 핵심입니다.</p><p>회사 측 주장은 '작은 모델도 검색 작업만 놓고 보면 최상위 모델에 가까워질 수 있다'는 것입니다. RAG처럼 검색이 품질을 좌우하는 시스템에서 모델 크기와 비용을 다시 따져볼 근거가 생겼습니다.</p><p class="note"><b>참고</b>제조사 발표 기준이며 구체적인 벤치마크 종류와 점수는 원문 확인이 필요합니다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>모든 단계에 가장 큰 모델을 쓰던 방식에서, 검색·재순위화 같은 단계별로 작은 전용 모델을 배치하는 방식으로 설계 기준이 옮겨가고 있습니다. 모델 성능 경쟁이 '누가 제일 큰가'에서 '어느 단계에 무엇을 쓰는가'로 바뀌는 신호입니다.</p></div><div class="stamp"><div class="lb">개발자에게 미치는 영향 <span class="chip">공부해 둘 것</span></div><p>RAG 파이프라인에서 검색 단계가 비용과 지연의 큰 몫을 차지한다면 <strong>소형 전용 검색 모델로 교체할 여지</strong>가 생깁니다. 다만 '근접'은 회사 발표이므로 내 데이터에서 직접 검증해야 합니다.</p><p class="try"><b>지금 해볼 것</b>지금 운영 중이거나 만들어 둔 RAG 파이프라인에서 검색 단계의 비용·지연·정답률을 각각 한 줄씩 기록해 보기</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="ai-2" style="--bg:#ffffff;--fg:#111111;--n:#f1f0ec;--sb:#ff3d1f;--sf:#ffffff;--acc:#ff3d1f;--hl:#ffd0c6;--hlf:#111111">
+  <div class="big" aria-hidden="true">2</div>
+  <div class="in">
+    <div class="top"><span class="sticker">제품 업데이트</span><a class="src" href="https://news.google.com/rss/articles/CBMifEFVX3lxTE51aFB0OVlsSzVEZWdMWXhKNmxhYkRLRHZXdENYNXVzd3VVbjRlU3Jic2pya2tmUmJFaHY2b0J1Zmg5UnhxN01kakxMVlBZUmlwekN5MXFtYThJb19VNjZjYkgzcWlzQmtqdnZjTUctTlVNR1FLN2wtV0VtTVc?oc=5" target="_blank" rel="noopener noreferrer">Wisevoter (Google News) 원문 보기 ↗</a><span class="folio"><b>02</b> / 05</span></div>
+    <h2>제미나이 앱에 '플러그인' 도입... 연결 앱과 스킬을 주제별로 묶어 쓴다</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>구글이 제미나이 앱에 <strong>플러그인</strong> 기능을 추가했습니다. 연결 앱(Connected Apps)과 스킬을 <strong>주제별 묶음</strong>으로 제공하는 방식입니다. 별도 보도에서는 외부 서비스 7곳이 제미나이 어시스턴트의 연결 앱으로 추가됐다고 전했습니다.</p><p>이용자는 서비스를 하나씩 연결하는 대신, 목적에 맞는 묶음을 한 번에 켜는 구조로 쓰게 됩니다.</p></div><div class="flow"><div class="lb">흐름 짚기</div><p class="fs">구글이 에이전트를 공개하고 업계가 스킬 공용어를 논의한 데 이어, 이제 스킬이 제미나이 앱 안에서 주제별 묶음으로 일반 이용자에게 내려왔습니다.</p><ol class="n3"><li><span class="d">12/08</span><a class="tt" href="ai_briefing_2026_12_08.html">에이전트 스킬 공용어 추진</a></li><li><span class="d">12/10</span><a class="tt" href="ai_briefing_2026_12_10.html">구글 업무용 Gemini 에이전트 공개</a></li><li class=now><span class="d">12/13</span><span class="tt">제미나이 앱에 주제별 플러그인 도입</span></li></ol></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>챗봇이 외부 서비스와 스킬을 불러다 쓰는 구조가 개별 연동에서 '묶음 단위 배포'로 넘어가고 있습니다. 앱 안에 일종의 확장 생태계가 생기면 AI 서비스의 경쟁력은 모델 성능만이 아니라 연결된 서비스의 폭으로도 갈립니다.</p></div><div class="stamp"><div class="lb">개발자에게 미치는 영향 <span class="chip">바로 써보기</span></div><p><strong>내가 만든 서비스를 AI 앱의 연결 대상으로 노출하는 일</strong>이 점점 현실적인 과제가 됩니다. API 인증, 권한 범위, 응답 형식이 에이전트가 호출하기 쉬운 형태인지 점검해 둘 필요가 있습니다.</p><p class="try"><b>지금 해볼 것</b>제미나이 앱에서 플러그인 메뉴를 열어 어떤 묶음이 제공되는지 확인하고, 업무에서 쓰는 서비스 하나를 연결해 보기</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="ai-3" style="--bg:#ffb6d3;--fg:#111111;--n:#ff9dc4;--sb:#111111;--sf:#ffffff;--acc:#111111;--hl:#ffffff;--hlf:#111111">
+  <div class="big" aria-hidden="true">3</div>
+  <div class="in">
+    <div class="top"><span class="sticker">산업 동향</span><a class="src" href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeDJZcWhWSG1GSmNoa1JhSWZWelgtR09RQm82RGFST2szSXlyYWFISDBITlFiRGNCNTFHOTVRUmpmMXFjVmtDMlFTbW9FZXJuYWdpZ2d2cGRqV2JPblNBV095SFFtbXA2djJDVUt4NnRFOHR5YXdobGtlNU9MRFZsSjFHM2huX0hGSnpUQmRtZ0RBT0l2TUowdDFVS1Jta3BLM1k0NE9PU3N3anM?oc=5" target="_blank" rel="noopener noreferrer">The Decoder (Google News) 원문 보기 ↗</a><span class="folio"><b>03</b> / 05</span></div>
+    <h2>OpenAI, 11월 목표 거의 전부 놓쳤다는 보도... 그래도 2027 IPO는 노린다</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>더 디코더(The Decoder)는 OpenAI가 <strong>11월 목표 대부분을 달성하지 못했다</strong>고 보도했습니다. 그런데도 회사는 <strong>2027년 IPO</strong>를 계속 염두에 두고 있다는 내용입니다.</p><p>같은 시기 다른 매체에서는 OpenAI의 대형 고객들이 GPT-6.2 사용을 줄이고 있다는 분석도 나왔습니다. 다만 매출 미달 수치를 다룬 일부 보도는 출처의 신뢰도를 확인하기 어렵습니다.</p><p class="note"><b>참고</b>'거의 모든 목표 미달'이라는 보도로, 어떤 목표가 얼마나 빗나갔는지는 원문 확인이 필요합니다.</p></div><div class="flow"><div class="lb">흐름 짚기</div><p class="fs">기업 API 지출이 앤스로픽으로 쏠리고 유료 이용자 이탈이 큰 흐름에서, 오늘은 OpenAI의 목표 미달 보도가 더해졌습니다.</p><ol class="n3"><li><span class="d">12/07</span><a class="tt" href="ai_briefing_2026_12_07.html">AI 유료 가입자 2.9%, 이탈 심각</a></li><li><span class="d">12/12</span><a class="tt" href="ai_briefing_2026_12_12.html">기업 API 지출 55% 앤스로픽</a></li><li class=now><span class="d">12/13</span><span class="tt">OpenAI 11월 목표 대부분 미달</span></li></ol></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>모델 공개 속도는 빠르지만 사업 목표 달성은 별개라는 점이 드러납니다. 기업 API 지출 쏠림이나 유료 가입자 이탈 이야기와 겹치면, 선두 업체의 재무 압박이 가격 정책과 제품 우선순위에 영향을 줄 수 있습니다.</p></div><div class="stamp"><div class="lb">개발자에게 미치는 영향 <span class="chip">주의</span></div><p>특정 한 업체의 모델과 가격에만 기대면 <strong>정책·가격·제품 우선순위 변경의 충격</strong>을 그대로 받습니다. 공급사 재무 이슈가 곧바로 서비스 중단을 뜻하지는 않지만, 교체 가능한 구조를 갖춰 두는 편이 안전합니다.</p><p class="try"><b>지금 해볼 것</b>우리 코드에서 모델 호출부가 한 곳에 모여 있는지 확인하고, 다른 공급사로 바꿀 때 수정할 파일 수를 세어 보기</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="ai-4" style="--bg:#111111;--fg:#ffffff;--n:#1f1f1f;--sb:#ff3d1f;--sf:#ffffff;--acc:#ffb6d3;--hl:transparent;--hlf:#ffd400">
+  <div class="big" aria-hidden="true">4</div>
+  <div class="in">
+    <div class="top"><span class="sticker">글로벌 이슈</span><a class="src" href="https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWjJJaXhRQld0NVFoejE0eFBUaUJLYXpPMmNsRWg0cExQQlViekUxTktyYS1yQXlsMVVVU0UwWmUtMjRXN0w3QlVSVFRuX0dIVUxMbHg4cXhLVG1mOUttRnJwZFJrTTFieFhCNEhod29hQU05dWVYNFd0YXRuUE02azY1aUpYVXpUalM2QXdFVmJYZVdvdTdUQVk2WGhEOGVmNGg5S1gyV1loXzJkRVlUTDcySzBOaWZJTDJSTXlPc0dURHdxLVJhc1hTb1ZETWgwREtjYWlkT2RDSHREazJEYzYtWVhaajMy?oc=5" target="_blank" rel="noopener noreferrer">TechCrunch (Google News) 원문 보기 ↗</a><span class="folio"><b>04</b> / 05</span></div>
+    <h2>OpenAI·앤스로픽 안전팀 출신들, 옛 직장 규제해 달라며 의원들 찾았다</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>테크크런치에 따르면 <strong>OpenAI와 앤스로픽의 전직 안전 담당자들</strong>이 의원들을 찾아가 옛 직장에 대한 규제를 요구하고 있습니다. 내부 사정을 아는 사람들이 직접 입법 논의에 뛰어들었다는 점이 눈에 띕니다.</p><p>최근 의회에서는 AI 기업 경영진의 형사 책임을 거론한 발언이 나오고, 빅테크 경영진이 신속한 입법을 촉구하는 등 규제 논의가 이어지는 중입니다.</p></div><div class="flow"><div class="lb">흐름 짚기</div><p class="fs">상원의 경영진 형사 책임 발언과 빅테크의 입법 촉구에 이어, 내부 출신 인사들까지 규제 요구에 나서며 압박의 주체가 넓어졌습니다.</p><ol class="n3"><li><span class="d">12/09</span><a class="tt" href="ai_briefing_2026_12_09.html">MS 스미스 '의회가 입법해야'</a></li><li><span class="d">12/12</span><a class="tt" href="ai_briefing_2026_12_12.html">워런 '경영진 형사 책임도'</a></li><li class=now><span class="d">12/13</span><span class="tt">전직 안전 담당자들 의회 로비</span></li></ol></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>AI 규제 논의의 주체가 정치인과 학계에서 '현장을 경험한 내부자'로 넓어지고 있습니다. 내부 사정에 기반한 증언은 입법에 무게를 싣기 때문에 규제의 구체성이 높아질 수 있습니다.</p></div><div class="stamp"><div class="lb">개발자에게 미치는 영향 <span class="chip">지켜보기</span></div><p>당장 코드가 바뀌지는 않지만 안전성 평가, 사고 보고, 로그 보존 같은 요건이 <strong>업체 쪽에서 고객 쪽으로 요구 사항으로 내려올 가능성</strong>이 있습니다. 프롬프트·응답 로그를 어떻게 남기는지가 나중에 중요해질 수 있습니다.</p><p class="try"><b>지금 해볼 것</b>우리 서비스가 AI 호출 로그를 어디에, 얼마나 오래, 어떤 개인정보와 함께 저장하는지 확인해 메모해 두기</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="ai-5" style="--bg:#ff3d1f;--fg:#111111;--n:#ff5e44;--sb:#111111;--sf:#ffffff;--acc:#ffffff;--hl:#ffd400;--hlf:#111111">
+  <div class="big" aria-hidden="true">5</div>
+  <div class="in">
+    <div class="top"><span class="sticker">산업 동향</span><a class="src" href="https://news.google.com/rss/articles/CBMiakFVX3lxTE1YMmp0YVg4UVNLM0xia25xRHZmVUQ4b01ER1hIQkJ3QTNwT3RGQmphWFhYTFpvczJqbmR0NUstSkNVazA0dS1uTVM5RHZMNGFZQVB6VFo4OGhma29jZ1BkNGRnUXN3RTM5RVHSAW9BVV95cUxNQk9RN1VsVUtmcHA3UGI0cXYzU3IyMWw1R1FNMGw2SjU5aHdxQVlrY1ZWTzJpYkVTQVJxcWtXVDJWOHpaQVlscVY3REQ3dzV1Y2tkaTA2NUNLRk9hd2pzWjNhcV9JWG9wSjVBVklZdG8?oc=5" target="_blank" rel="noopener noreferrer">머니투데이 (Google 뉴스) 원문 보기 ↗</a><span class="folio"><b>05</b> / 05</span></div>
+    <h2>클라이온-텐 맞손... '기업 GPU를 효율적으로 나눠 AX 극대화'</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>국내 기업 <strong>클라이온과 텐이 협력</strong>에 나섰습니다. 목표는 <strong>기업이 가진 GPU 자원을 효율적으로 배분</strong>해 AX(AI 전환)를 극대화하는 것입니다.</p><p>AI 도입이 확산되면서 GPU를 확보하는 일만큼 이미 가진 GPU를 부서·프로젝트별로 얼마나 알뜰하게 나눠 쓰느냐가 과제로 떠오르고 있습니다.</p><p class="note"><b>참고</b>제목 기준 정보로, 협력의 구체적 범위와 제품 구성은 원문 확인이 필요합니다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>국내 AI 시장의 관심이 모델 도입에서 인프라 운영 효율로 옮겨가고 있습니다. GPU는 비싸고 구하기 어려워서, 쓰는 방식을 최적화하는 솔루션이 AX의 다음 병목 해결책으로 주목받습니다.</p></div><div class="stamp"><div class="lb">개발자에게 미치는 영향 <span class="chip">공부해 둘 것</span></div><p>인프라·데이터 담당자라면 <strong>GPU 스케줄링, 할당량, 공유 방식</strong>이 앞으로 자주 나올 주제입니다. 사내 AI 도입이 늘수록 GPU를 누가 얼마나 쓰는지 가시화하는 일이 업무가 될 수 있습니다.</p><p class="try"><b>지금 해볼 것</b>사내나 클라우드에서 쓰는 GPU 인스턴스의 최근 한 달 사용률을 확인해 놀고 있는 시간이 얼마나 되는지 적어 보기</p></div></aside>
+    </div>
+  </div>
+</article>
+<section class="todo-sec"><div class="in"><span class="sticker">개발자 체크리스트</span><h2>오늘 해볼 것 5가지</h2><ul class="todo"><li><a href="#ai-1"><span class="k">01</span><span class="t">지금 운영 중이거나 만들어 둔 RAG 파이프라인에서 검색 단계의 비용·지연·정답률을 각각 한 줄씩 기록해 보기<small>모델 릴리스</small></span></a></li><li><a href="#ai-2"><span class="k">02</span><span class="t">제미나이 앱에서 플러그인 메뉴를 열어 어떤 묶음이 제공되는지 확인하고, 업무에서 쓰는 서비스 하나를 연결해 보기<small>제품 업데이트</small></span></a></li><li><a href="#ai-3"><span class="k">03</span><span class="t">우리 코드에서 모델 호출부가 한 곳에 모여 있는지 확인하고, 다른 공급사로 바꿀 때 수정할 파일 수를 세어 보기<small>산업 동향</small></span></a></li><li><a href="#ai-4"><span class="k">04</span><span class="t">우리 서비스가 AI 호출 로그를 어디에, 얼마나 오래, 어떤 개인정보와 함께 저장하는지 확인해 메모해 두기<small>글로벌 이슈</small></span></a></li><li><a href="#ai-5"><span class="k">05</span><span class="t">사내나 클라우드에서 쓰는 GPU 인스턴스의 최근 한 달 사용률을 확인해 놀고 있는 시간이 얼마나 되는지 적어 보기<small>산업 동향</small></span></a></li></ul></div><div class="word" aria-hidden="true">TRY THIS</div></section>
+<section class="take"><div class="in"><h2>핵심<br>테이크어웨이</h2><ul><li><span><strong>작은 전용 모델의 추격</strong>: 데이터브릭스의 소형 검색 모델은 단계별로 모델을 달리 쓰는 설계가 현실적인 선택지가 됐음을 보여줍니다.</span></li><li><span><strong>AI 앱은 확장 생태계로</strong>: 제미나이 플러그인처럼 연결 앱과 스킬이 묶음으로 배포되면서 내 서비스를 AI가 호출하기 쉽게 만드는 일이 중요해지고 있습니다.</span></li><li><span><strong>공급사 리스크 점검</strong>: OpenAI 목표 미달 보도와 규제 압박이 겹치는 만큼, 특정 업체 의존도와 로그 관리 방식을 한 번 확인해 두세요.</span></li></ul></div></section>
+</div><!-- /tab-ai -->
+<div id="tab-it" class="tab-pane">
+<section class="cover it">
+  <div class="in">
+    <div class="meta"><span>2026.12.13 (일)</span><span>매일 아침 6시 · 3분 읽기</span></div>
+    <span class="sticker">국내 IT 회사 동향</span>
+    <h1><span>금융지주와 대기업 모두 연말 CEO 인사 시즌이 이어지며, 오늘은 BNK금융의 자회사 대표 4명 교체와 포스코 CEO 임기 논의가 눈에 띄었습니다.</span></h1>
+  </div>
+  <div class="giant" aria-hidden="true">12.13<small>일</small></div>
+</section><section class="toc"><div class="in"><h2>오늘의 기사 2건</h2><div class="row"><a href="#it-1"><span class="n">1</span><span class="c">경영·인사</span><b>BNK금융, 자회사 CEO 후보 5명 확정…4명 교체·1명 연임</b></a><a href="#it-2"><span class="n">2</span><span class="c">경영·인사</span><b>포스코 CEO 3년 임기의 무게…연말 CEO 인사철 짚는 칼럼</b></a></div></div></section>
+<article class="spread" id="it-1" style="--bg:#2335ff;--fg:#ffffff;--n:#3b4cff;--sb:#ffd400;--sf:#111111;--acc:#ffd400;--hl:transparent;--hlf:#ffd400">
+  <div class="big" aria-hidden="true">1</div>
+  <div class="in">
+    <div class="top"><span class="sticker">경영·인사</span><a class="src" href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rbkZtZi1CZzVZZFRfSlFvaWxKVi1IeGRMVUlnS01GeWxXdTd1ZzVBbWhYX09ySkxZSU8yT3kxMjFtYVk1bXRMTUwxcVVqeHR6akZJSGxZU0cyR3VsUzVz?oc=5" target="_blank" rel="noopener noreferrer">조세일보 원문 보기 ↗</a><span class="folio"><b>01</b> / 02</span></div>
+    <h2>BNK금융, 자회사 CEO 후보 5명 확정…4명 교체·1명 연임</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p><strong>BNK금융</strong>이 자회사 <strong>CEO 후보 5명</strong>을 확정했다. 이 가운데 <strong>4명이 새 얼굴로 교체</strong>되고 <strong>1명은 연임</strong>하는 구성이다. 12월 12일 조세일보가 보도했다.</p><p>후보 5명 중 4명을 바꾸는 만큼 그룹 자회사 경영진이 대폭 물갈이된다.</p><p class="note"><b>참고</b>기사 제목과 요약만으로는 교체·연임 대상 자회사와 후보 인물을 확인할 수 없어, 세부 명단은 원문 확인이 필요하다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>이번 인사는 KB금융(12/11), 증권가(12/12)에 이어진 금융권 연말 CEO 인사 흐름의 연장선이다. 자회사 CEO의 80%를 바꾸는 이번 결정은 그룹 차원에서 경영진을 쇄신하겠다는 의지로 읽힌다. 금융권의 디지털·AI 전환 경쟁 속에서 새 경영진의 전략 방향이 내년 사업 구도의 변수가 될 수 있다.</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="it-2" style="--bg:#ffffff;--fg:#111111;--n:#f1f0ec;--sb:#ff3d1f;--sf:#ffffff;--acc:#ff3d1f;--hl:#ffd0c6;--hlf:#111111">
+  <div class="big" aria-hidden="true">2</div>
+  <div class="in">
+    <div class="top"><span class="sticker">경영·인사</span><a class="src" href="https://news.google.com/rss/articles/CBMijwFBVV95cUxPTE1iOGppdTBkeUI2TTNZQ1g1LTg3Z3VxU0RDbjAtdGJmb01LT2Nlc2RQanAtUENnTld1eElYQ0JxNkV3di1pYXRCOFB0Z1VVOVh0V3dVSlotc0hpQUpRRXliSDN3SkFKbS05cW1DVTlFQkoyR2szdG43VjdyeDNFNUMyRk84US1sX0VEekJJZw?oc=5" target="_blank" rel="noopener noreferrer">Naver Blog 원문 보기 ↗</a><span class="folio"><b>02</b> / 02</span></div>
+    <h2>포스코 CEO 3년 임기의 무게…연말 CEO 인사철 짚는 칼럼</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>12월 12일 네이버 블로그에 '[충정로에서] <strong>포스코 CEO 3년 임기의 무게</strong>'라는 칼럼이 게재됐다. <strong>포스코 CEO의 3년 임기</strong>를 주제로 삼았다.</p><p>연말 주요 기업의 CEO 선임과 교체 논의가 이어지는 시점에 나온 글이다.</p><p class="note"><b>참고</b>원문 본문이 확인되지 않아 칼럼의 구체적인 주장과 근거는 원문 확인이 필요하다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>대기업 CEO 임기와 연임·교체 구조에 대한 논의가 연말 인사철과 맞물려 나오고 있다. IT·테크 기업을 포함해 지배구조와 경영 안정성, 성과 평가 문제를 보는 업계의 관점에도 참고가 될 수 있다.</p></div></aside>
+    </div>
+  </div>
+</article><section class="take"><div class="in"><h2>핵심<br>테이크어웨이</h2><ul><li><span><strong>BNK금융</strong>은 자회사 CEO 후보 5명 중 <strong>4명을 교체</strong>하며 연말 <strong>금융권 CEO 인사 흐름</strong>에 합류했습니다. 앞서 [1211-4] KB금융, [1212-5] 증권가 인사와 이어지는 흐름입니다.</span></li><li><span>금융지주사의 <strong>대규모 CEO 세대교체</strong>는 내년 디지털·AI 전략과 조직 운영 방향을 가늠할 지표가 됩니다.</span></li><li><span><strong>포스코 CEO 임기</strong>를 다룬 칼럼처럼 대기업 <strong>CEO 임기·지배구조 논의</strong>가 연말 인사철과 함께 이어지고 있습니다.</span></li></ul></div></section>
+</div><!-- /tab-it -->
+</main>
+<footer class="footer"><div class="in"><span><b>AI 데일리 브리핑</b>바쁜 사람을 위한 3분 AI 뉴스</span><span>2026.12.13 (일) · © keyboard@kakao.com</span></div></footer>
+<script>
+{
+  function switchTab(btn, id) {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById(id).classList.add('active');
+    window.scrollTo({ top: 0 });
+    const au = document.querySelector('.listen audio');
+    if (au && id !== 'tab-ai') au.pause();
+  }
+  window.switchTab = switchTab;
+  const au = document.querySelector('.listen audio'), btn = document.getElementById('play-btn'),
+        prog = document.getElementById('play-prog'), time = document.getElementById('play-time');
+  const fmt = s => isFinite(s) ? Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0') : '0:00';
+  if (au && btn) {
+    btn.addEventListener('click', () => { au.paused ? au.play().catch(() => {}) : au.pause(); });
+    au.addEventListener('play', () => { btn.classList.add('on'); btn.setAttribute('aria-label', '일시정지'); });
+    au.addEventListener('pause', () => { btn.classList.remove('on'); btn.setAttribute('aria-label', '재생'); });
+    const tick = () => {
+      prog.firstChild.style.width = (au.duration ? au.currentTime / au.duration * 100 : 0) + '%';
+      time.textContent = au.currentTime ? fmt(au.currentTime) + ' / ' + fmt(au.duration) : fmt(au.duration);
+    };
+    au.addEventListener('timeupdate', tick); au.addEventListener('loadedmetadata', tick);
+    prog.addEventListener('click', e => {
+      const r = prog.getBoundingClientRect();
+      if (au.duration) au.currentTime = (e.clientX - r.left) / r.width * au.duration;
+    });
+  }
+  const bar = document.getElementById('read-bar');
+  if (bar) {
+    const upd = () => {
+      const h = document.documentElement.scrollHeight - innerHeight;
+      bar.style.transform = 'scaleX(' + (h > 0 ? scrollY / h : 0) + ')';
+    };
+    addEventListener('scroll', upd, { passive: true }); upd();
+  }
+}
+</script>
+</body>
+</html>
