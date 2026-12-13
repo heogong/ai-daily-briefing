@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#111111">
+<meta name="color-scheme" content="light">
+<title>AI Daily Briefing — 2026.12.14 (월)</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:title" content="AI Daily Briefing — 2026.12.14 (월)">
+<meta property="og:description" content="구글은 Gemini 4로 환각을 줄였다면서 API 가격은 2배로 올렸고, 싼 중국 모델은 OpenAI·앤스로픽의 시장을 파고들고 있다.">
+<meta property="og:image" content="og-image.png">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111111;--paper:#ffffff;--yellow:#ffd400;--tomato:#ff3d1f;--cobalt:#2335ff;--pink:#ffb6d3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:60px;background:var(--ink)}
+body{margin:0;background:var(--paper);color:var(--ink);overflow-x:clip;
+  font:16px/1.75 "Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+  word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+p{margin:0}a{color:inherit}
+h1,h2,h3{margin:0;font-weight:900;letter-spacing:-.045em}
+.in{position:relative;z-index:1;max-width:1280px;margin:0 auto;padding-left:max(5vw,20px);padding-right:max(5vw,20px)}
+
+/* 상단 막대 */
+.bar{position:sticky;top:0;z-index:60;background:var(--ink);color:#fff}
+.bar .in{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:15px;letter-spacing:-.02em}
+.brand i{font-style:normal;font-family:Archivo,sans-serif;font-weight:900;font-size:13px;background:var(--yellow);color:var(--ink);
+  padding:4px 7px 3px;border-radius:4px;transform:rotate(-6deg)}
+.tab-nav{display:flex;gap:4px}
+.tab-btn{font:inherit;font-size:14px;font-weight:800;color:#bdbdbd;background:none;border:0;border-radius:999px;
+  padding:0 14px;min-height:38px;cursor:pointer}
+.tab-btn.active{background:var(--yellow);color:var(--ink)}
+.tab-btn:focus-visible{outline:2px solid var(--yellow);outline-offset:2px}
+.tab-pane{display:none}.tab-pane.active{display:block}
+#read-bar{position:absolute;left:0;right:0;bottom:-3px;height:3px;background:var(--yellow);transform:scaleX(0);transform-origin:0 50%}
+a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+
+/* 표지 */
+.cover{position:relative;overflow:hidden;background:var(--yellow);color:var(--ink);
+  padding:clamp(28px,4vw,48px) 0 clamp(190px,30.5vw,460px)}
+.cover.it{background:var(--cobalt);color:#fff}
+.cover .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;font-size:14px;font-weight:700;
+  border-top:3px solid currentColor;padding-top:12px}
+.sticker{display:inline-block;font-size:15px;font-weight:900;letter-spacing:-.02em;padding:7px 14px 6px;
+  background:var(--ink);color:#fff;transform:rotate(-3deg);transform-origin:left center}
+.cover .sticker{margin:clamp(32px,5vw,72px) 0 22px;background:var(--tomato);color:#fff;font-size:17px}
+.cover h1{font-size:clamp(34px,5.6vw,80px);line-height:1.2;max-width:15em}
+.cover h1 span{background:var(--paper);color:var(--ink);padding:0 .14em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.cover.it h1 span{background:var(--ink);color:#fff}
+.giant{position:absolute;left:-.04em;bottom:-.2em;z-index:0;font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;
+  font-size:clamp(200px,40vw,600px);line-height:.86;letter-spacing:-.025em;color:var(--ink);white-space:nowrap;
+  pointer-events:none;user-select:none}
+.cover.it .giant{color:#3b4cff}
+.giant small{font-size:.2em;letter-spacing:-.03em;margin-left:.2em;vertical-align:2.1em}
+
+/* 오디오 */
+.listen{display:flex;align-items:center;gap:14px;margin-top:32px;max-width:460px;background:var(--ink);color:#fff;
+  border-radius:999px;padding:8px 22px 8px 8px}
+.play{flex:none;width:48px;height:48px;border-radius:50%;border:0;background:var(--yellow);color:var(--ink);cursor:pointer;
+  display:grid;place-items:center}
+.play svg{width:20px;height:20px;fill:currentColor}
+.play .i-pause,.play.on .i-play{display:none}.play.on .i-pause{display:inline}
+.play:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.ltxt{display:flex;flex-direction:column;line-height:1.3;flex:none}
+.ltxt b{font-size:14px}.ltxt span{font-size:12.5px;color:#bdbdbd;font-variant-numeric:tabular-nums}
+.prog{flex:1;height:6px;border-radius:3px;background:#333;cursor:pointer;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--yellow)}
+
+/* 차례 */
+.toc{background:var(--ink);color:#fff;padding:clamp(40px,5vw,64px) 0}
+.toc h2{font-size:15px;font-weight:800;color:#bdbdbd;letter-spacing:-.01em;margin-bottom:20px}
+.toc .row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0}
+.toc a{display:block;text-decoration:none;padding:18px 22px 22px 0;border-top:3px solid #fff;margin-right:22px}
+.toc a:last-child{margin-right:0}
+.toc .n{display:block;font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;font-size:72px;line-height:.9;color:var(--yellow);
+  letter-spacing:-.01em;margin-bottom:14px}
+.toc a:nth-child(2) .n{color:var(--tomato)}.toc a:nth-child(3) .n{color:var(--pink)}
+.toc a:nth-child(4) .n{color:#7d89ff}.toc a:nth-child(5) .n{color:#fff}
+.toc .c{display:block;font-size:12.5px;font-weight:700;color:#9a9a9a;margin-bottom:6px}
+.toc b{display:block;font-size:16px;line-height:1.5;letter-spacing:-.02em}
+.toc a:hover b{text-decoration:underline;text-underline-offset:4px}
+
+/* 기사 지면 */
+.spread{position:relative;overflow:hidden;background:var(--bg);color:var(--fg);padding:clamp(56px,8vw,120px) 0}
+.spread .big{position:absolute;left:calc(max(5vw,20px) - .03em);bottom:-.13em;z-index:0;font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;
+  font-size:clamp(260px,40vw,580px);line-height:.86;letter-spacing:-.03em;color:var(--n);pointer-events:none;user-select:none}
+.spread .top{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-bottom:clamp(28px,3.4vw,44px);border-top:3px solid currentColor;padding-top:18px}
+.spread .folio{margin-left:auto;font-family:Archivo,sans-serif;font-weight:700;font-size:13px;letter-spacing:.06em}
+.spread .folio b{font-weight:900}
+.spread .sticker{background:var(--sb);color:var(--sf)}
+.spread .src{font-size:14px;font-weight:700;text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:1px}
+.spread .src:hover{opacity:.7}
+.spread h2{font-size:clamp(34px,5.4vw,78px);line-height:1.12;max-width:13.5em}
+.spread .cols{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px 64px;margin-top:clamp(36px,5vw,64px)}
+.body{font-size:17.5px;line-height:1.85;font-weight:450;max-width:36em}
+.body p+p{margin-top:1.05em}
+.body p:first-child{font-size:clamp(19px,1.7vw,21px);line-height:1.7;font-weight:650;letter-spacing:-.02em}
+.body strong{font-weight:800;color:var(--hlf);background:linear-gradient(transparent 58%,var(--hl) 58%);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.note{margin-top:24px;padding-top:14px;border-top:1px solid currentColor;font-size:14px;line-height:1.7;opacity:.8}
+.note b{margin-right:6px}
+.quote::before{content:"\201C";display:block;height:.46em;margin:-.04em 0 18px -.04em;font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;
+  font-size:104px;line-height:.8;color:var(--acc)}
+.quote .lb{display:inline-block;font-size:13.5px;font-weight:900;letter-spacing:-.01em;border-bottom:2px solid currentColor;padding-bottom:2px;margin-bottom:14px}
+.quote p{font-size:clamp(20px,2.1vw,25px);line-height:1.55;font-weight:800;letter-spacing:-.03em}
+
+/* 개발자에게 미치는 영향 */
+.stamp{margin-top:36px;border:3px solid currentColor;padding:20px 22px;transform:rotate(-1deg)}
+.stamp .lb{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font-size:14px;font-weight:900;margin-bottom:10px}
+.chip{font-size:12.5px;font-weight:800;background:var(--fg);color:var(--bg);padding:2px 9px}
+.stamp p{font-size:16px;line-height:1.8;font-weight:500}
+.stamp .try{margin-top:14px;padding-top:12px;border-top:2px dashed currentColor;font-weight:700}
+.stamp .try b{display:block;font-size:13px;font-weight:900;margin-bottom:2px}
+
+/* 흐름 짚기 */
+.flow{margin-top:clamp(36px,4vw,52px);max-width:36em;position:relative}
+.flow .lb{display:inline-block;font-size:13.5px;font-weight:900;border-bottom:2px solid currentColor;padding-bottom:2px;margin-bottom:12px}
+.flow .fs{font-size:16.5px;line-height:1.7;font-weight:700;letter-spacing:-.02em;margin-bottom:18px}
+.flow ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid currentColor}
+.flow ol.n3{grid-template-columns:repeat(3,minmax(0,1fr))}.flow ol.n2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.flow li{position:relative;padding:16px 14px 0 0;font-size:14px;line-height:1.5}
+.flow li::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid currentColor}
+.flow li.now::before{background:var(--acc);border-color:var(--acc)}
+.flow .d{display:block;font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;font-size:22px;line-height:1;margin-bottom:6px;opacity:.6}
+.flow li.now .d{opacity:1;color:var(--acc)}
+.flow li.now .tt{font-weight:800}
+.flow a.tt{text-decoration:none;border-bottom:1px solid transparent}
+.flow a.tt:hover{border-bottom-color:currentColor}
+
+/* 개발자 체크리스트 */
+.todo-sec{background:var(--paper);padding:clamp(64px,9vw,128px) 0 0;position:relative;overflow:hidden}
+.todo-sec .sticker{background:var(--cobalt);color:#fff}
+.todo-sec h2{font-size:clamp(34px,5vw,64px);line-height:1.1;margin:22px 0 clamp(24px,3vw,40px)}
+.todo-sec .word{display:block;margin:clamp(40px,6vw,88px) 0 -.2em -.04em;font-family:Archivo,sans-serif;font-weight:900;
+  font-size:clamp(84px,21vw,310px);line-height:1;letter-spacing:-.06em;color:#f0f0ec;white-space:nowrap;pointer-events:none;user-select:none}
+.todo{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.todo a{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;text-decoration:none;border-top:3px solid var(--ink);padding:18px 0 24px}
+.todo .k{font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;font-size:44px;line-height:.9;color:var(--cobalt)}
+.todo .t{font-size:18px;line-height:1.6;font-weight:700;letter-spacing:-.02em}
+.todo .t strong{font-weight:900}
+.todo small{display:block;margin-top:6px;font-size:13px;font-weight:700;color:#777}
+.todo a:hover .t{text-decoration:underline;text-underline-offset:4px}
+
+/* 테이크어웨이 */
+.take{background:var(--tomato);color:var(--ink);padding:clamp(64px,9vw,128px) 0}
+.take h2{font-size:clamp(40px,7vw,96px);line-height:1.02;margin-bottom:36px}
+.take ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.take li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;border-top:3px solid var(--ink);padding:20px 0 28px;
+  font-size:18px;line-height:1.65;font-weight:600}
+.take li::before{content:"\2192";font-family:Archivo,sans-serif;font-weight:900;font-size:22px;line-height:1.3}
+.take strong{font-weight:900;background:var(--ink);color:#fff;padding:0 .12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+
+.footer{background:var(--ink);color:#9a9a9a;padding:36px 0 56px;font-size:13px}
+.footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+.footer b{color:#fff;font-size:17px;margin-right:10px;letter-spacing:-.03em}
+.empty{padding:120px 0;text-align:center}
+
+@media (max-width:1000px){
+  .toc .row{grid-template-columns:minmax(0,1fr)}
+  .toc a{margin-right:0;display:grid;grid-template-columns:72px minmax(0,1fr);column-gap:16px;padding:16px 0}
+  .toc .n{grid-row:span 2;font-size:44px;margin:0}
+  .spread .cols{grid-template-columns:minmax(0,1fr)}
+  .take ul,.todo{grid-template-columns:minmax(0,1fr)}
+  .flow ol,.flow ol.n2,.flow ol.n3{grid-template-columns:minmax(0,1fr);border-top:0;border-left:2px solid currentColor;margin-left:6px}
+  .flow li{padding:0 0 16px 22px}
+  .flow li::before{top:2px;left:-7px}
+}
+@media (max-width:600px){
+  .brand span{display:none}
+  .tab-btn{padding:0 12px;font-size:13.5px}
+  .listen{padding-right:16px}
+  .cover{padding-bottom:calc(36vw + 28px)}
+  .giant{font-size:44vw;bottom:-.2em}
+  .spread .folio{display:none}
+  .quote::before{font-size:84px}
+  .stamp{transform:none}
+}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header class="bar"><div id="read-bar" aria-hidden="true"></div><div class="in"><a class="brand" href="#top"><i>AI</i><span>데일리 브리핑</span></a>
+    <nav class="tab-nav">
+      <button class="tab-btn active" id="btn-ai" onclick="switchTab(this,'tab-ai')">AI 브리핑</button>
+      <button class="tab-btn" id="btn-it" onclick="switchTab(this,'tab-it')">국내 IT 동향</button>
+    </nav>
+</div></header>
+<main id="top">
+<div id="tab-ai" class="tab-pane active">
+<section class="cover ">
+  <div class="in">
+    <div class="meta"><span>2026.12.14 (월)</span><span>매일 아침 6시 · 3분 읽기</span></div>
+    <span class="sticker">오늘의 한 줄</span>
+    <h1><span>구글은 Gemini 4로 환각을 줄였다면서 API 가격은 2배로 올렸고, 싼 중국 모델은 OpenAI·앤스로픽의 시장을 파고들고 있다.</span></h1><!--listen--><div class="listen"><button type="button" class="play" id="play-btn" aria-label="재생"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4.5v15l13-7.5z"/><path class="i-pause" d="M6 4.5h4.2v15H6zM13.8 4.5H18v15h-4.2z"/></svg></button><div class="ltxt"><b>오늘 브리핑 듣기</b><span class="time" id="play-time">0:00</span></div><div class="prog" id="play-prog"><i></i></div><audio src="ai_briefing_2026_12_14.mp3" preload="metadata"></audio></div><!--/listen-->
+  </div>
+  <div class="giant" aria-hidden="true">12.14<small>월</small></div>
+</section>
+<section class="toc"><div class="in"><h2>오늘의 기사 5건</h2><div class="row"><a href="#ai-1"><span class="n">1</span><span class="c">모델 릴리스</span><b>구글 Gemini 4, 노트북 환각 93% 줄였다... 문서 기반 AI의 신뢰도 경쟁</b></a><a href="#ai-2"><span class="n">2</span><span class="c">제품 업데이트</span><b>구글, Gemini API 요금 2배 인상... AI 코딩 비용이 폭증한다</b></a><a href="#ai-3"><span class="n">3</span><span class="c">산업 동향</span><b>WSJ '싼 중국 모델로 대이동... OpenAI·앤스로픽이 위협받는다'</b></a><a href="#ai-4"><span class="n">4</span><span class="c">산업 동향</span><b>SK텔레콤, 국산 AI 추론 서버 40대 도입... 국산 칩 실사용 단계로</b></a><a href="#ai-5"><span class="n">5</span><span class="c">글로벌 이슈</span><b>AI 공포 속 중국, 'AI 안전 엔지니어' 확보 총력전... 초고액 연봉 제시</b></a></div></div></section>
+
+<article class="spread" id="ai-1" style="--bg:#2335ff;--fg:#ffffff;--n:#3b4cff;--sb:#ffd400;--sf:#111111;--acc:#ffd400;--hl:transparent;--hlf:#ffd400">
+  <div class="big" aria-hidden="true">1</div>
+  <div class="in">
+    <div class="top"><span class="sticker">모델 릴리스</span><a class="src" href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQZHR6bmNfZF94cl9QQ0czUmRrOTNXT254VVA1NlVGUDAyWWV1Z2duMXdyVHF0dVhBaEhwN2Y0SUtFV2N4VW1CUGZKQVhtSG9EczNyZlBVal9yZmY4SUN0WjNMZnpsZlluNktHby11R25tUlBUNi00a1N5MVhsOHRGak90UGxYaHJkZkNJODZ5b0tsY3JCeFUtZ2twQlBGZllK?oc=5" target="_blank" rel="noopener noreferrer">shattered.io 원문 보기 ↗</a><span class="folio"><b>01</b> / 05</span></div>
+    <h2>구글 Gemini 4, 노트북 환각 93% 줄였다... 문서 기반 AI의 신뢰도 경쟁</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>구글은 <strong>Gemini 4</strong>가 노트북 환경에서 <strong>환각(사실이 아닌 내용을 지어내는 현상)을 93% 줄였다</strong>고 밝혔다. 사용자가 올린 자료를 바탕으로 답하는 노트북형 AI에서 가장 큰 약점으로 꼽히던 부분을 정면으로 겨냥한 수치다.</p><p>구글이 직접 밝힌 수치이므로, 비교 기준이 된 이전 모델과 측정 방식은 독립 검증을 거쳐야 한다. 그래도 제미나이 라인업이 한 세대 올라갔다는 점과, 성능 경쟁의 초점이 '더 똑똑하게'에서 '덜 틀리게'로 옮겨 가고 있다는 점은 분명하다.</p><p class="note"><b>참고</b>93% 감소의 비교 기준과 측정 방식은 구글 발표 외에 확인된 자료가 없다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>모델 경쟁이 벤치마크 점수에서 실무 신뢰도로 넘어가고 있다. 기업이 AI를 업무에 붙일 때 막히는 지점은 성능보다 틀린 답을 얼마나 믿을 수 있느냐여서, 환각 감소 수치는 앞으로 도입 판단의 핵심 지표가 될 가능성이 크다.</p></div><div class="stamp"><div class="lb">개발자에게 미치는 영향 <span class="chip">지켜보기</span></div><p>사내 문서나 지식베이스를 검색해 답하는 RAG 서비스를 만든다면 <strong>환각 감소 주장이 내 데이터에서도 통하는지</strong> 확인할 이유가 생겼다. 모델이 바뀌면 후처리·검증 로직의 필요 수준도 달라질 수 있다. 다만 구글 자체 수치라 바로 도입을 결정할 근거는 아니다.</p><p class="try"><b>지금 해볼 것</b>현재 운영 중이거나 실험 중인 문서 기반 질의응답에서 틀린 답변 사례를 10개 모아 간단한 평가 질문 세트로 만들어 두기</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="ai-2" style="--bg:#ffffff;--fg:#111111;--n:#f1f0ec;--sb:#ff3d1f;--sf:#ffffff;--acc:#ff3d1f;--hl:#ffd0c6;--hlf:#111111">
+  <div class="big" aria-hidden="true">2</div>
+  <div class="in">
+    <div class="top"><span class="sticker">제품 업데이트</span><a class="src" href="https://news.google.com/rss/articles/CBMilgFBVV95cUxNLTNsSGV4TFJfQXNWanZ6QThTYlBmOHlwbFRzSmpGYW1mT182WWljekhjRWp1LVp5QV9wZ2pFUXBUMG5ub1NOLWlreDI4YnVXckFVbW1RZDBzdWVPVm5PenYzeGtZZ09sLVdONnVsMHVWckN2U1JPaDN2OVhESUxWNUd2RnE4MVI3VjFybkJOakoxV2lYeVE?oc=5" target="_blank" rel="noopener noreferrer">Mashable 원문 보기 ↗</a><span class="folio"><b>02</b> / 05</span></div>
+    <h2>구글, Gemini API 요금 2배 인상... AI 코딩 비용이 폭증한다</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>구글이 <strong>Gemini API 요금을 2배로 인상</strong>했다. 배경으로는 <strong>AI 코딩 보조 사용이 늘면서 비용이 급증</strong>한 점이 지목됐다.</p><p>코딩 에이전트는 긴 맥락을 반복해서 읽고 많은 토큰을 쓰기 때문에, 단순 대화형 호출보다 인프라 부담이 훨씬 크다. 이번 인상은 AI 코딩 수요가 모델 제공사의 원가 구조를 흔들 만큼 커졌다는 신호로 읽힌다.</p><p class="note"><b>참고</b>인상 대상 모델과 적용 시점은 원문 확인이 필요하다.</p></div><div class="flow"><div class="lb">흐름 짚기</div><p class="fs">기업 API 지출에서 앤스로픽이 앞서고 구글이 따라잡아야 한다던 구도에서, 이번에는 구글이 가격을 올리며 수익성 쪽으로 움직였다.</p><ol class="n2"><li><span class="d">12/12</span><a class="tt" href="ai_briefing_2026_12_12.html">기업 API 지출 55%가 앤스로픽</a></li><li class=now><span class="d">12/14</span><span class="tt">구글, Gemini API 요금 2배 인상</span></li></ol></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>모델 회사들이 점유율을 위해 가격을 낮추던 국면에서 사용량이 늘수록 부담이 커지는 국면으로 바뀌고 있다. AI 기능을 제품에 넣은 팀에게 API 단가는 이제 상수가 아닌 변수다.</p></div><div class="stamp"><div class="lb">개발자에게 미치는 영향 <span class="chip">주의</span></div><p>Gemini API를 쓰는 서비스라면 <strong>월 청구액이 그대로 늘어날 수 있다.</strong> 코딩 보조나 에이전트처럼 토큰 소모가 큰 워크로드일수록 영향이 크다. 특정 공급사에 묶여 있다면 모델 교체 비용도 함께 따져 봐야 한다.</p><p class="try"><b>지금 해볼 것</b>내 프로젝트의 최근 한 달 LLM API 호출량과 비용을 모델별로 뽑아 단가가 2배가 됐을 때의 청구액을 계산해 보기</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="ai-3" style="--bg:#ffb6d3;--fg:#111111;--n:#ff9dc4;--sb:#111111;--sf:#ffffff;--acc:#111111;--hl:#ffffff;--hlf:#111111">
+  <div class="big" aria-hidden="true">3</div>
+  <div class="in">
+    <div class="top"><span class="sticker">산업 동향</span><a class="src" href="https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTEwa3lkUzBWcGNJaXRiNmJERzJuU0FWZkNMQTIwZnFYaTBMVEIyeW9GeGhXMWxlM1FuaTF0bThDVE5vSnhBU1lxeVVVN1dsUHNTWWVwY2dpZjM2aEprLTFkQ0JhRnF4RGN2NDdYNVd1d1g3cGU5eUxvaTRNNG1DU0lJeGM4bTg?oc=5" target="_blank" rel="noopener noreferrer">WSJ 원문 보기 ↗</a><span class="folio"><b>03</b> / 05</span></div>
+    <h2>WSJ '싼 중국 모델로 대이동... OpenAI·앤스로픽이 위협받는다'</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>월스트리트저널은 <strong>저렴한 중국산 AI 모델로의 대규모 이동</strong>이 <strong>OpenAI와 앤스로픽을 위협</strong>하고 있다고 보도했다. 성능 상위권 모델의 비싼 가격을 감당하기 어려운 기업과 개발자들이 가격 대비 성능이 좋은 대안으로 옮겨 가고 있다는 내용이다.</p><p>뉴스레터 The Neuron도 같은 시기에 <strong>오픈웨이트 모델이 AI 트래픽의 62%를 차지했다</strong>고 전했다. 두 보도 모두 가중치를 공개하거나 값싸게 제공되는 모델이 실제 사용량에서 비중을 키우고 있다는 방향을 가리킨다.</p><p class="note"><b>참고</b>62% 수치는 별도 매체의 제목 기준이며, 집계 범위가 중국 모델과 같은지는 확인되지 않았다.</p></div><div class="flow"><div class="lb">흐름 짚기</div><p class="fs">중국 업체의 대형 모델 가중치 공개가 이어지던 흐름이, 이제 실제 사용 이동과 미국 선두 업체의 위협이라는 시장 반응으로 번지고 있다.</p><ol class="n3"><li><span class="d">12/08</span><a class="tt" href="ai_briefing_2026_12_08.html">앤트, Ling 3.2 Flash 가중치 공개</a></li><li><span class="d">12/12</span><a class="tt" href="ai_briefing_2026_12_12.html">기업 API 지출 55%가 앤스로픽</a></li><li class=now><span class="d">12/14</span><span class="tt">싼 중국 모델로 대이동 보도</span></li></ol></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>최상위 모델 한두 개를 쓰는 시대에서 작업별로 모델을 골라 쓰는 시대로 넘어가고 있다. 가격이 같은 방향으로 움직이지 않는 상황에서 모델 공급사의 마진과 시장 구도가 흔들릴 수 있다.</p></div><div class="stamp"><div class="lb">개발자에게 미치는 영향 <span class="chip">공부해 둘 것</span></div><p>모델 하나에 맞춰 코드를 짜 두면 가격이 오를 때 대응하기 어렵다. <strong>모델 호출부를 추상화</strong>하고 작업별로 값싼 모델을 시험해 보는 구조가 곧 기본이 될 수 있다. 중국산 모델을 쓸 때는 데이터 반출 기준, 라이선스, 사내 보안 정책을 함께 확인해야 한다.</p><p class="try"><b>지금 해볼 것</b>내 서비스의 LLM 호출 코드에서 모델 이름과 엔드포인트가 하드코딩된 곳을 찾아 설정값으로 분리할 수 있는지 살펴보기</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="ai-4" style="--bg:#111111;--fg:#ffffff;--n:#1f1f1f;--sb:#ff3d1f;--sf:#ffffff;--acc:#ffb6d3;--hl:transparent;--hlf:#ffd400">
+  <div class="big" aria-hidden="true">4</div>
+  <div class="in">
+    <div class="top"><span class="sticker">산업 동향</span><a class="src" href="https://news.google.com/rss/articles/CBMickFVX3lxTE1RRUZIRnlMTlVKZkc2bGlsdVhVXzZ4OHctWXp6a1NPS3Yxam5Tc29zYlZjdXhnc0tiXzBqMm9TeUpBU0ZaR3hja283dEFiWE42UHpBNGdTaU4wNWgxanJQcWljazA0d1FXQllUc0RkU1ZUUQ?oc=5" target="_blank" rel="noopener noreferrer">웹이코노미 원문 보기 ↗</a><span class="folio"><b>04</b> / 05</span></div>
+    <h2>SK텔레콤, 국산 AI 추론 서버 40대 도입... 국산 칩 실사용 단계로</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>SK텔레콤이 <strong>국산 AI 추론 서버 40대를 도입</strong>했다. 추론 서버는 학습이 끝난 모델이 실제 사용자 요청에 답하는 단계를 담당하는 장비로, 서비스 운영 비용을 좌우한다.</p><p>통신사가 국산 장비를 실제 인프라에 들였다는 점은, 해외 GPU에 의존하던 AI 운영 구조에 국산 선택지가 들어가기 시작했다는 뜻이다. 이번 소식은 SK텔레콤의 다른 수상·행사 소식과 함께 묶여 보도됐다.</p><p class="note"><b>참고</b>서버 제조사와 구체 사양, 도입 용도는 확인되지 않았다.</p></div><div class="flow"><div class="lb">흐름 짚기</div><p class="fs">기업 GPU를 효율적으로 나눠 쓰는 소프트웨어 협력에 이어, 이번에는 국산 추론 서버라는 하드웨어 도입까지 국내 AI 인프라 소식이 이어졌다.</p><ol class="n2"><li><span class="d">12/13</span><a class="tt" href="ai_briefing_2026_12_13.html">클라이온-텐 GPU 효율 협력</a></li><li class=now><span class="d">12/14</span><span class="tt">SKT 국산 AI 추론 서버 40대 도입</span></li></ol></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>AI 경쟁의 무게가 모델 개발에서 운영 단계의 추론 비용으로 옮겨 가고 있다. 국내 대기업이 국산 인프라를 실제로 쓰기 시작하면 국산 AI 반도체 생태계가 시험대를 통과할 기회가 생긴다.</p></div><div class="stamp"><div class="lb">개발자에게 미치는 영향 <span class="chip">지켜보기</span></div><p>당장 개발자가 쓰는 API나 도구가 바뀌지는 않는다. 다만 <strong>국내 클라우드·통신사 환경에서 국산 추론 장비 기반 서비스</strong>가 늘면 지원 모델, 배포 방식, 비용 구조가 달라질 수 있다. 인프라 담당이라면 GPU 외 선택지가 생기는 흐름으로 보면 된다.</p><p class="try"><b>지금 해볼 것</b>내가 쓰는 추론 서빙 스택이 엔비디아 GPU 외의 가속기를 지원하는지 공식 문서에서 확인해 보기</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="ai-5" style="--bg:#ff3d1f;--fg:#111111;--n:#ff5e44;--sb:#111111;--sf:#ffffff;--acc:#ffffff;--hl:#ffd400;--hlf:#111111">
+  <div class="big" aria-hidden="true">5</div>
+  <div class="in">
+    <div class="top"><span class="sticker">글로벌 이슈</span><a class="src" href="https://news.google.com/rss/articles/CBMiggFBVV95cUxQSGVwUlc2WlBndHZ0UERGcUdrSjJyY0dZdkVtRXhrd2dCSHhOc253RFl0bS1GY1N3SHdad3FncnFFcVVPMmwxY1lpcVI3VFFaNVh6a1FuUjBWLTBXbkFLZHVBTzZnY3NxeEdJaF9iQVNYNmJIMGNxbElsOHhmQmtaRnN3?oc=5" target="_blank" rel="noopener noreferrer">글로벌이코노믹 원문 보기 ↗</a><span class="folio"><b>05</b> / 05</span></div>
+    <h2>AI 공포 속 중국, 'AI 안전 엔지니어' 확보 총력전... 초고액 연봉 제시</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>중국에서 <strong>AI 안전 엔지니어를 확보하려는 경쟁이 치열</strong>해지고 있다. 업체들이 <strong>초고액 연봉</strong>을 내걸고 인재 쟁탈전을 벌이고 있다고 글로벌이코노믹이 전했다.</p><p>'AI 공포'가 커지는 분위기 속에서 안전 분야 인력이 별도의 핵심 직군으로 자리 잡고 있다는 의미다. 모델을 만드는 인력뿐 아니라 모델을 검증하고 통제하는 인력이 시장에서 비싸지고 있다.</p><p class="note"><b>참고</b>구체적인 연봉 수준과 채용 주체는 확인되지 않았다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>AI 안전은 윤리 논의에서 채용 시장의 직무로 바뀌고 있다. 규제와 사고 우려가 커질수록 평가, 레드팀, 정렬 같은 직무가 기술 조직에서 독립된 커리어 경로가 될 수 있다.</p></div><div class="stamp"><div class="lb">개발자에게 미치는 영향 <span class="chip">공부해 둘 것</span></div><p>AI 기능을 만드는 개발자에게 <strong>프롬프트 인젝션, 출력 검증, 권한 통제</strong> 같은 안전·보안 역량이 선택이 아닌 기본기가 되어 가는 신호다. 일반 개발 직군에서도 AI 앱의 취약점을 점검할 수 있는 사람이 차별화된다.</p><p class="try"><b>지금 해볼 것</b>내가 만든 또는 쓰는 LLM 앱에 악의적인 지시문을 넣어 보고 어떤 입력이 통과되는지 기록해 보기</p></div></aside>
+    </div>
+  </div>
+</article>
+<section class="todo-sec"><div class="in"><span class="sticker">개발자 체크리스트</span><h2>오늘 해볼 것 5가지</h2><ul class="todo"><li><a href="#ai-1"><span class="k">01</span><span class="t">현재 운영 중이거나 실험 중인 문서 기반 질의응답에서 틀린 답변 사례를 10개 모아 간단한 평가 질문 세트로 만들어 두기<small>모델 릴리스</small></span></a></li><li><a href="#ai-2"><span class="k">02</span><span class="t">내 프로젝트의 최근 한 달 LLM API 호출량과 비용을 모델별로 뽑아 단가가 2배가 됐을 때의 청구액을 계산해 보기<small>제품 업데이트</small></span></a></li><li><a href="#ai-3"><span class="k">03</span><span class="t">내 서비스의 LLM 호출 코드에서 모델 이름과 엔드포인트가 하드코딩된 곳을 찾아 설정값으로 분리할 수 있는지 살펴보기<small>산업 동향</small></span></a></li><li><a href="#ai-4"><span class="k">04</span><span class="t">내가 쓰는 추론 서빙 스택이 엔비디아 GPU 외의 가속기를 지원하는지 공식 문서에서 확인해 보기<small>산업 동향</small></span></a></li><li><a href="#ai-5"><span class="k">05</span><span class="t">내가 만든 또는 쓰는 LLM 앱에 악의적인 지시문을 넣어 보고 어떤 입력이 통과되는지 기록해 보기<small>글로벌 이슈</small></span></a></li></ul></div><div class="word" aria-hidden="true">TRY THIS</div></section>
+<section class="take"><div class="in"><h2>핵심<br>테이크어웨이</h2><ul><li><span><strong>환각과 가격이 동시에 움직인다.</strong> 구글은 Gemini 4로 정확도를 내세우면서 API 요금은 2배로 올렸으니, 도입 판단은 성능과 단가를 함께 봐야 한다.</span></li><li><span><strong>싼 모델로의 이동이 시장 구도를 흔든다.</strong> 모델 호출부를 추상화해 두면 가격이 오를 때 갈아타기 쉽다.</span></li><li><span><strong>AI의 경쟁 무대가 운영과 안전으로 넓어지고 있다.</strong> 국산 추론 서버 도입과 중국의 안전 인력 쟁탈전 모두 모델 밖의 인프라와 통제가 핵심이 되고 있음을 보여 준다.</span></li></ul></div></section>
+</div><!-- /tab-ai -->
+<div id="tab-it" class="tab-pane">
+<section class="cover it">
+  <div class="in">
+    <div class="meta"><span>2026.12.14 (월)</span><span>매일 아침 6시 · 3분 읽기</span></div>
+    <span class="sticker">국내 IT 회사 동향</span>
+    <h1><span>삼성전자가 모덱서스 인수 직후 AI 반도체 스타트업 리벨리온 지분 확보를 검토하고, 로봇 인수설에 관련주가 출렁이는 등 삼성발 M&amp;A 기대가 시장 전반을 움직인 하루였습니다.</span></h1>
+  </div>
+  <div class="giant" aria-hidden="true">12.14<small>월</small></div>
+</section><section class="toc"><div class="in"><h2>오늘의 기사 5건</h2><div class="row"><a href="#it-1"><span class="n">1</span><span class="c">M&amp;A·인수합병</span><b>삼성전자, AI 반도체 스타트업 리벨리온 지분 확보 검토…AI 투자 가속</b></a><a href="#it-2"><span class="n">2</span><span class="c">M&amp;A·인수합병</span><b>삼성 인수설에 로봇 테마주 '요동'…제2의 레인보우로보틱스 찾기 분주</b></a><a href="#it-3"><span class="n">3</span><span class="c">M&amp;A·인수합병</span><b>엔저 속 日 M&amp;A 시장 판 바뀐다…국내 큰손들 눈독</b></a><a href="#it-4"><span class="n">4</span><span class="c">경영·인사</span><b>신입사원에서 IT·게임 CEO로…80년대생 '세대교체' 확산될까</b></a><a href="#it-5"><span class="n">5</span><span class="c">사업 전략</span><b>아웃바운드 넘어 새 성장축 찾는 국내 트래블테크…사업 경계 허무는 중</b></a></div></div></section>
+<article class="spread" id="it-1" style="--bg:#2335ff;--fg:#ffffff;--n:#3b4cff;--sb:#ffd400;--sf:#111111;--acc:#ffd400;--hl:transparent;--hlf:#ffd400">
+  <div class="big" aria-hidden="true">1</div>
+  <div class="in">
+    <div class="top"><span class="sticker">M&amp;A·인수합병</span><a class="src" href="https://news.google.com/rss/articles/CBMia0FVX3lxTE02WU9uRGFjcFhaZFpDc2tsZ2NIWmVMRUsxZHFYRXlrUVJ6ek5vSzM0cmotYXNleFRtcHNCc0lvZThaZjl3Si1vMEk3c2RZNUtoSHpxSjlLMXA0Z2xMNUx2NXF5OGxrZ2ltaUhJ?oc=5" target="_blank" rel="noopener noreferrer">뉴스저널리즘 원문 보기 ↗</a><span class="folio"><b>01</b> / 05</span></div>
+    <h2>삼성전자, AI 반도체 스타트업 리벨리온 지분 확보 검토…AI 투자 가속</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>삼성전자가 <strong>리벨리온 지분 확보</strong>를 검토하는 것으로 알려졌습니다. 리벨리온은 국내 대표 AI 반도체(NPU) 스타트업으로, 이번 검토는 삼성전자의 <strong>AI 투자 가속</strong> 기조 속에서 나왔습니다.</p><p>보도는 삼성전자가 AI 분야에서 외부 기업·기술을 확보하는 움직임을 이어가고 있다는 맥락에서 이번 건을 전하고 있습니다.</p><p class="note"><b>참고</b>지분 규모, 인수 방식, 거래 금액은 기사 제목과 요약만으로는 확인되지 않아 후속 보도 확인이 필요합니다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>삼성전자가 12/10 모덱서스를 약 19조 원에 인수하기로 한 직후라는 점에서, 대형 딜에 이어 AI 반도체 생태계 전반으로 투자 폭을 넓히려는 행보로 읽힙니다. 국내 AI 반도체 스타트업의 엑시트·협력 구도에 영향을 줄 수 있어 리벨리온의 향후 투자 유치 일정과 대주주 구성도 함께 지켜볼 만합니다.</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="it-2" style="--bg:#ffffff;--fg:#111111;--n:#f1f0ec;--sb:#ff3d1f;--sf:#ffffff;--acc:#ff3d1f;--hl:#ffd0c6;--hlf:#111111">
+  <div class="big" aria-hidden="true">2</div>
+  <div class="in">
+    <div class="top"><span class="sticker">M&amp;A·인수합병</span><a class="src" href="https://news.google.com/rss/articles/CBMid0FVX3lxTFAzczFoOVI2WW5jekxUS3pLTGhwbG9wUGh2QWlLRkZ5dDQ0ZWpTQy1RckI0cVI0cG0yWHNrWHRjZjFnRTM5d3QybjF6QWZGS2ZQRFJ3VzFZME05MWRvOUpiUjFOMWdEQVFMVm9WeFlKSW9NTWZ4Q21n0gF3QVVfeXFMUDNzMWg5UjZZbmN6TFRLektMaHBsb3BQaHZBaUtGRnl0NDRlalNDLVFyQjRxUjRwbTJYc2tYdGNmMWdFMzl3dDJuMXpBZkZLZlBEUndXMVkwTTkxZG85SmJSMU4xZ0RBUUxWb1Z4WUpJb01NZnhDbWc?oc=5" target="_blank" rel="noopener noreferrer">핀포인트뉴스 원문 보기 ↗</a><span class="folio"><b>02</b> / 05</span></div>
+    <h2>삼성 인수설에 로봇 테마주 '요동'…제2의 레인보우로보틱스 찾기 분주</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>삼성의 인수설이 나오면서 <strong>로봇 관련 테마주</strong>가 크게 흔들렸습니다. 시장에서는 <strong>제2의 레인보우로보틱스</strong>가 될 만한 기업을 찾으려는 움직임이 분주한 것으로 전해졌습니다.</p><p>인수설 하나가 관련 종목군 전반의 주가 변동성을 키우는 양상입니다.</p><p class="note"><b>참고</b>인수설의 대상 기업과 공식 확인 여부는 제목과 요약만으로는 알 수 없습니다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>12/09 보도된 삼성의 휴머노이드 참전과 로봇 협력사 쟁탈전 흐름[1209-4]이 이제 주식시장의 인수 기대감으로 번지고 있습니다. 공식 발표 없는 인수설은 변동성이 큰 만큼, 사업 연관성보다 기대감 중심으로 움직이는 종목을 구분해서 볼 필요가 있습니다.</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="it-3" style="--bg:#ffb6d3;--fg:#111111;--n:#ff9dc4;--sb:#111111;--sf:#ffffff;--acc:#111111;--hl:#ffffff;--hlf:#111111">
+  <div class="big" aria-hidden="true">3</div>
+  <div class="in">
+    <div class="top"><span class="sticker">M&amp;A·인수합병</span><a class="src" href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE82LVZiZjVwV05hbXRZdHo5SlpGMnhTdmJfQ0V3dUMxT1FaZ19aMDZNUXdNSC1EZ0QwNFFnZWZFRmNOSVdCdmNmRWpUTVZDYnA5UjRaSlNfRE5Bdw?oc=5" target="_blank" rel="noopener noreferrer">파이낸셜뉴스 원문 보기 ↗</a><span class="folio"><b>03</b> / 05</span></div>
+    <h2>엔저 속 日 M&amp;A 시장 판 바뀐다…국내 큰손들 눈독</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>엔저 환경 속에서 일본 기업 M&amp;A 시장이 재편되고 있으며, <strong>국내 큰손들</strong>이 이 시장을 노리고 있다는 보도입니다. 엔화 약세로 일본 자산의 가격 매력이 커진 점이 배경으로 꼽힙니다.</p><p>12/07 보도된 베트남 부동산 M&amp;A에서의 한국 자본 주도[1207-3]에 이어, 국내 자본의 해외 M&amp;A 무대가 일본으로 넓어지는 모습입니다.</p><p class="note"><b>참고</b>참여 기업명과 구체적 거래 규모는 기사 제목과 요약에 나타나지 않습니다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>국내 투자 자금이 해외 M&amp;A로 향하는 흐름은 국내 M&amp;A 시장의 자금 경색과 맞물려 있습니다. IT 업계로서는 일본 소프트웨어·부품·콘텐츠 기업이 인수 후보로 부상할 수 있어, 환율 변화가 해외 딜 전략의 변수가 되고 있습니다.</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="it-4" style="--bg:#111111;--fg:#ffffff;--n:#1f1f1f;--sb:#ff3d1f;--sf:#ffffff;--acc:#ffb6d3;--hl:transparent;--hlf:#ffd400">
+  <div class="big" aria-hidden="true">4</div>
+  <div class="in">
+    <div class="top"><span class="sticker">경영·인사</span><a class="src" href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Oc1JjTFB0X0RLTlExZ21zRDJKV1NVQTU3cWlUeG1iZi1OVUhVZVpZTnNHZzk0QWlwS2JCeXNNVHh6TFU3YU56SjlpaExtV1g5R2c5eUdNbzFZekZ5cnFsQg?oc=5" target="_blank" rel="noopener noreferrer">한겨레 원문 보기 ↗</a><span class="folio"><b>04</b> / 05</span></div>
+    <h2>신입사원에서 IT·게임 CEO로…80년대생 '세대교체' 확산될까</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>신입사원으로 입사해 <strong>IT·게임업계 CEO</strong>에 오른 <strong>80년대생</strong> 경영자들이 늘고 있다는 한겨레 보도입니다. 연말 CEO 인사 시즌과 맞물려 업계 전반으로 <strong>세대교체</strong>가 확산될지가 관심사로 떠올랐습니다.</p><p>내부 승진을 거쳐 최고경영자 자리에 오르는 사례가 IT·게임 업계에서 두드러진다는 점이 특징입니다.</p><p class="note"><b>참고</b>해당 CEO들의 실명과 소속 기업은 제목과 요약만으로는 확인되지 않습니다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>BNK금융 등 금융권 CEO 인사[1213-1]에서도 세대교체가 화두였듯, 연말 인사 전반에서 젊은 리더십이 부각되고 있습니다. IT·게임업계는 조직 문화와 의사결정 속도 측면에서 젊은 CEO를 선호하는 경향이 강해, 다른 업종으로도 확산될지 주목됩니다.</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="it-5" style="--bg:#ff3d1f;--fg:#111111;--n:#ff5e44;--sb:#111111;--sf:#ffffff;--acc:#ffffff;--hl:#ffd400;--hlf:#111111">
+  <div class="big" aria-hidden="true">5</div>
+  <div class="in">
+    <div class="top"><span class="sticker">사업 전략</span><a class="src" href="https://news.google.com/rss/articles/CBMickFVX3lxTE1KYjU3My0tRVNMOENtSVRpN1pUVjJvS01OYk1EWFQ1Smc0dXdNUUdGRHlibmJac1RUcE9LZ3lzYjdza29QdkVGOVBVVTR2ZHNPMDgzMXF1aGttU2JSbXEtZkZERXlzRC1wZEQ3bG5JYXZZUQ?oc=5" target="_blank" rel="noopener noreferrer">여행신문 원문 보기 ↗</a><span class="folio"><b>05</b> / 05</span></div>
+    <h2>아웃바운드 넘어 새 성장축 찾는 국내 트래블테크…사업 경계 허무는 중</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>국내 <strong>트래블테크</strong> 기업들이 <strong>아웃바운드(해외여행) 중심 사업을 넘어</strong> 새로운 성장축을 모색하며 <strong>사업 경계를 허물고</strong> 있다는 여행신문 보도입니다.</p><p>기존 해외여행 수요에 의존하던 구조에서 벗어나 사업 영역을 확장하려는 움직임이 업계 전반에서 나타나고 있습니다.</p><p class="note"><b>참고</b>구체적인 기업명과 신규 사업 내용은 제목과 요약만으로는 확인되지 않습니다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>11번가가 메타와 손잡고 AI 커머스 영토를 넓힌 것[1212-3]처럼, 플랫폼 기업들이 본업 바깥에서 성장 동력을 찾는 흐름이 여행 산업에도 이어지고 있습니다. 단일 수요에 의존하던 트래블테크의 수익 구조가 다변화될지가 관건입니다.</p></div></aside>
+    </div>
+  </div>
+</article><section class="take"><div class="in"><h2>핵심<br>테이크어웨이</h2><ul><li><span>삼성전자는 모덱서스 인수[1210-1]에 이어 <strong>리벨리온 지분 확보</strong>까지 검토하며 AI 반도체 영역으로 투자 폭을 넓히고 있습니다.</span></li><li><span>삼성의 로봇 사업 행보[1209-4]가 <strong>인수설과 테마주 변동성</strong>으로 번지고 있어, 공식 발표 전 기대감 중심의 움직임은 신중하게 봐야 합니다.</span></li><li><span>국내 자본은 베트남[1207-3]에 이어 <strong>일본 M&amp;A 시장</strong>으로도 시선을 넓히고 있으며, 연말 인사 시즌에는 IT·게임업계의 <strong>80년대생 CEO 세대교체</strong>가 화두입니다.</span></li></ul></div></section>
+</div><!-- /tab-it -->
+</main>
+<footer class="footer"><div class="in"><span><b>AI 데일리 브리핑</b>바쁜 사람을 위한 3분 AI 뉴스</span><span>2026.12.14 (월) · © keyboard@kakao.com</span></div></footer>
+<script>
+{
+  function switchTab(btn, id) {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById(id).classList.add('active');
+    window.scrollTo({ top: 0 });
+    const au = document.querySelector('.listen audio');
+    if (au && id !== 'tab-ai') au.pause();
+  }
+  window.switchTab = switchTab;
+  const au = document.querySelector('.listen audio'), btn = document.getElementById('play-btn'),
+        prog = document.getElementById('play-prog'), time = document.getElementById('play-time');
+  const fmt = s => isFinite(s) ? Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0') : '0:00';
+  if (au && btn) {
+    btn.addEventListener('click', () => { au.paused ? au.play().catch(() => {}) : au.pause(); });
+    au.addEventListener('play', () => { btn.classList.add('on'); btn.setAttribute('aria-label', '일시정지'); });
+    au.addEventListener('pause', () => { btn.classList.remove('on'); btn.setAttribute('aria-label', '재생'); });
+    const tick = () => {
+      prog.firstChild.style.width = (au.duration ? au.currentTime / au.duration * 100 : 0) + '%';
+      time.textContent = au.currentTime ? fmt(au.currentTime) + ' / ' + fmt(au.duration) : fmt(au.duration);
+    };
+    au.addEventListener('timeupdate', tick); au.addEventListener('loadedmetadata', tick);
+    prog.addEventListener('click', e => {
+      const r = prog.getBoundingClientRect();
+      if (au.duration) au.currentTime = (e.clientX - r.left) / r.width * au.duration;
+    });
+  }
+  const bar = document.getElementById('read-bar');
+  if (bar) {
+    const upd = () => {
+      const h = document.documentElement.scrollHeight - innerHeight;
+      bar.style.transform = 'scaleX(' + (h > 0 ? scrollY / h : 0) + ')';
+    };
+    addEventListener('scroll', upd, { passive: true }); upd();
+  }
+}
+</script>
+</body>
+</html>

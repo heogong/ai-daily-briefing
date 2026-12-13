@@ -1,0 +1,126 @@
+{
+  "date": "2026.12.14 (월)",
+  "one_liner": "구글은 Gemini 4로 환각을 줄였다면서 API 가격은 2배로 올렸고, 싼 중국 모델은 OpenAI·앤스로픽의 시장을 파고들고 있다.",
+  "news": [
+    {
+      "number": 1,
+      "category": "모델 릴리스",
+      "title": "구글 Gemini 4, 노트북 환각 93% 줄였다... 문서 기반 AI의 신뢰도 경쟁",
+      "body": "구글은 **Gemini 4**가 노트북 환경에서 **환각(사실이 아닌 내용을 지어내는 현상)을 93% 줄였다**고 밝혔다. 사용자가 올린 자료를 바탕으로 답하는 노트북형 AI에서 가장 큰 약점으로 꼽히던 부분을 정면으로 겨냥한 수치다.\n\n구글이 직접 밝힌 수치이므로, 비교 기준이 된 이전 모델과 측정 방식은 독립 검증을 거쳐야 한다. 그래도 제미나이 라인업이 한 세대 올라갔다는 점과, 성능 경쟁의 초점이 '더 똑똑하게'에서 '덜 틀리게'로 옮겨 가고 있다는 점은 분명하다.",
+      "note": "93% 감소의 비교 기준과 측정 방식은 구글 발표 외에 확인된 자료가 없다.",
+      "insight": "모델 경쟁이 벤치마크 점수에서 실무 신뢰도로 넘어가고 있다. 기업이 AI를 업무에 붙일 때 막히는 지점은 성능보다 틀린 답을 얼마나 믿을 수 있느냐여서, 환각 감소 수치는 앞으로 도입 판단의 핵심 지표가 될 가능성이 크다.",
+      "dev_tag": "[지켜보기]",
+      "dev_impact": "사내 문서나 지식베이스를 검색해 답하는 RAG 서비스를 만든다면 **환각 감소 주장이 내 데이터에서도 통하는지** 확인할 이유가 생겼다. 모델이 바뀌면 후처리·검증 로직의 필요 수준도 달라질 수 있다. 다만 구글 자체 수치라 바로 도입을 결정할 근거는 아니다.",
+      "dev_try": "현재 운영 중이거나 실험 중인 문서 기반 질의응답에서 틀린 답변 사례를 10개 모아 간단한 평가 질문 세트로 만들어 두기",
+      "source": "shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZHR6bmNfZF94cl9QQ0czUmRrOTNXT254VVA1NlVGUDAyWWV1Z2duMXdyVHF0dVhBaEhwN2Y0SUtFV2N4VW1CUGZKQVhtSG9EczNyZlBVal9yZmY4SUN0WjNMZnpsZlluNktHby11R25tUlBUNi00a1N5MVhsOHRGak90UGxYaHJkZkNJODZ5b0tsY3JCeFUtZ2twQlBGZllK?oc=5"
+    },
+    {
+      "number": 2,
+      "category": "제품 업데이트",
+      "title": "구글, Gemini API 요금 2배 인상... AI 코딩 비용이 폭증한다",
+      "body": "구글이 **Gemini API 요금을 2배로 인상**했다. 배경으로는 **AI 코딩 보조 사용이 늘면서 비용이 급증**한 점이 지목됐다.\n\n코딩 에이전트는 긴 맥락을 반복해서 읽고 많은 토큰을 쓰기 때문에, 단순 대화형 호출보다 인프라 부담이 훨씬 크다. 이번 인상은 AI 코딩 수요가 모델 제공사의 원가 구조를 흔들 만큼 커졌다는 신호로 읽힌다.",
+      "note": "인상 대상 모델과 적용 시점은 원문 확인이 필요하다.",
+      "insight": "모델 회사들이 점유율을 위해 가격을 낮추던 국면에서 사용량이 늘수록 부담이 커지는 국면으로 바뀌고 있다. AI 기능을 제품에 넣은 팀에게 API 단가는 이제 상수가 아닌 변수다.",
+      "dev_tag": "[주의]",
+      "dev_impact": "Gemini API를 쓰는 서비스라면 **월 청구액이 그대로 늘어날 수 있다.** 코딩 보조나 에이전트처럼 토큰 소모가 큰 워크로드일수록 영향이 크다. 특정 공급사에 묶여 있다면 모델 교체 비용도 함께 따져 봐야 한다.",
+      "dev_try": "내 프로젝트의 최근 한 달 LLM API 호출량과 비용을 모델별로 뽑아 단가가 2배가 됐을 때의 청구액을 계산해 보기",
+      "flow": {
+        "summary": "기업 API 지출에서 앤스로픽이 앞서고 구글이 따라잡아야 한다던 구도에서, 이번에는 구글이 가격을 올리며 수익성 쪽으로 움직였다.",
+        "steps": [
+          {
+            "date": "12/12",
+            "title": "기업 API 지출 55%가 앤스로픽",
+            "page": "ai_briefing_2026_12_12.html"
+          },
+          {
+            "date": "12/14",
+            "title": "구글, Gemini API 요금 2배 인상",
+            "now": true
+          }
+        ]
+      },
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLTNsSGV4TFJfQXNWanZ6QThTYlBmOHlwbFRzSmpGYW1mT182WWljekhjRWp1LVp5QV9wZ2pFUXBUMG5ub1NOLWlreDI4YnVXckFVbW1RZDBzdWVPVm5PenYzeGtZZ09sLVdONnVsMHVWckN2U1JPaDN2OVhESUxWNUd2RnE4MVI3VjFybkJOakoxV2lYeVE?oc=5"
+    },
+    {
+      "number": 3,
+      "category": "산업 동향",
+      "title": "WSJ '싼 중국 모델로 대이동... OpenAI·앤스로픽이 위협받는다'",
+      "body": "월스트리트저널은 **저렴한 중국산 AI 모델로의 대규모 이동**이 **OpenAI와 앤스로픽을 위협**하고 있다고 보도했다. 성능 상위권 모델의 비싼 가격을 감당하기 어려운 기업과 개발자들이 가격 대비 성능이 좋은 대안으로 옮겨 가고 있다는 내용이다.\n\n뉴스레터 The Neuron도 같은 시기에 **오픈웨이트 모델이 AI 트래픽의 62%를 차지했다**고 전했다. 두 보도 모두 가중치를 공개하거나 값싸게 제공되는 모델이 실제 사용량에서 비중을 키우고 있다는 방향을 가리킨다.",
+      "note": "62% 수치는 별도 매체의 제목 기준이며, 집계 범위가 중국 모델과 같은지는 확인되지 않았다.",
+      "insight": "최상위 모델 한두 개를 쓰는 시대에서 작업별로 모델을 골라 쓰는 시대로 넘어가고 있다. 가격이 같은 방향으로 움직이지 않는 상황에서 모델 공급사의 마진과 시장 구도가 흔들릴 수 있다.",
+      "dev_tag": "[공부해 둘 것]",
+      "dev_impact": "모델 하나에 맞춰 코드를 짜 두면 가격이 오를 때 대응하기 어렵다. **모델 호출부를 추상화**하고 작업별로 값싼 모델을 시험해 보는 구조가 곧 기본이 될 수 있다. 중국산 모델을 쓸 때는 데이터 반출 기준, 라이선스, 사내 보안 정책을 함께 확인해야 한다.",
+      "dev_try": "내 서비스의 LLM 호출 코드에서 모델 이름과 엔드포인트가 하드코딩된 곳을 찾아 설정값으로 분리할 수 있는지 살펴보기",
+      "flow": {
+        "summary": "중국 업체의 대형 모델 가중치 공개가 이어지던 흐름이, 이제 실제 사용 이동과 미국 선두 업체의 위협이라는 시장 반응으로 번지고 있다.",
+        "steps": [
+          {
+            "date": "12/08",
+            "title": "앤트, Ling 3.2 Flash 가중치 공개",
+            "page": "ai_briefing_2026_12_08.html"
+          },
+          {
+            "date": "12/12",
+            "title": "기업 API 지출 55%가 앤스로픽",
+            "page": "ai_briefing_2026_12_12.html"
+          },
+          {
+            "date": "12/14",
+            "title": "싼 중국 모델로 대이동 보도",
+            "now": true
+          }
+        ]
+      },
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTEwa3lkUzBWcGNJaXRiNmJERzJuU0FWZkNMQTIwZnFYaTBMVEIyeW9GeGhXMWxlM1FuaTF0bThDVE5vSnhBU1lxeVVVN1dsUHNTWWVwY2dpZjM2aEprLTFkQ0JhRnF4RGN2NDdYNVd1d1g3cGU5eUxvaTRNNG1DU0lJeGM4bTg?oc=5"
+    },
+    {
+      "number": 4,
+      "category": "산업 동향",
+      "title": "SK텔레콤, 국산 AI 추론 서버 40대 도입... 국산 칩 실사용 단계로",
+      "body": "SK텔레콤이 **국산 AI 추론 서버 40대를 도입**했다. 추론 서버는 학습이 끝난 모델이 실제 사용자 요청에 답하는 단계를 담당하는 장비로, 서비스 운영 비용을 좌우한다.\n\n통신사가 국산 장비를 실제 인프라에 들였다는 점은, 해외 GPU에 의존하던 AI 운영 구조에 국산 선택지가 들어가기 시작했다는 뜻이다. 이번 소식은 SK텔레콤의 다른 수상·행사 소식과 함께 묶여 보도됐다.",
+      "note": "서버 제조사와 구체 사양, 도입 용도는 확인되지 않았다.",
+      "insight": "AI 경쟁의 무게가 모델 개발에서 운영 단계의 추론 비용으로 옮겨 가고 있다. 국내 대기업이 국산 인프라를 실제로 쓰기 시작하면 국산 AI 반도체 생태계가 시험대를 통과할 기회가 생긴다.",
+      "dev_tag": "[지켜보기]",
+      "dev_impact": "당장 개발자가 쓰는 API나 도구가 바뀌지는 않는다. 다만 **국내 클라우드·통신사 환경에서 국산 추론 장비 기반 서비스**가 늘면 지원 모델, 배포 방식, 비용 구조가 달라질 수 있다. 인프라 담당이라면 GPU 외 선택지가 생기는 흐름으로 보면 된다.",
+      "dev_try": "내가 쓰는 추론 서빙 스택이 엔비디아 GPU 외의 가속기를 지원하는지 공식 문서에서 확인해 보기",
+      "flow": {
+        "summary": "기업 GPU를 효율적으로 나눠 쓰는 소프트웨어 협력에 이어, 이번에는 국산 추론 서버라는 하드웨어 도입까지 국내 AI 인프라 소식이 이어졌다.",
+        "steps": [
+          {
+            "date": "12/13",
+            "title": "클라이온-텐 GPU 효율 협력",
+            "page": "ai_briefing_2026_12_13.html"
+          },
+          {
+            "date": "12/14",
+            "title": "SKT 국산 AI 추론 서버 40대 도입",
+            "now": true
+          }
+        ]
+      },
+      "source": "웹이코노미",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RRUZIRnlMTlVKZkc2bGlsdVhVXzZ4OHctWXp6a1NPS3Yxam5Tc29zYlZjdXhnc0tiXzBqMm9TeUpBU0ZaR3hja283dEFiWE42UHpBNGdTaU4wNWgxanJQcWljazA0d1FXQllUc0RkU1ZUUQ?oc=5"
+    },
+    {
+      "number": 5,
+      "category": "글로벌 이슈",
+      "title": "AI 공포 속 중국, 'AI 안전 엔지니어' 확보 총력전... 초고액 연봉 제시",
+      "body": "중국에서 **AI 안전 엔지니어를 확보하려는 경쟁이 치열**해지고 있다. 업체들이 **초고액 연봉**을 내걸고 인재 쟁탈전을 벌이고 있다고 글로벌이코노믹이 전했다.\n\n'AI 공포'가 커지는 분위기 속에서 안전 분야 인력이 별도의 핵심 직군으로 자리 잡고 있다는 의미다. 모델을 만드는 인력뿐 아니라 모델을 검증하고 통제하는 인력이 시장에서 비싸지고 있다.",
+      "note": "구체적인 연봉 수준과 채용 주체는 확인되지 않았다.",
+      "insight": "AI 안전은 윤리 논의에서 채용 시장의 직무로 바뀌고 있다. 규제와 사고 우려가 커질수록 평가, 레드팀, 정렬 같은 직무가 기술 조직에서 독립된 커리어 경로가 될 수 있다.",
+      "dev_tag": "[공부해 둘 것]",
+      "dev_impact": "AI 기능을 만드는 개발자에게 **프롬프트 인젝션, 출력 검증, 권한 통제** 같은 안전·보안 역량이 선택이 아닌 기본기가 되어 가는 신호다. 일반 개발 직군에서도 AI 앱의 취약점을 점검할 수 있는 사람이 차별화된다.",
+      "dev_try": "내가 만든 또는 쓰는 LLM 앱에 악의적인 지시문을 넣어 보고 어떤 입력이 통과되는지 기록해 보기",
+      "source": "글로벌이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSGVwUlc2WlBndHZ0UERGcUdrSjJyY0dZdkVtRXhrd2dCSHhOc253RFl0bS1GY1N3SHdad3FncnFFcVVPMmwxY1lpcVI3VFFaNVh6a1FuUjBWLTBXbkFLZHVBTzZnY3NxeEdJaF9iQVNYNmJIMGNxbElsOHhmQmtaRnN3?oc=5"
+    }
+  ],
+  "takeaways": [
+    "**환각과 가격이 동시에 움직인다.** 구글은 Gemini 4로 정확도를 내세우면서 API 요금은 2배로 올렸으니, 도입 판단은 성능과 단가를 함께 봐야 한다.",
+    "**싼 모델로의 이동이 시장 구도를 흔든다.** 모델 호출부를 추상화해 두면 가격이 오를 때 갈아타기 쉽다.",
+    "**AI의 경쟁 무대가 운영과 안전으로 넓어지고 있다.** 국산 추론 서버 도입과 중국의 안전 인력 쟁탈전 모두 모델 밖의 인프라와 통제가 핵심이 되고 있음을 보여 준다."
+  ]
+}
