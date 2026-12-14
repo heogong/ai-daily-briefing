@@ -1,0 +1,62 @@
+{
+  "date": "2026.12.15 (화)",
+  "one_liner": "AI 검색·로봇 스타트업으로 대규모 자금이 몰리고 왓챠를 품은 키노라이츠도 후속 투자를 받는 가운데, 금융권 연말 CEO 인사와 MBK 관련 대법원 판결이 이어진 하루",
+  "news": [
+    {
+      "number": 1,
+      "category": "투자·펀딩",
+      "title": "AI 검색 기업 Exa, 5억 달러 시리즈 D 유치…체이널리시스는 AI 에이전트 결제 기업 Gen Labs 인수",
+      "body": "AI 검색 기업 **Exa**가 **5억 달러 규모의 시리즈 D** 투자를 유치했습니다. 같은 주 펀딩 동향을 정리한 PANews 보도에 포함된 소식입니다.\n\n블록체인 분석 기업 **체이널리시스(Chainalysis)**는 **AI 에이전트 결제 기업 Gen Labs를 인수**했습니다. AI 검색 인프라에는 대형 자금이 들어가고, AI 에이전트 결제 영역에서는 인수 움직임이 나타났습니다.",
+      "note": "원문이 펀딩 주간 정리 기사여서 Exa의 기업가치나 주요 투자자, Gen Labs 인수 금액은 요약에서 확인되지 않습니다.",
+      "insight": "AI 에이전트가 검색뿐 아니라 결제까지 수행하는 구조로 가면서 투자와 M&A가 함께 늘고 있습니다. 국내 AI·핀테크 기업도 에이전트 환경의 검색·결제 인프라를 직접 확보할지 외부 기업과 제휴할지 판단해야 하는 시점입니다.",
+      "source": "PANews (Google 뉴스)",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsUWY3SUNxSG5OeElPaXdJcUsyd3JGc3M0dlN4UXA4WUZYYUpEMVJPSVg1U3I2X0xnNDFVN0RLTVNHMG51VXVOZXl4WnRKTXpCd19MTzBBX2NQU1RkRV9yMGtJNkRGbXZkcjJCRmRUbW5VWXVobjB4UUNaaGo2X1U?oc=5"
+    },
+    {
+      "number": 2,
+      "category": "투자·펀딩",
+      "title": "왓챠 품은 키노라이츠, 카카오벤처스 등서 시리즈B 투자 유치…인수 인가 직후 성장 자금 확보",
+      "body": "OTT 검색 스타트업 **키노라이츠**가 **카카오벤처스** 등으로부터 **시리즈B 투자**를 유치했습니다. 키노라이츠는 12일 법원의 인수 인가로 **왓챠를 품게 된 곳**입니다.\n\n법원 인수 인가([1212-1])에 이은 **새로운 사실은 후속 투자 유치**입니다. 왓챠 인수 이후 사업 운영에 쓸 재원이 확보됐다는 점에서 의미가 있습니다.",
+      "note": "투자 금액과 참여 투자자 전체 명단은 확인되지 않았습니다.",
+      "insight": "회생 절차를 거친 왓챠가 인수 직후 벤처캐피털의 후속 투자로 이어졌다는 점에서, 국내 OTT 시장에서 검색·큐레이션과 콘텐츠 플랫폼의 결합이 투자 테마로 인정받았다고 볼 수 있습니다. 토종 OTT 재편의 다음 단계는 투자금을 어떻게 쓰느냐에 달렸습니다.",
+      "source": "플래텀(Platum)",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5kdTYyVFQ0dWNabXlBMldYY0d4Y0FIM3hpeXJKcVNWNEs1YlhPRVY0UHlIaXQ5UFlicFloMi03VDlpeG1WZWU3SQ?oc=5"
+    },
+    {
+      "number": 3,
+      "category": "투자·펀딩",
+      "title": "중국 다이몬 로보틱스, 전략적 투자 라운드서 수억 위안 유치",
+      "body": "중국 로봇 기업 **다이몬 로보틱스(Daimon Robotics)**가 **전략적 투자 라운드**에서 **수억 위안** 규모의 자금을 유치했습니다. Unite.AI가 보도했습니다.\n\n재무적 투자자가 아닌 **전략적 투자자 중심의 라운드**라는 점이 특징입니다.",
+      "note": "정확한 투자 금액과 참여 투자자는 요약에서 확인되지 않습니다.",
+      "insight": "삼성전자의 휴머노이드 참전([1209-4])과 리벨리온 지분 검토([1214-1])로 국내에서도 로봇·AI 반도체 밸류체인 선점 경쟁이 시작된 상황입니다. 중국 로봇 기업에 전략적 자금이 들어온다는 소식은 글로벌 경쟁 속도를 가늠하는 지표입니다.",
+      "source": "Unite.AI (Google 뉴스)",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOWZHaTlfOGtsbjZYN3FJLWdod3NBTUxIenY4RkFhem1SV1ZCYU5FNFZDd3NDeGxSLXdsTHVmcThuYkFfSjU2ZFQxTy1UQzh0aURZcVlsUXZfcUVZU2dkWDh6d3RFT3FrLVZ0Y2drbnhPcFYxLWVyVVVXakxIa1psZGRTd2JLcTdvX3cyNTEwWm5TVzJDbnlobGxYS2g?oc=5"
+    },
+    {
+      "number": 4,
+      "category": "시장 동향",
+      "title": "'미공개정보 전달' 부인해 온 MBK 계열사 직원, 대법원서 유죄 확정",
+      "body": "MBK 계열사 직원이 **미공개정보 전달 혐의**를 계속 부인해 왔지만 **대법원에서 유죄가 확정**됐습니다. 데일리브리프가 14일 보도했습니다.\n\n대형 사모펀드 계열사 직원의 미공개정보 전달 혐의가 **최종심에서 인정된 사례**입니다.",
+      "note": "대상 거래, 선고 형량 등 구체적 사실관계는 요약에서 확인되지 않습니다.",
+      "insight": "같은 날 국내 M&A 시장에서는 일반주주 보호와 경영권 프리미엄 배분이 화두로 올랐습니다. 이번 판결은 M&A 과정의 정보 관리와 공정성에 대한 시장의 요구가 커지는 흐름과 맞닿아 있습니다. 대형 딜을 추진하는 기업과 사모펀드는 내부 정보 통제 체계를 더 엄격히 점검해야 할 것입니다.",
+      "source": "데일리브리프 (Google 뉴스)",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03MFJ1NGNMc0pfLW04SV9RSVdBM1BwSHdoUzBUQ3RYaHoxT3pEbXVoYklVM1lGc1g5VkxGV2NwQllLRTFMdTRmTEVlOEVCSmNiTWc1RjNTTnZDRUFxNko3VDg2MmV5WjRzSGVqdHFn?oc=5"
+    },
+    {
+      "number": 5,
+      "category": "경영·인사",
+      "title": "신한금융, 2년 전 '파격 발탁' 5인 전원 재기용…진옥동 회장의 선택",
+      "body": "신한금융이 **2년 전 파격 발탁했던 5명을 전원 재기용**했습니다. PRESS9는 이를 **진옥동 회장의 선택**으로 짚었습니다.\n\nBNK금융의 CEO 후보 확정([1213-1])과 KB금융의 CEO 교체([1211-4])에 이어, **연말 금융그룹 CEO 인사 흐름에서 신한이 연임·유임 기조를 택했다**는 점이 새롭습니다.",
+      "note": "",
+      "insight": "KB금융은 일부 교체, BNK금융은 다수 교체를 택한 반면 신한금융은 전원 재기용으로 갔습니다. 금융그룹마다 인사 기조가 갈립니다. 금융권이 AI·디지털 조직을 강화하는 가운데 발탁 인사의 연속성이 어떤 성과로 이어질지가 관전 포인트입니다.",
+      "source": "PRESS9 (Google 뉴스)",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3Z1ZqemhyUVhzZTZyVUVSX3c1enQ1Ml8zTU1XYS1PNl9hU0JIUjI2UGlEZGVKblVBT3dpZXF3Q1hkWGZnNkxiVEw5SmNkdUxmZHgwX0N2MkJGVlRtU2MyWVVTcW9yQQ?oc=5"
+    }
+  ],
+  "takeaways": [
+    "**AI 검색·결제 인프라**에 5억 달러 규모 투자와 인수가 동시에 나타나, AI 에이전트 영역의 자금 쏠림이 이어지고 있습니다.",
+    "**키노라이츠**는 왓챠 인수 인가([1212-1]) 이후 곧바로 시리즈B를 유치해, 회생 기업 인수가 후속 투자로 이어지는 사례가 됐습니다.",
+    "삼성전자의 로봇·AI 반도체 행보([1214-1], [1209-4])와 맞물려, **중국 로봇 기업의 전략적 투자 유치**는 글로벌 경쟁 속도를 보여줍니다.",
+    "**MBK 계열사 직원 유죄 확정**과 일반주주 보호 논의가 겹치며, M&A 정보 관리와 주주 공정성에 대한 요구가 커지고 있습니다."
+  ]
+}
