@@ -1,0 +1,61 @@
+{
+  "date": "2026.12.16 (수)",
+  "one_liner": "SK하이닉스·LG헬로비전 등 연말 경영진 재편이 이어지는 가운데, 국내 AI 기업들은 평가 시장과 일본 시장으로 사업 영역을 넓히고 있습니다.",
+  "news": [
+    {
+      "number": 1,
+      "category": "투자·펀딩",
+      "title": "Goodfire, AI 해석 가능성 문제 해결 위해 시리즈 C서 2억 달러 조달",
+      "body": "AI 기업 **Goodfire**가 **시리즈 C 라운드에서 2억 달러**를 조달했다고 12월 15일 보도됐다. 자금은 **AI 해석 가능성(interpretability) 문제 해결**에 쓰일 예정이다.\n\n해석 가능성은 AI 모델이 어떤 근거로 결과를 내놓는지 이해하고 통제하는 기술 영역이다. 이번 **2억 달러 규모 시리즈 C**는 이 분야에 대한 투자자들의 관심이 커졌음을 보여준다.",
+      "note": "투자자 구성과 기업가치는 기사 요약에서 확인되지 않았습니다.",
+      "insight": "AI 모델의 성능 경쟁에 이어 **모델의 안전성·신뢰성 검증 기술**이 별도의 투자 테마로 자리 잡고 있습니다. AI 도입이 확대되는 금융·공공 등 규제 산업에서는 설명 가능한 AI에 대한 수요가 커질 수 있습니다. 국내 AI 기업과 도입 기업도 모델 검증·거버넌스 역량을 점검할 시점입니다.",
+      "source": "Unite.AI (Google 뉴스)",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNzFoaGtjQ09HZG9HZUVXYm5mcnFaX2QwMjMyTml5aDFGMjBvUGd3N3JBYmlKTVJPWko3REtSYWhrd2NXZkZPWngwNFRfT0tULTJKWElzN1JiVHA2aWJtZVhNR2NNS2NWcjBNYmVxVFFxYXAwSjNvS1VTc3ZMbl9QWVlnd1dHaV9mS0Rj?oc=5"
+    },
+    {
+      "number": 2,
+      "category": "경영·인사",
+      "title": "SK하이닉스, 2027년 조직개편·임원인사 단행…연말 인사 시즌 본격화",
+      "body": "**SK하이닉스**가 12월 15일 **2027년 조직개편 및 임원인사**를 단행했다. 연말 정기 인사와 함께 내년 사업 운영을 위한 조직 정비에 들어간 것이다.\n\n앞서 NH투자증권이 2027년 조직개편·임원인사를 발표하고(12/11) KB금융이 자회사 CEO를 교체하는 등 금융권의 연말 인사가 이어져 왔다. 이번 SK하이닉스 인사로 **반도체 대기업도 연말 인사 흐름에 합류**했다.",
+      "note": "승진 규모와 주요 보직 변경 등 세부 인사 내용은 기사 요약에서 확인되지 않았습니다.",
+      "insight": "SK하이닉스는 국내 AI 반도체 경쟁의 핵심 기업이어서, 조직·임원 구성은 **내년 투자와 사업 우선순위**를 가늠하는 지표가 됩니다. 삼성전자의 대형 M&A와 AI 반도체 스타트업 투자 검토 등으로 경쟁 구도가 빠르게 바뀌는 만큼, 인사 방향이 업계 전략 비교의 기준점이 될 전망입니다.",
+      "source": "이천설봉신문 (Google 뉴스)",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xUjlYWEMwRnVBWlZOTzdwaTF5cmJrX2NUcktPWlFwcHd0NmxKYzRfMzVrTzhLQzFaMHAxaWw3Q0duZEFpMzVybE5rbkxtSTVyRjNyR05sTjFReTZUdllNRmNzQU9LV0VwQ2c?oc=5"
+    },
+    {
+      "number": 3,
+      "category": "경영·인사",
+      "title": "LG헬로비전 김지훈號 출범…첫 행보는 '현장', 본업 경쟁력 강화 주문",
+      "body": "**LG헬로비전**의 **김지훈 신임 대표**가 취임 후 첫 행보로 **현장 경영**을 택했다. 김 대표는 현장을 찾아 **본업 경쟁력 강화**를 주문한 것으로 12월 15일 보도됐다.\n\n신임 대표가 첫 메시지로 신사업이 아닌 **본업 경쟁력**을 내세웠다는 점이 눈에 띈다.",
+      "note": "현장 방문 장소와 구체적인 주문 내용은 기사 요약에서 확인되지 않았습니다.",
+      "insight": "유료방송·미디어 시장은 OTT 확산으로 성장 정체를 겪고 있어, 사업자들이 신사업보다 **기존 사업의 수익성과 고객 접점 재정비**에 무게를 두는 흐름입니다. LG헬로비전의 향후 사업 방향은 통신·케이블 업계의 전략을 가늠하는 참고가 될 수 있습니다.",
+      "source": "블로터 (Google 뉴스)",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RYUcwMzJNU3ZiUnk3TXR2eDFvYy1VRnBqVnlFYU5sUEVodVhaNW1LUHkyMU5EaDJnMVRKSkltdVg0Tk9PWXdsZGVvbVV4T1p0M3pvTmF6Z2NxQ1QzVG9hOFFyS3lUdE400gFsQVVfeXFMTjJldWtmM3M5VHlQWlgtNnYzLWh0RURweU9vMnRKMUtNOEVORFY0WGJzNFk1ajZMN21kTmo2Y1BYaS1MNTgxcFpxVjVqSTNpV181R1QycXMtNWFLU3owYVhoQmpOYmV1bmxiY0JO?oc=5"
+    },
+    {
+      "number": 4,
+      "category": "사업 전략",
+      "title": "플리토, AI 에이전트 실무 평가 시장 진출…글로벌 빅테크 공략",
+      "body": "**플리토**가 **AI 에이전트 실무 평가 시장**에 진출한다고 12월 15일 밝혔다. 주요 고객으로는 **글로벌 빅테크**를 겨냥하고 있다.\n\n이번 진출은 플리토가 AI 데이터 사업에서 **AI 에이전트의 업무 수행 능력을 평가하는 서비스**로 영역을 넓히는 행보다.",
+      "note": "서비스의 구체적 구성과 계약·매출 규모는 기사 요약에서 확인되지 않았습니다.",
+      "insight": "AI 에이전트가 실제 업무에 투입되면서 **성능 검증과 평가 데이터**가 새로운 수요처로 떠오르고 있습니다. 국내 데이터·언어 AI 기업이 모델 학습용 데이터를 넘어 평가 영역으로 확장하는 사례여서, 비슷한 전략을 택하는 기업이 늘어날 가능성이 있습니다.",
+      "source": "한스경제 (Google 뉴스)",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DZU95NnF1MmUyT0pXTHZldU1najVKdFVNZlhtTHpiX1A1Uk40ajduc0lOc2Z0VmhIUXRvWDhlanVfRndhdGh3RFpuUnlMV1VNaTZkVFM0Wk9VdDlWblo2VC1MRXhaTUJjc0lsYWFwTdIBb0FVX3lxTE9DZU95NnF1MmUyT0pXTHZldU1najVKdFVNZlhtTHpiX1A1Uk40ajduc0lOc2Z0VmhIUXRvWDhlanVfRndhdGh3RFpuUnlMV1VNaTZkVFM0Wk9VdDlWblo2VC1MRXhaTUJjc0lsYWFwTQ?oc=5"
+    },
+    {
+      "number": 5,
+      "category": "사업 전략",
+      "title": "딥핑소스, 일본 사업 확장 본격화…글로벌 IT 기업 출신 엔도 히로유키 지사장 선임",
+      "body": "**딥핑소스**가 **일본 사업 확장을 본격화**한다. 이를 위해 글로벌 IT 기업 출신의 **엔도 히로유키**를 일본 **지사장**으로 선임했다고 12월 15일 보도됐다.\n\n현지 시장 경험이 있는 인물을 지사장에 앉혀 일본 사업의 속도를 높이려는 인사다.",
+      "note": "선임 시점 이후의 구체적인 사업 계획과 목표는 기사 요약에서 확인되지 않았습니다.",
+      "insight": "국내 IT 기업들이 일본을 해외 진출 거점으로 보는 흐름이 이어지고 있습니다. 한국 PEF와 대기업이 일본 M&A에 관심을 보이는 가운데, 스타트업은 **현지 출신 인사 영입으로 진입 장벽을 낮추는 방식**을 택하고 있습니다.",
+      "source": "디딤코리아 (Google 뉴스)",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA3MlhPQjNkMzZGMk9BRkFSRGt5WEdRcXNSbHZQVEJQT1ZIcTJOcDNzUVRMSVNpZUhjYk1lclR4RmpSNnJRei00ZmY5eFNJYzA?oc=5"
+    }
+  ],
+  "takeaways": [
+    "**연말 인사 시즌**이 금융권(NH투자증권 [1211-5], KB금융 [1211-4])에서 반도체 대기업 **SK하이닉스**로 번지며, 내년 사업 우선순위가 인사로 드러나고 있습니다.",
+    "**AI 해석 가능성**에 대한 2억 달러 투자(Goodfire)는 AI 경쟁이 성능에서 **검증·신뢰성**으로 넓어지고 있음을 보여줍니다. 국내에서는 플리토가 **AI 에이전트 평가 시장**에 진출했습니다.",
+    "딥핑소스의 **일본 지사장 선임**은 일본을 겨냥한 국내 기업의 움직임 [1214-3]이 M&A를 넘어 **현지 인력을 앞세운 사업 확장**으로 이어지고 있음을 보여줍니다."
+  ]
+}
