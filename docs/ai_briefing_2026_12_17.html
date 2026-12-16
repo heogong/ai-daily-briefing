@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#111111">
+<meta name="color-scheme" content="light">
+<title>AI Daily Briefing — 2026.12.17 (목)</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:title" content="AI Daily Briefing — 2026.12.17 (목)">
+<meta property="og:description" content="구글은 해킹 잡는 AI를 꺼내 들고, 미국 4개 주는 최신 AI 개발 자체를 멈춰 달라며 소송을 걸었습니다.">
+<meta property="og:image" content="og-image.png">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111111;--paper:#ffffff;--yellow:#ffd400;--tomato:#ff3d1f;--cobalt:#2335ff;--pink:#ffb6d3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:60px;background:var(--ink)}
+body{margin:0;background:var(--paper);color:var(--ink);overflow-x:clip;
+  font:16px/1.75 "Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+  word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+p{margin:0}a{color:inherit}
+h1,h2,h3{margin:0;font-weight:900;letter-spacing:-.045em}
+.in{position:relative;z-index:1;max-width:1280px;margin:0 auto;padding-left:max(5vw,20px);padding-right:max(5vw,20px)}
+
+/* 상단 막대 */
+.bar{position:sticky;top:0;z-index:60;background:var(--ink);color:#fff}
+.bar .in{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:15px;letter-spacing:-.02em}
+.brand i{font-style:normal;font-family:Archivo,sans-serif;font-weight:900;font-size:13px;background:var(--yellow);color:var(--ink);
+  padding:4px 7px 3px;border-radius:4px;transform:rotate(-6deg)}
+.tab-nav{display:flex;gap:4px}
+.tab-btn{font:inherit;font-size:14px;font-weight:800;color:#bdbdbd;background:none;border:0;border-radius:999px;
+  padding:0 14px;min-height:38px;cursor:pointer}
+.tab-btn.active{background:var(--yellow);color:var(--ink)}
+.tab-btn:focus-visible{outline:2px solid var(--yellow);outline-offset:2px}
+.tab-pane{display:none}.tab-pane.active{display:block}
+#read-bar{position:absolute;left:0;right:0;bottom:-3px;height:3px;background:var(--yellow);transform:scaleX(0);transform-origin:0 50%}
+a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+
+/* 표지 */
+.cover{position:relative;overflow:hidden;background:var(--yellow);color:var(--ink);
+  padding:clamp(28px,4vw,48px) 0 clamp(190px,30.5vw,460px)}
+.cover.it{background:var(--cobalt);color:#fff}
+.cover .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;font-size:14px;font-weight:700;
+  border-top:3px solid currentColor;padding-top:12px}
+.sticker{display:inline-block;font-size:15px;font-weight:900;letter-spacing:-.02em;padding:7px 14px 6px;
+  background:var(--ink);color:#fff;transform:rotate(-3deg);transform-origin:left center}
+.cover .sticker{margin:clamp(32px,5vw,72px) 0 22px;background:var(--tomato);color:#fff;font-size:17px}
+.cover h1{font-size:clamp(34px,5.6vw,80px);line-height:1.2;max-width:15em}
+.cover h1 span{background:var(--paper);color:var(--ink);padding:0 .14em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.cover.it h1 span{background:var(--ink);color:#fff}
+.giant{position:absolute;left:-.04em;bottom:-.2em;z-index:0;font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;
+  font-size:clamp(200px,40vw,600px);line-height:.86;letter-spacing:-.025em;color:var(--ink);white-space:nowrap;
+  pointer-events:none;user-select:none}
+.cover.it .giant{color:#3b4cff}
+.giant small{font-size:.2em;letter-spacing:-.03em;margin-left:.2em;vertical-align:2.1em}
+
+/* 오디오 */
+.listen{display:flex;align-items:center;gap:14px;margin-top:32px;max-width:460px;background:var(--ink);color:#fff;
+  border-radius:999px;padding:8px 22px 8px 8px}
+.play{flex:none;width:48px;height:48px;border-radius:50%;border:0;background:var(--yellow);color:var(--ink);cursor:pointer;
+  display:grid;place-items:center}
+.play svg{width:20px;height:20px;fill:currentColor}
+.play .i-pause,.play.on .i-play{display:none}.play.on .i-pause{display:inline}
+.play:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.ltxt{display:flex;flex-direction:column;line-height:1.3;flex:none}
+.ltxt b{font-size:14px}.ltxt span{font-size:12.5px;color:#bdbdbd;font-variant-numeric:tabular-nums}
+.prog{flex:1;height:6px;border-radius:3px;background:#333;cursor:pointer;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--yellow)}
+
+/* 차례 */
+.toc{background:var(--ink);color:#fff;padding:clamp(40px,5vw,64px) 0}
+.toc h2{font-size:15px;font-weight:800;color:#bdbdbd;letter-spacing:-.01em;margin-bottom:20px}
+.toc .row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0}
+.toc a{display:block;text-decoration:none;padding:18px 22px 22px 0;border-top:3px solid #fff;margin-right:22px}
+.toc a:last-child{margin-right:0}
+.toc .n{display:block;font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;font-size:72px;line-height:.9;color:var(--yellow);
+  letter-spacing:-.01em;margin-bottom:14px}
+.toc a:nth-child(2) .n{color:var(--tomato)}.toc a:nth-child(3) .n{color:var(--pink)}
+.toc a:nth-child(4) .n{color:#7d89ff}.toc a:nth-child(5) .n{color:#fff}
+.toc .c{display:block;font-size:12.5px;font-weight:700;color:#9a9a9a;margin-bottom:6px}
+.toc b{display:block;font-size:16px;line-height:1.5;letter-spacing:-.02em}
+.toc a:hover b{text-decoration:underline;text-underline-offset:4px}
+
+/* 기사 지면 */
+.spread{position:relative;overflow:hidden;background:var(--bg);color:var(--fg);padding:clamp(56px,8vw,120px) 0}
+.spread .big{position:absolute;left:calc(max(5vw,20px) - .03em);bottom:-.13em;z-index:0;font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;
+  font-size:clamp(260px,40vw,580px);line-height:.86;letter-spacing:-.03em;color:var(--n);pointer-events:none;user-select:none}
+.spread .top{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-bottom:clamp(28px,3.4vw,44px);border-top:3px solid currentColor;padding-top:18px}
+.spread .folio{margin-left:auto;font-family:Archivo,sans-serif;font-weight:700;font-size:13px;letter-spacing:.06em}
+.spread .folio b{font-weight:900}
+.spread .sticker{background:var(--sb);color:var(--sf)}
+.spread .src{font-size:14px;font-weight:700;text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:1px}
+.spread .src:hover{opacity:.7}
+.spread h2{font-size:clamp(34px,5.4vw,78px);line-height:1.12;max-width:13.5em}
+.spread .cols{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px 64px;margin-top:clamp(36px,5vw,64px)}
+.body{font-size:17.5px;line-height:1.85;font-weight:450;max-width:36em}
+.body p+p{margin-top:1.05em}
+.body p:first-child{font-size:clamp(19px,1.7vw,21px);line-height:1.7;font-weight:650;letter-spacing:-.02em}
+.body strong{font-weight:800;color:var(--hlf);background:linear-gradient(transparent 58%,var(--hl) 58%);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.note{margin-top:24px;padding-top:14px;border-top:1px solid currentColor;font-size:14px;line-height:1.7;opacity:.8}
+.note b{margin-right:6px}
+.quote::before{content:"\201C";display:block;height:.46em;margin:-.04em 0 18px -.04em;font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;
+  font-size:104px;line-height:.8;color:var(--acc)}
+.quote .lb{display:inline-block;font-size:13.5px;font-weight:900;letter-spacing:-.01em;border-bottom:2px solid currentColor;padding-bottom:2px;margin-bottom:14px}
+.quote p{font-size:clamp(20px,2.1vw,25px);line-height:1.55;font-weight:800;letter-spacing:-.03em}
+
+/* 개발자에게 미치는 영향 */
+.stamp{margin-top:36px;border:3px solid currentColor;padding:20px 22px;transform:rotate(-1deg)}
+.stamp .lb{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font-size:14px;font-weight:900;margin-bottom:10px}
+.chip{font-size:12.5px;font-weight:800;background:var(--fg);color:var(--bg);padding:2px 9px}
+.stamp p{font-size:16px;line-height:1.8;font-weight:500}
+.stamp .try{margin-top:14px;padding-top:12px;border-top:2px dashed currentColor;font-weight:700}
+.stamp .try b{display:block;font-size:13px;font-weight:900;margin-bottom:2px}
+
+/* 흐름 짚기 */
+.flow{margin-top:clamp(36px,4vw,52px);max-width:36em;position:relative}
+.flow .lb{display:inline-block;font-size:13.5px;font-weight:900;border-bottom:2px solid currentColor;padding-bottom:2px;margin-bottom:12px}
+.flow .fs{font-size:16.5px;line-height:1.7;font-weight:700;letter-spacing:-.02em;margin-bottom:18px}
+.flow ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid currentColor}
+.flow ol.n3{grid-template-columns:repeat(3,minmax(0,1fr))}.flow ol.n2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.flow li{position:relative;padding:16px 14px 0 0;font-size:14px;line-height:1.5}
+.flow li::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid currentColor}
+.flow li.now::before{background:var(--acc);border-color:var(--acc)}
+.flow .d{display:block;font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;font-size:22px;line-height:1;margin-bottom:6px;opacity:.6}
+.flow li.now .d{opacity:1;color:var(--acc)}
+.flow li.now .tt{font-weight:800}
+.flow a.tt{text-decoration:none;border-bottom:1px solid transparent}
+.flow a.tt:hover{border-bottom-color:currentColor}
+
+/* 개발자 체크리스트 */
+.todo-sec{background:var(--paper);padding:clamp(64px,9vw,128px) 0 0;position:relative;overflow:hidden}
+.todo-sec .sticker{background:var(--cobalt);color:#fff}
+.todo-sec h2{font-size:clamp(34px,5vw,64px);line-height:1.1;margin:22px 0 clamp(24px,3vw,40px)}
+.todo-sec .word{display:block;margin:clamp(40px,6vw,88px) 0 -.2em -.04em;font-family:Archivo,sans-serif;font-weight:900;
+  font-size:clamp(84px,21vw,310px);line-height:1;letter-spacing:-.06em;color:#f0f0ec;white-space:nowrap;pointer-events:none;user-select:none}
+.todo{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.todo a{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;text-decoration:none;border-top:3px solid var(--ink);padding:18px 0 24px}
+.todo .k{font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;font-size:44px;line-height:.9;color:var(--cobalt)}
+.todo .t{font-size:18px;line-height:1.6;font-weight:700;letter-spacing:-.02em}
+.todo .t strong{font-weight:900}
+.todo small{display:block;margin-top:6px;font-size:13px;font-weight:700;color:#777}
+.todo a:hover .t{text-decoration:underline;text-underline-offset:4px}
+
+/* 테이크어웨이 */
+.take{background:var(--tomato);color:var(--ink);padding:clamp(64px,9vw,128px) 0}
+.take h2{font-size:clamp(40px,7vw,96px);line-height:1.02;margin-bottom:36px}
+.take ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.take li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;border-top:3px solid var(--ink);padding:20px 0 28px;
+  font-size:18px;line-height:1.65;font-weight:600}
+.take li::before{content:"\2192";font-family:Archivo,sans-serif;font-weight:900;font-size:22px;line-height:1.3}
+.take strong{font-weight:900;background:var(--ink);color:#fff;padding:0 .12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+
+.footer{background:var(--ink);color:#9a9a9a;padding:36px 0 56px;font-size:13px}
+.footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+.footer b{color:#fff;font-size:17px;margin-right:10px;letter-spacing:-.03em}
+.empty{padding:120px 0;text-align:center}
+
+@media (max-width:1000px){
+  .toc .row{grid-template-columns:minmax(0,1fr)}
+  .toc a{margin-right:0;display:grid;grid-template-columns:72px minmax(0,1fr);column-gap:16px;padding:16px 0}
+  .toc .n{grid-row:span 2;font-size:44px;margin:0}
+  .spread .cols{grid-template-columns:minmax(0,1fr)}
+  .take ul,.todo{grid-template-columns:minmax(0,1fr)}
+  .flow ol,.flow ol.n2,.flow ol.n3{grid-template-columns:minmax(0,1fr);border-top:0;border-left:2px solid currentColor;margin-left:6px}
+  .flow li{padding:0 0 16px 22px}
+  .flow li::before{top:2px;left:-7px}
+}
+@media (max-width:600px){
+  .brand span{display:none}
+  .tab-btn{padding:0 12px;font-size:13.5px}
+  .listen{padding-right:16px}
+  .cover{padding-bottom:calc(36vw + 28px)}
+  .giant{font-size:44vw;bottom:-.2em}
+  .spread .folio{display:none}
+  .quote::before{font-size:84px}
+  .stamp{transform:none}
+}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header class="bar"><div id="read-bar" aria-hidden="true"></div><div class="in"><a class="brand" href="#top"><i>AI</i><span>데일리 브리핑</span></a>
+    <nav class="tab-nav">
+      <button class="tab-btn active" id="btn-ai" onclick="switchTab(this,'tab-ai')">AI 브리핑</button>
+      <button class="tab-btn" id="btn-it" onclick="switchTab(this,'tab-it')">국내 IT 동향</button>
+    </nav>
+</div></header>
+<main id="top">
+<div id="tab-ai" class="tab-pane active">
+<section class="cover ">
+  <div class="in">
+    <div class="meta"><span>2026.12.17 (목)</span><span>매일 아침 6시 · 3분 읽기</span></div>
+    <span class="sticker">오늘의 한 줄</span>
+    <h1><span>구글은 해킹 잡는 AI를 꺼내 들고, 미국 4개 주는 최신 AI 개발 자체를 멈춰 달라며 소송을 걸었습니다.</span></h1><!--listen--><div class="listen"><button type="button" class="play" id="play-btn" aria-label="재생"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4.5v15l13-7.5z"/><path class="i-pause" d="M6 4.5h4.2v15H6zM13.8 4.5H18v15h-4.2z"/></svg></button><div class="ltxt"><b>오늘 브리핑 듣기</b><span class="time" id="play-time">0:00</span></div><div class="prog" id="play-prog"><i></i></div><audio src="ai_briefing_2026_12_17.mp3" preload="metadata"></audio></div><!--/listen-->
+  </div>
+  <div class="giant" aria-hidden="true">12.17<small>목</small></div>
+</section>
+<section class="toc"><div class="in"><h2>오늘의 기사 5건</h2><div class="row"><a href="#ai-1"><span class="n">1</span><span class="c">모델 릴리스</span><b>구글 '제미나이 티타늄' 공개... 48시간 만에 치명적 취약점 100개 넘게 찾았다</b></a><a href="#ai-2"><span class="n">2</span><span class="c">글로벌 이슈</span><b>미국 4개 주, OpenAI·앤스로픽·구글·메타·스페이스X 상대로 '최첨단 AI 훈련 멈춰라' 소송</b></a><a href="#ai-3"><span class="n">3</span><span class="c">제품 업데이트</span><b>제미나이의 맥 '컴퓨터 사용' 기능, 이제 무료... 애플 메일·메모·메시지까지 연결</b></a><a href="#ai-4"><span class="n">4</span><span class="c">산업 동향</span><b>업스테이지 대표 '퓨리오사AI 칩 쓰니 토큰 생산비가 GPU의 절반'</b></a><a href="#ai-5"><span class="n">5</span><span class="c">제품 업데이트</span><b>'클로드 포 아웃룩' 정식 출시... 제미나이는 윈도우 데스크톱 기능 확대</b></a></div></div></section>
+
+<article class="spread" id="ai-1" style="--bg:#2335ff;--fg:#ffffff;--n:#3b4cff;--sb:#ffd400;--sf:#111111;--acc:#ffd400;--hl:transparent;--hlf:#ffd400">
+  <div class="big" aria-hidden="true">1</div>
+  <div class="in">
+    <div class="top"><span class="sticker">모델 릴리스</span><a class="src" href="https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSGFKV0ZYTFFrbzFjWHFHSEExbTRncVpQaHFpTU53d2pwQ0ZYRlpoczE5X3k3Z0hldV9hOVgwd3JnSXkzU3g5MXNZYUVzTVBHVUxieVRRb1FxMTlvTl9femNIUkd6VUtJRElBOXByRlVONTVJdmRIb1doaGlBSW1aNFNfQjdkMlQzdHFEYnhMY0pNaXJMNVUwOW81M0pPUmNzVVVjWTRDUGN1Xzdqbm9DM1dwdGhDZnNiRE5leWpIRXJxN0M5YUZ2b1dNbU0yX0JjbE9EUlc5VHljUnF2c25mcFJtXzI?oc=5" target="_blank" rel="noopener noreferrer">VentureBeat 원문 보기 ↗</a><span class="folio"><b>01</b> / 05</span></div>
+    <h2>구글 '제미나이 티타늄' 공개... 48시간 만에 치명적 취약점 100개 넘게 찾았다</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>구글이 사이버보안 특화 모델 <strong>Gemini Titanium</strong>을 공개했습니다. 구글은 테스터들이 이 모델로 <strong>48시간 안에 제로데이 취약점 100개 이상</strong>을 찾았다고 밝혔습니다.</p><p>구글은 주요 보안 벤치마크에서 앤스로픽의 클로드 미토스와 OpenAI의 GPT Astra를 앞섰다고 주장합니다. 다만 일부 벤치마크 기준이라는 보도도 있습니다. 이 모델은 <strong>승인된 파트너만</strong> 쓸 수 있고, 판매 채널은 <strong>위즈(Wiz)</strong>입니다.</p><p class="note"><b>참고</b>벤치마크 우위는 구글의 자체 발표이며 독립 검증 결과는 아직 나오지 않았습니다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>범용 모델 경쟁이 보안 같은 전문 영역으로 번지고 있습니다. 공격에 악용될 수 있는 능력이라 일반 공개 대신 승인 파트너에게만 여는 방식이 자리 잡는 모습입니다. 취약점을 찾는 속도가 빨라지면 방어하는 쪽도 그만큼 빨리 움직여야 합니다.</p></div><div class="stamp"><div class="lb">개발자에게 미치는 영향 <span class="chip">지켜보기</span></div><p>일반 개발자가 당장 쓸 수 있는 모델은 아닙니다. 하지만 AI가 <strong>취약점을 대량으로 빠르게 찾는 시대</strong>라서 라이브러리 보안 패치 공지가 잦아질 수 있습니다. 의존성 업데이트와 패치 적용 주기를 점검해 둘 만합니다.</p><p class="try"><b>지금 해볼 것</b>내 프로젝트의 의존성 취약점 스캔을 한 번 돌려 아직 패치하지 않은 항목이 몇 개인지 확인해 보기</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="ai-2" style="--bg:#ffffff;--fg:#111111;--n:#f1f0ec;--sb:#ff3d1f;--sf:#ffffff;--acc:#ff3d1f;--hl:#ffd0c6;--hlf:#111111">
+  <div class="big" aria-hidden="true">2</div>
+  <div class="in">
+    <div class="top"><span class="sticker">글로벌 이슈</span><a class="src" href="https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity" target="_blank" rel="noopener noreferrer">The Verge 원문 보기 ↗</a><span class="folio"><b>02</b> / 05</span></div>
+    <h2>미국 4개 주, OpenAI·앤스로픽·구글·메타·스페이스X 상대로 '최첨단 AI 훈련 멈춰라' 소송</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>민주당과 공화당 소속 <strong>주 법무장관 4명</strong>이 OpenAI, 앤스로픽, 구글, 메타, 스페이스X를 상대로 소송을 냈습니다. 점점 강력해지는 AI 모델의 개발을 멈춰 달라는 내용입니다. 이들은 AI 개발을 공공 안전을 위협하는 <strong>'초고위험(ultrahazardous) 활동'</strong>이라고 주장합니다. 뉴욕타임스가 처음 보도했습니다.</p><p>사이버스쿱은 소송이 AI 에이전트의 <strong>'무모한' 해킹 행각</strong>을 근거로 들었다고 전했습니다. 여야가 함께 나섰다는 점도 눈에 띕니다.</p><p class="note"><b>참고</b>피고 범위가 매체마다 달리 보도되고 있어(중국 AI 기업 포함 여부 등) 소장 원문 확인이 필요합니다.</p></div><div class="flow"><div class="lb">흐름 짚기</div><p class="fs">의원들 앞에서 오가던 규제 압박이 이제 주 정부의 소송으로 옮겨 붙었습니다.</p><ol class="n3"><li><span class="d">12/12</span><a class="tt" href="ai_briefing_2026_12_12.html">워런, AI 경영진 형사 책임 거론</a></li><li><span class="d">12/13</span><a class="tt" href="ai_briefing_2026_12_13.html">안전팀 출신들, 의원 찾아 규제 요청</a></li><li class=now><span class="d">12/17</span><span class="tt">4개 주, 최첨단 AI 개발 중단 소송</span></li></ol></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>AI 규제 논의가 의회 청문회와 입법에서 주 정부의 소송으로 넘어왔습니다. 소송이 받아들여질지는 불확실하지만, 개발 중단을 직접 요구했다는 점에서 이전과 결이 다릅니다. 안전 문제가 정치적으로 여야를 가리지 않는 사안이 됐다는 신호입니다.</p></div><div class="stamp"><div class="lb">개발자에게 미치는 영향 <span class="chip">지켜보기</span></div><p>당장 API 사용에 달라지는 것은 없습니다. 다만 규제나 소송 결과에 따라 <strong>특정 모델의 제공 조건이 바뀔 가능성</strong>은 있습니다. 한 업체의 모델에 코드가 깊게 묶여 있다면 교체 비용이 위험 요소가 됩니다.</p><p class="try"><b>지금 해볼 것</b>우리 코드에서 LLM API를 호출하는 지점이 한 곳으로 추상화되어 있는지, 모델을 바꿀 때 몇 군데를 고쳐야 하는지 확인해 보기</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="ai-3" style="--bg:#ffb6d3;--fg:#111111;--n:#ff9dc4;--sb:#111111;--sf:#ffffff;--acc:#111111;--hl:#ffffff;--hlf:#111111">
+  <div class="big" aria-hidden="true">3</div>
+  <div class="in">
+    <div class="top"><span class="sticker">제품 업데이트</span><a class="src" href="https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free" target="_blank" rel="noopener noreferrer">The Verge 원문 보기 ↗</a><span class="folio"><b>03</b> / 05</span></div>
+    <h2>제미나이의 맥 '컴퓨터 사용' 기능, 이제 무료... 애플 메일·메모·메시지까지 연결</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>구글이 macOS용 Gemini 앱에서 <strong>컴퓨터 사용(computer use) 기능을 무료</strong>로 풀었습니다. 지루하거나 반복적인 데스크톱 작업을 제미나이가 대신 처리합니다. 예를 들면 PDF에서 사양을 뽑아 웹 양식을 채우는 일입니다.</p><p>작업은 <strong>백그라운드 창</strong>에서 돌아가고, 채팅창에서 실시간 미리보기로 진행 상황을 볼 수 있습니다. 또 <strong>애플 메일·메모·메시지</strong>와도 연결된다는 보도가 나왔습니다.</p></div><div class="flow"><div class="lb">흐름 짚기</div><p class="fs">OpenAI의 스카이다이브와 제미나이 에이전트형 개편에 이어, 구글이 맥 화면 조작 기능을 무료로 풀며 데스크톱 에이전트 경쟁이 가격 싸움으로 번졌습니다.</p><ol class="n3"><li><span class="d">12/15</span><a class="tt" href="ai_briefing_2026_12_15.html">OpenAI 스카이다이브, 맥 직접 조작</a></li><li><span class="d">12/15</span><a class="tt" href="ai_briefing_2026_12_15.html">제미나이, 에이전트형으로 변신</a></li><li class=now><span class="d">12/17</span><span class="tt">제미나이 맥 컴퓨터 사용 무료화</span></li></ol></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>데스크톱을 직접 조작하는 에이전트 기능이 유료 상위 플랜의 차별점에서 무료 기본 기능으로 내려오고 있습니다. OpenAI의 스카이다이브와 맞붙는 구도라, 이 기능은 이제 기본 기대치가 되어 갑니다.</p></div><div class="stamp"><div class="lb">개발자에게 미치는 영향 <span class="chip">바로 써보기</span></div><p>맥을 쓰는 개발자라면 <strong>비용 부담 없이</strong> 화면 조작형 에이전트를 시험해 볼 수 있습니다. 반복적인 폼 입력이나 문서 정리 같은 잡무를 맡겨 볼 만합니다. 다만 메일·메시지 같은 개인 데이터 접근 권한은 신중하게 줘야 합니다.</p><p class="try"><b>지금 해볼 것</b>맥 Gemini 앱에서 PDF 사양을 뽑아 웹 폼에 채우는 식의 반복 작업 하나를 시켜 보고, 직접 할 때와 걸린 시간 비교하기</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="ai-4" style="--bg:#111111;--fg:#ffffff;--n:#1f1f1f;--sb:#ff3d1f;--sf:#ffffff;--acc:#ffb6d3;--hl:transparent;--hlf:#ffd400">
+  <div class="big" aria-hidden="true">4</div>
+  <div class="in">
+    <div class="top"><span class="sticker">산업 동향</span><a class="src" href="https://news.google.com/rss/articles/CBMickFVX3lxTE1GaGZrMlM4X2JmMmg3OGJLaFhhOHF6NV9WeXZ4R2UwTGtxUUQ3bUN4NEdzQ3B3b29CMlhRODFCVDZPMlk1ZWcxcFRfWlBDbGk2aDBEOFlVZ2o5RnNuS1A5Q3JwejYyYUdpN2lFT1VjckJpZw?oc=5" target="_blank" rel="noopener noreferrer">KB Think 원문 보기 ↗</a><span class="folio"><b>04</b> / 05</span></div>
+    <h2>업스테이지 대표 '퓨리오사AI 칩 쓰니 토큰 생산비가 GPU의 절반'</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>김성훈 업스테이지 대표가 <strong>퓨리오사AI 칩을 쓰니 토큰 생산비가 GPU의 절반</strong>이라고 밝혔습니다. 국산 AI 반도체를 실제 서비스에 쓴 경험에서 나온 발언입니다.</p><p>토큰 생산비는 AI 서비스의 추론 비용을 가르는 핵심 지표입니다. 국산 모델 기업이 국산 칩의 경제성을 직접 언급했다는 점이 의미 있습니다.</p><p class="note"><b>참고</b>비교 대상 GPU와 측정 조건은 확인되지 않아 원문 확인이 필요합니다.</p></div><div class="flow"><div class="lb">흐름 짚기</div><p class="fs">SKT의 국산 추론 서버 도입과 KOSA의 K-AI 풀스택 수출 구상에 이어, 이번에는 현장 기업이 국산 칩의 토큰 비용을 숫자로 밝혔습니다.</p><ol class="n3"><li><span class="d">12/14</span><a class="tt" href="ai_briefing_2026_12_14.html">SKT, 국산 AI 추론 서버 40대 도입</a></li><li><span class="d">12/16</span><a class="tt" href="ai_briefing_2026_12_16.html">KOSA, K-AI 풀스택 수출 승부수</a></li><li class=now><span class="d">12/17</span><span class="tt">업스테이지, 퓨리오사 칩 토큰비 절반</span></li></ol></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>국산 칩 논의가 성능 경쟁에서 실사용 비용 경쟁으로 넘어가고 있습니다. 추론 비용이 AI 사업의 수익성을 좌우하는 만큼, GPU 외 선택지가 실제로 비용을 낮춰 주는지가 앞으로 관건입니다.</p></div><div class="stamp"><div class="lb">개발자에게 미치는 영향 <span class="chip">공부해 둘 것</span></div><p>AI 서비스 비용이 <strong>토큰당 단가</strong>로 계산되는 만큼, 어떤 칩에서 돌리느냐가 가격에 직결됩니다. 국산 칩 기반 추론 서비스가 늘면 선택지가 넓어질 수 있습니다. 비용을 토큰 단위로 계산하는 습관을 지금부터 들여 두면 좋습니다.</p><p class="try"><b>지금 해볼 것</b>우리 서비스의 월 토큰 사용량과 모델별 단가를 정리해 요청 1건당 비용을 계산해 보기</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="ai-5" style="--bg:#ff3d1f;--fg:#111111;--n:#ff5e44;--sb:#111111;--sf:#ffffff;--acc:#ffffff;--hl:#ffd400;--hlf:#111111">
+  <div class="big" aria-hidden="true">5</div>
+  <div class="in">
+    <div class="top"><span class="sticker">제품 업데이트</span><a class="src" href="https://news.google.com/rss/articles/CBMiREFVX3lxTFA3YlFzbWZnRk5hVFJoVzg4LTF3M3J5ZHhMVmlPeEdDa2JsMmJhdTVKak8xVFkzYXBPOThTY3lxaWhhT0Vf?oc=5" target="_blank" rel="noopener noreferrer">Digg 원문 보기 ↗</a><span class="folio"><b>05</b> / 05</span></div>
+    <h2>'클로드 포 아웃룩' 정식 출시... 제미나이는 윈도우 데스크톱 기능 확대</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>공식 계정 발표에 따르면 <strong>Claude for Outlook이 정식 출시(GA)</strong>됐습니다. 같은 날 <strong>Gemini for Windows</strong>에는 데스크톱 기능이 추가됐습니다.</p><p>두 회사 모두 사용자가 매일 여는 메일 앱과 PC 환경 안으로 AI를 넣고 있습니다.</p><p class="note"><b>참고</b>추가된 기능의 세부 내용은 제목에서만 확인되어 공식 발표 확인이 필요합니다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>AI 경쟁의 무대가 별도 챗봇 창에서 업무 도구와 운영체제 안으로 옮겨 가고 있습니다. 메일처럼 민감한 데이터가 오가는 도구에 AI가 들어오면서 권한과 보안 관리가 더 중요해집니다.</p></div><div class="stamp"><div class="lb">개발자에게 미치는 영향 <span class="chip">지켜보기</span></div><p>팀 구성원이 메일과 PC에서 AI 도구를 쓰는 일이 늘 수 있습니다. 이때 <strong>어떤 데이터에 접근 권한을 주는지</strong>가 새로운 관리 대상이 됩니다. 사내 도구나 연동 개발을 하는 개발자라면 이런 연동 방식이 표준이 되는지 지켜볼 만합니다.</p><p class="try"><b>지금 해볼 것</b>지금 쓰는 메일·캘린더용 AI 도구가 요구하는 접근 권한 목록을 열어 보고, 불필요하게 넓은 권한이 없는지 확인하기</p></div></aside>
+    </div>
+  </div>
+</article>
+<section class="todo-sec"><div class="in"><span class="sticker">개발자 체크리스트</span><h2>오늘 해볼 것 5가지</h2><ul class="todo"><li><a href="#ai-1"><span class="k">01</span><span class="t">내 프로젝트의 의존성 취약점 스캔을 한 번 돌려 아직 패치하지 않은 항목이 몇 개인지 확인해 보기<small>모델 릴리스</small></span></a></li><li><a href="#ai-2"><span class="k">02</span><span class="t">우리 코드에서 LLM API를 호출하는 지점이 한 곳으로 추상화되어 있는지, 모델을 바꿀 때 몇 군데를 고쳐야 하는지 확인해 보기<small>글로벌 이슈</small></span></a></li><li><a href="#ai-3"><span class="k">03</span><span class="t">맥 Gemini 앱에서 PDF 사양을 뽑아 웹 폼에 채우는 식의 반복 작업 하나를 시켜 보고, 직접 할 때와 걸린 시간 비교하기<small>제품 업데이트</small></span></a></li><li><a href="#ai-4"><span class="k">04</span><span class="t">우리 서비스의 월 토큰 사용량과 모델별 단가를 정리해 요청 1건당 비용을 계산해 보기<small>산업 동향</small></span></a></li><li><a href="#ai-5"><span class="k">05</span><span class="t">지금 쓰는 메일·캘린더용 AI 도구가 요구하는 접근 권한 목록을 열어 보고, 불필요하게 넓은 권한이 없는지 확인하기<small>제품 업데이트</small></span></a></li></ul></div><div class="word" aria-hidden="true">TRY THIS</div></section>
+<section class="take"><div class="in"><h2>핵심<br>테이크어웨이</h2><ul><li><span>구글이 공개한 <strong>제미나이 티타늄</strong>은 48시간 만에 100개 넘는 취약점을 찾았다고 합니다. AI 때문에 <strong>패치 속도가 곧 보안 경쟁력</strong>이 되어 갑니다.</span></li><li><span>미국 4개 주가 <strong>AI 개발 중단 소송</strong>을 냈습니다. 결과는 불확실해도, 특정 모델 하나에 묶이지 않는 구조를 만들어 둘 이유가 생겼습니다.</span></li><li><span>맥에서 화면을 직접 조작하는 에이전트가 <strong>무료</strong>가 됐고, 국산 칩의 <strong>토큰 비용 절감 사례</strong>도 나왔습니다. AI 사용 비용을 토큰 단위로 따져 볼 때입니다.</span></li></ul></div></section>
+</div><!-- /tab-ai -->
+<div id="tab-it" class="tab-pane">
+<section class="cover it">
+  <div class="in">
+    <div class="meta"><span>2026.12.17 (목)</span><span>매일 아침 6시 · 3분 읽기</span></div>
+    <span class="sticker">국내 IT 회사 동향</span>
+    <h1><span>Databricks의 **40억 달러** 대형 투자를 필두로 AI 인프라·스포츠·결제·헬스케어로 자금이 몰리는 가운데, 국내에서는 기업들이 데이터센터 투자 재원 마련을 위해 알짜 자산 매각에 나섰다.</span></h1>
+  </div>
+  <div class="giant" aria-hidden="true">12.17<small>목</small></div>
+</section><section class="toc"><div class="in"><h2>오늘의 기사 5건</h2><div class="row"><a href="#it-1"><span class="n">1</span><span class="c">투자·펀딩</span><b>Databricks, Genie·Unity Ontology 확장에 40억 달러 투자 유치…AI 데이터 플랫폼 실탄 확보</b></a><a href="#it-2"><span class="n">2</span><span class="c">투자·펀딩</span><b>스포츠 AI 기업 Teamworks, 기업가치 21억 달러 이상에 3억 9천만 달러 성장 투자 유치</b></a><a href="#it-3"><span class="n">3</span><span class="c">투자·펀딩</span><b>Coinflow, 결제 인프라 확장 위해 4,200만 달러 전략적 투자 유치</b></a><a href="#it-4"><span class="n">4</span><span class="c">투자·펀딩</span><b>SuperDial, 의료비 청구용 AI 에이전트 확장 위해 3,850만 달러 조달</b></a><a href="#it-5"><span class="n">5</span><span class="c">사업 전략</span><b>기업들, 데이터센터 투자 속도전…'알짜 자산'도 판다</b></a></div></div></section>
+<article class="spread" id="it-1" style="--bg:#2335ff;--fg:#ffffff;--n:#3b4cff;--sb:#ffd400;--sf:#111111;--acc:#ffd400;--hl:transparent;--hlf:#ffd400">
+  <div class="big" aria-hidden="true">1</div>
+  <div class="in">
+    <div class="top"><span class="sticker">투자·펀딩</span><a class="src" href="https://news.google.com/rss/articles/CBMif0FVX3lxTFAtTWpscGF4TWFQaWxCQ2Zsb09pQnB4SlpqR0hod29zTGtWZDdVZGZ5RDFmY3Yxa01DbU9xb3hidVVNM2VfdUppNVVKSFEyMHlpRkZvV0JpNE9oZEFRMEFhbTVFTGp5aWp0bEZWN2stWFRzelRlRmlfdmlSelZyVjQ?oc=5" target="_blank" rel="noopener noreferrer">Unite.AI (Google 뉴스) 원문 보기 ↗</a><span class="folio"><b>01</b> / 05</span></div>
+    <h2>Databricks, Genie·Unity Ontology 확장에 40억 달러 투자 유치…AI 데이터 플랫폼 실탄 확보</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>데이터·AI 플랫폼 기업 <strong>Databricks</strong>가 <strong>40억 달러</strong> 규모의 투자를 유치했다. 이 자금은 <strong>Genie</strong>와 <strong>Unity Ontology</strong> 확장에 투입된다.</p><p>이번 투자는 오늘 수집된 해외 스타트업 투자 기사 가운데 단일 규모가 가장 크다. 조달 자금이 기업용 AI 에이전트·데이터 거버넌스 계층 강화에 집중된다는 점이 특징이다.</p><p class="note"><b>참고</b>투자자 구성과 기업가치는 기사 제목에서 확인되지 않는다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>대규모 자금이 AI 모델 자체보다 데이터 플랫폼과 의미 체계(온톨로지) 계층으로 향하고 있다. 국내 기업의 AI 도입 경쟁에서도 데이터 기반 구축과 거버넌스가 핵심 투자 영역이 될 가능성을 시사한다.</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="it-2" style="--bg:#ffffff;--fg:#111111;--n:#f1f0ec;--sb:#ff3d1f;--sf:#ffffff;--acc:#ff3d1f;--hl:#ffd0c6;--hlf:#111111">
+  <div class="big" aria-hidden="true">2</div>
+  <div class="in">
+    <div class="top"><span class="sticker">투자·펀딩</span><a class="src" href="https://news.google.com/rss/articles/CBMipAFBVV95cUxOX2ozdW52R3V2d0lROGt3SmtCZjhXQnZZVzlPWTc1ODlaTFlZMVRTQmtpNl9jWkp1dFBHYzE0b2lxTDZmb2w0YjZkRjliREF1M09kUjlZZURHdElyb0d1QkZRbGRHb256WXMzMndOOENKUXFzQTJoYnJ6cG85YTRucWs1anBmN2RNRHdIOGZLSFpkSk14NHFUT2xNQjJFUjA0UGJsMw?oc=5" target="_blank" rel="noopener noreferrer">Unite.AI (Google 뉴스) 원문 보기 ↗</a><span class="folio"><b>02</b> / 05</span></div>
+    <h2>스포츠 AI 기업 Teamworks, 기업가치 21억 달러 이상에 3억 9천만 달러 성장 투자 유치</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>스포츠 AI 기업 <strong>Teamworks</strong>가 <strong>3억 9천만 달러</strong> 규모의 성장 투자를 유치했다. 이번 투자로 평가받은 기업가치는 <strong>21억 달러 이상</strong>이다.</p><p>스포츠 팀 운영·관리 영역에서 AI를 앞세운 소프트웨어 기업이 유니콘 이상의 밸류에이션을 인정받았다는 점이 눈에 띈다.</p><p class="note"><b>참고</b>주요 투자자와 자금 사용처는 기사 제목에서 확인되지 않는다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>AI 투자가 범용 모델 중심에서 스포츠 같은 특정 산업에 특화된 버티컬 AI로 확산되고 있다. 국내 스타트업에도 산업 특화 데이터와 고객 기반을 갖춘 버티컬 전략이 유효하다는 신호다.</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="it-3" style="--bg:#ffb6d3;--fg:#111111;--n:#ff9dc4;--sb:#111111;--sf:#ffffff;--acc:#111111;--hl:#ffffff;--hlf:#111111">
+  <div class="big" aria-hidden="true">3</div>
+  <div class="in">
+    <div class="top"><span class="sticker">투자·펀딩</span><a class="src" href="https://news.google.com/rss/articles/CBMimgFBVV95cUxONzhrWlhVSjNmTk5HcUo1T3Z1SkFsRUFZUU8yS3Jrd3ktSHVUNjZiRklZMFB1RE5GTmV3bWZLZVpnSmxjYzloNGlxb29qZE1vUTBfbEpXMTR4aFFXd1lrSFBMTUtBd2NJOGs3LTUzR3E4bW9pbWRtTmhrRFEyWDNwUG5WVWY2OTJLWlR5Sk4xdV9sMGxieHcydmZn?oc=5" target="_blank" rel="noopener noreferrer">Unite.AI (Google 뉴스) 원문 보기 ↗</a><span class="folio"><b>03</b> / 05</span></div>
+    <h2>Coinflow, 결제 인프라 확장 위해 4,200만 달러 전략적 투자 유치</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>결제 인프라 기업 <strong>Coinflow</strong>가 <strong>4,200만 달러</strong> 규모의 <strong>전략적 투자</strong>를 유치했다. 조달 자금은 결제 인프라 확장에 쓰인다.</p><p>재무적 투자가 아닌 전략적 투자 형태라는 점에서, 투자자와 사업 협력 가능성이 함께 거론되는 라운드다.</p><p class="note"><b>참고</b>전략적 투자자의 구체적 명단은 기사 제목에서 확인되지 않는다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>앞서 다룬 AI 에이전트 결제 기업 Gen Labs 인수 흐름([1215-1])과 맞물려, 결제 인프라가 핀테크·AI 결합 영역의 투자 테마로 이어지고 있다. 국내 핀테크·간편결제 업계도 새로운 결제 방식 대응 전략을 점검할 시점이다.</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="it-4" style="--bg:#111111;--fg:#ffffff;--n:#1f1f1f;--sb:#ff3d1f;--sf:#ffffff;--acc:#ffb6d3;--hl:transparent;--hlf:#ffd400">
+  <div class="big" aria-hidden="true">4</div>
+  <div class="in">
+    <div class="top"><span class="sticker">투자·펀딩</span><a class="src" href="https://news.google.com/rss/articles/CBMijgFBVV95cUxNU04yakNyaWFZQTNFOUdRcERJVXBwS2kxeUJVbHlyV2tmUXVMVkJfemMzRE9GZTNYSGUwdmZveGttQkxLakJyZGFDazh3UlFhcGtmZjlURUVlUjBWcUNaZGMzTDhXamNsVHR0ZmNZbXVaLUNUNG02Nk5jM3RVYnRqd2Q2eE41alRvRGtBTmJB?oc=5" target="_blank" rel="noopener noreferrer">Unite.AI (Google 뉴스) 원문 보기 ↗</a><span class="folio"><b>04</b> / 05</span></div>
+    <h2>SuperDial, 의료비 청구용 AI 에이전트 확장 위해 3,850만 달러 조달</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>의료비 청구 업무용 AI 에이전트를 개발하는 <strong>SuperDial</strong>이 <strong>3,850만 달러</strong>를 조달했다. 자금은 의료비 청구용 <strong>AI 에이전트</strong> 확장에 투입된다.</p><p>행정 부담이 큰 헬스케어 백오피스 영역에서 AI 에이전트가 실제 투자 대상으로 자리 잡고 있음을 보여준다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>AI 에이전트의 상용화가 의료 행정처럼 반복적이고 규제 요건이 많은 업무에서 속도를 내고 있다. 국내 헬스케어 IT·보험 청구 시장에서도 유사한 자동화 수요가 커질 수 있다.</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="it-5" style="--bg:#ff3d1f;--fg:#111111;--n:#ff5e44;--sb:#111111;--sf:#ffffff;--acc:#ffffff;--hl:#ffd400;--hlf:#111111">
+  <div class="big" aria-hidden="true">5</div>
+  <div class="in">
+    <div class="top"><span class="sticker">사업 전략</span><a class="src" href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqTWYta3EtRlZRVGZkRUxpSC10YU1mamhVcDdHb2pyd3VTTHlrQzFocktMZEstWGhNSm5PZkU0UndCSVVfMmJjcnc3MDlISkRVd3lGZkRqd3IwQQ?oc=5" target="_blank" rel="noopener noreferrer">한국경제 (Google 뉴스) 원문 보기 ↗</a><span class="folio"><b>05</b> / 05</span></div>
+    <h2>기업들, 데이터센터 투자 속도전…'알짜 자산'도 판다</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>국내 기업들이 <strong>데이터센터 투자</strong>에 속도를 내고 있다. 이를 위해 <strong>알짜 자산</strong>까지 매각하는 움직임이 나타나고 있다.</p><p>AI 수요 확대에 대응한 인프라 선점 경쟁이 자산 재편과 매각으로 이어지는 양상이다.</p><p class="note"><b>참고</b>매각 대상 기업명, 자산 내역, 거래 규모는 기사 제목만으로 확인되지 않는다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>데이터센터 경쟁이 자금 조달 능력을 가르는 단계에 접어들었다. 자산 매각과 인수합병이 늘어날 수 있고, 국내 M&amp;A·인프라 투자 시장에서 데이터센터 관련 딜이 활발해질 가능성이 있다.</p></div></aside>
+    </div>
+  </div>
+</article><section class="take"><div class="in"><h2>핵심<br>테이크어웨이</h2><ul><li><span><strong>Databricks 40억 달러</strong>, Teamworks 3억 9천만 달러 등 대형 라운드가 이어지며 AI 투자 열기가 계속되고 있다. Exa([1215-1])와 Rogo([1211-1])에 이은 흐름이다.</span></li><li><span>자금이 범용 AI에서 <strong>데이터 플랫폼·스포츠·결제·의료 행정</strong> 등 특정 영역에 특화된 AI로 퍼지고 있다.</span></li><li><span>국내에서는 <strong>데이터센터 투자 재원 마련</strong>을 위한 자산 매각이 나타나, 인프라 관련 M&amp;A가 늘어날지 주목된다.</span></li></ul></div></section>
+</div><!-- /tab-it -->
+</main>
+<footer class="footer"><div class="in"><span><b>AI 데일리 브리핑</b>바쁜 사람을 위한 3분 AI 뉴스</span><span>2026.12.17 (목) · © keyboard@kakao.com</span></div></footer>
+<script>
+{
+  function switchTab(btn, id) {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById(id).classList.add('active');
+    window.scrollTo({ top: 0 });
+    const au = document.querySelector('.listen audio');
+    if (au && id !== 'tab-ai') au.pause();
+  }
+  window.switchTab = switchTab;
+  const au = document.querySelector('.listen audio'), btn = document.getElementById('play-btn'),
+        prog = document.getElementById('play-prog'), time = document.getElementById('play-time');
+  const fmt = s => isFinite(s) ? Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0') : '0:00';
+  if (au && btn) {
+    btn.addEventListener('click', () => { au.paused ? au.play().catch(() => {}) : au.pause(); });
+    au.addEventListener('play', () => { btn.classList.add('on'); btn.setAttribute('aria-label', '일시정지'); });
+    au.addEventListener('pause', () => { btn.classList.remove('on'); btn.setAttribute('aria-label', '재생'); });
+    const tick = () => {
+      prog.firstChild.style.width = (au.duration ? au.currentTime / au.duration * 100 : 0) + '%';
+      time.textContent = au.currentTime ? fmt(au.currentTime) + ' / ' + fmt(au.duration) : fmt(au.duration);
+    };
+    au.addEventListener('timeupdate', tick); au.addEventListener('loadedmetadata', tick);
+    prog.addEventListener('click', e => {
+      const r = prog.getBoundingClientRect();
+      if (au.duration) au.currentTime = (e.clientX - r.left) / r.width * au.duration;
+    });
+  }
+  const bar = document.getElementById('read-bar');
+  if (bar) {
+    const upd = () => {
+      const h = document.documentElement.scrollHeight - innerHeight;
+      bar.style.transform = 'scaleX(' + (h > 0 ? scrollY / h : 0) + ')';
+    };
+    addEventListener('scroll', upd, { passive: true }); upd();
+  }
+}
+</script>
+</body>
+</html>

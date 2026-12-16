@@ -1,0 +1,61 @@
+{
+  "date": "2026.12.17 (목)",
+  "one_liner": "Databricks의 **40억 달러** 대형 투자를 필두로 AI 인프라·스포츠·결제·헬스케어로 자금이 몰리는 가운데, 국내에서는 기업들이 데이터센터 투자 재원 마련을 위해 알짜 자산 매각에 나섰다.",
+  "news": [
+    {
+      "number": 1,
+      "category": "투자·펀딩",
+      "title": "Databricks, Genie·Unity Ontology 확장에 40억 달러 투자 유치…AI 데이터 플랫폼 실탄 확보",
+      "body": "데이터·AI 플랫폼 기업 **Databricks**가 **40억 달러** 규모의 투자를 유치했다. 이 자금은 **Genie**와 **Unity Ontology** 확장에 투입된다.\n\n이번 투자는 오늘 수집된 해외 스타트업 투자 기사 가운데 단일 규모가 가장 크다. 조달 자금이 기업용 AI 에이전트·데이터 거버넌스 계층 강화에 집중된다는 점이 특징이다.",
+      "note": "투자자 구성과 기업가치는 기사 제목에서 확인되지 않는다.",
+      "insight": "대규모 자금이 AI 모델 자체보다 데이터 플랫폼과 의미 체계(온톨로지) 계층으로 향하고 있다. 국내 기업의 AI 도입 경쟁에서도 데이터 기반 구축과 거버넌스가 핵심 투자 영역이 될 가능성을 시사한다.",
+      "source": "Unite.AI (Google 뉴스)",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtTWpscGF4TWFQaWxCQ2Zsb09pQnB4SlpqR0hod29zTGtWZDdVZGZ5RDFmY3Yxa01DbU9xb3hidVVNM2VfdUppNVVKSFEyMHlpRkZvV0JpNE9oZEFRMEFhbTVFTGp5aWp0bEZWN2stWFRzelRlRmlfdmlSelZyVjQ?oc=5"
+    },
+    {
+      "number": 2,
+      "category": "투자·펀딩",
+      "title": "스포츠 AI 기업 Teamworks, 기업가치 21억 달러 이상에 3억 9천만 달러 성장 투자 유치",
+      "body": "스포츠 AI 기업 **Teamworks**가 **3억 9천만 달러** 규모의 성장 투자를 유치했다. 이번 투자로 평가받은 기업가치는 **21억 달러 이상**이다.\n\n스포츠 팀 운영·관리 영역에서 AI를 앞세운 소프트웨어 기업이 유니콘 이상의 밸류에이션을 인정받았다는 점이 눈에 띈다.",
+      "note": "주요 투자자와 자금 사용처는 기사 제목에서 확인되지 않는다.",
+      "insight": "AI 투자가 범용 모델 중심에서 스포츠 같은 특정 산업에 특화된 버티컬 AI로 확산되고 있다. 국내 스타트업에도 산업 특화 데이터와 고객 기반을 갖춘 버티컬 전략이 유효하다는 신호다.",
+      "source": "Unite.AI (Google 뉴스)",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX2ozdW52R3V2d0lROGt3SmtCZjhXQnZZVzlPWTc1ODlaTFlZMVRTQmtpNl9jWkp1dFBHYzE0b2lxTDZmb2w0YjZkRjliREF1M09kUjlZZURHdElyb0d1QkZRbGRHb256WXMzMndOOENKUXFzQTJoYnJ6cG85YTRucWs1anBmN2RNRHdIOGZLSFpkSk14NHFUT2xNQjJFUjA0UGJsMw?oc=5"
+    },
+    {
+      "number": 3,
+      "category": "투자·펀딩",
+      "title": "Coinflow, 결제 인프라 확장 위해 4,200만 달러 전략적 투자 유치",
+      "body": "결제 인프라 기업 **Coinflow**가 **4,200만 달러** 규모의 **전략적 투자**를 유치했다. 조달 자금은 결제 인프라 확장에 쓰인다.\n\n재무적 투자가 아닌 전략적 투자 형태라는 점에서, 투자자와 사업 협력 가능성이 함께 거론되는 라운드다.",
+      "note": "전략적 투자자의 구체적 명단은 기사 제목에서 확인되지 않는다.",
+      "insight": "앞서 다룬 AI 에이전트 결제 기업 Gen Labs 인수 흐름([1215-1])과 맞물려, 결제 인프라가 핀테크·AI 결합 영역의 투자 테마로 이어지고 있다. 국내 핀테크·간편결제 업계도 새로운 결제 방식 대응 전략을 점검할 시점이다.",
+      "source": "Unite.AI (Google 뉴스)",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONzhrWlhVSjNmTk5HcUo1T3Z1SkFsRUFZUU8yS3Jrd3ktSHVUNjZiRklZMFB1RE5GTmV3bWZLZVpnSmxjYzloNGlxb29qZE1vUTBfbEpXMTR4aFFXd1lrSFBMTUtBd2NJOGs3LTUzR3E4bW9pbWRtTmhrRFEyWDNwUG5WVWY2OTJLWlR5Sk4xdV9sMGxieHcydmZn?oc=5"
+    },
+    {
+      "number": 4,
+      "category": "투자·펀딩",
+      "title": "SuperDial, 의료비 청구용 AI 에이전트 확장 위해 3,850만 달러 조달",
+      "body": "의료비 청구 업무용 AI 에이전트를 개발하는 **SuperDial**이 **3,850만 달러**를 조달했다. 자금은 의료비 청구용 **AI 에이전트** 확장에 투입된다.\n\n행정 부담이 큰 헬스케어 백오피스 영역에서 AI 에이전트가 실제 투자 대상으로 자리 잡고 있음을 보여준다.",
+      "note": "",
+      "insight": "AI 에이전트의 상용화가 의료 행정처럼 반복적이고 규제 요건이 많은 업무에서 속도를 내고 있다. 국내 헬스케어 IT·보험 청구 시장에서도 유사한 자동화 수요가 커질 수 있다.",
+      "source": "Unite.AI (Google 뉴스)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU04yakNyaWFZQTNFOUdRcERJVXBwS2kxeUJVbHlyV2tmUXVMVkJfemMzRE9GZTNYSGUwdmZveGttQkxLakJyZGFDazh3UlFhcGtmZjlURUVlUjBWcUNaZGMzTDhXamNsVHR0ZmNZbXVaLUNUNG02Nk5jM3RVYnRqd2Q2eE41alRvRGtBTmJB?oc=5"
+    },
+    {
+      "number": 5,
+      "category": "사업 전략",
+      "title": "기업들, 데이터센터 투자 속도전…'알짜 자산'도 판다",
+      "body": "국내 기업들이 **데이터센터 투자**에 속도를 내고 있다. 이를 위해 **알짜 자산**까지 매각하는 움직임이 나타나고 있다.\n\nAI 수요 확대에 대응한 인프라 선점 경쟁이 자산 재편과 매각으로 이어지는 양상이다.",
+      "note": "매각 대상 기업명, 자산 내역, 거래 규모는 기사 제목만으로 확인되지 않는다.",
+      "insight": "데이터센터 경쟁이 자금 조달 능력을 가르는 단계에 접어들었다. 자산 매각과 인수합병이 늘어날 수 있고, 국내 M&A·인프라 투자 시장에서 데이터센터 관련 딜이 활발해질 가능성이 있다.",
+      "source": "한국경제 (Google 뉴스)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqTWYta3EtRlZRVGZkRUxpSC10YU1mamhVcDdHb2pyd3VTTHlrQzFocktMZEstWGhNSm5PZkU0UndCSVVfMmJjcnc3MDlISkRVd3lGZkRqd3IwQQ?oc=5"
+    }
+  ],
+  "takeaways": [
+    "**Databricks 40억 달러**, Teamworks 3억 9천만 달러 등 대형 라운드가 이어지며 AI 투자 열기가 계속되고 있다. Exa([1215-1])와 Rogo([1211-1])에 이은 흐름이다.",
+    "자금이 범용 AI에서 **데이터 플랫폼·스포츠·결제·의료 행정** 등 특정 영역에 특화된 AI로 퍼지고 있다.",
+    "국내에서는 **데이터센터 투자 재원 마련**을 위한 자산 매각이 나타나, 인프라 관련 M&A가 늘어날지 주목된다."
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "date": "2026.12.17 (목)",
+  "one_liner": "구글은 해킹 잡는 AI를 꺼내 들고, 미국 4개 주는 최신 AI 개발 자체를 멈춰 달라며 소송을 걸었습니다.",
+  "news": [
+    {
+      "number": 1,
+      "category": "모델 릴리스",
+      "title": "구글 '제미나이 티타늄' 공개... 48시간 만에 치명적 취약점 100개 넘게 찾았다",
+      "body": "구글이 사이버보안 특화 모델 **Gemini Titanium**을 공개했습니다. 구글은 테스터들이 이 모델로 **48시간 안에 제로데이 취약점 100개 이상**을 찾았다고 밝혔습니다.\n\n구글은 주요 보안 벤치마크에서 앤스로픽의 클로드 미토스와 OpenAI의 GPT Astra를 앞섰다고 주장합니다. 다만 일부 벤치마크 기준이라는 보도도 있습니다. 이 모델은 **승인된 파트너만** 쓸 수 있고, 판매 채널은 **위즈(Wiz)**입니다.",
+      "note": "벤치마크 우위는 구글의 자체 발표이며 독립 검증 결과는 아직 나오지 않았습니다.",
+      "insight": "범용 모델 경쟁이 보안 같은 전문 영역으로 번지고 있습니다. 공격에 악용될 수 있는 능력이라 일반 공개 대신 승인 파트너에게만 여는 방식이 자리 잡는 모습입니다. 취약점을 찾는 속도가 빨라지면 방어하는 쪽도 그만큼 빨리 움직여야 합니다.",
+      "dev_tag": "[지켜보기]",
+      "dev_impact": "일반 개발자가 당장 쓸 수 있는 모델은 아닙니다. 하지만 AI가 **취약점을 대량으로 빠르게 찾는 시대**라서 라이브러리 보안 패치 공지가 잦아질 수 있습니다. 의존성 업데이트와 패치 적용 주기를 점검해 둘 만합니다.",
+      "dev_try": "내 프로젝트의 의존성 취약점 스캔을 한 번 돌려 아직 패치하지 않은 항목이 몇 개인지 확인해 보기",
+      "source": "VentureBeat",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSGFKV0ZYTFFrbzFjWHFHSEExbTRncVpQaHFpTU53d2pwQ0ZYRlpoczE5X3k3Z0hldV9hOVgwd3JnSXkzU3g5MXNZYUVzTVBHVUxieVRRb1FxMTlvTl9femNIUkd6VUtJRElBOXByRlVONTVJdmRIb1doaGlBSW1aNFNfQjdkMlQzdHFEYnhMY0pNaXJMNVUwOW81M0pPUmNzVVVjWTRDUGN1Xzdqbm9DM1dwdGhDZnNiRE5leWpIRXJxN0M5YUZ2b1dNbU0yX0JjbE9EUlc5VHljUnF2c25mcFJtXzI?oc=5"
+    },
+    {
+      "number": 2,
+      "category": "글로벌 이슈",
+      "title": "미국 4개 주, OpenAI·앤스로픽·구글·메타·스페이스X 상대로 '최첨단 AI 훈련 멈춰라' 소송",
+      "body": "민주당과 공화당 소속 **주 법무장관 4명**이 OpenAI, 앤스로픽, 구글, 메타, 스페이스X를 상대로 소송을 냈습니다. 점점 강력해지는 AI 모델의 개발을 멈춰 달라는 내용입니다. 이들은 AI 개발을 공공 안전을 위협하는 **'초고위험(ultrahazardous) 활동'**이라고 주장합니다. 뉴욕타임스가 처음 보도했습니다.\n\n사이버스쿱은 소송이 AI 에이전트의 **'무모한' 해킹 행각**을 근거로 들었다고 전했습니다. 여야가 함께 나섰다는 점도 눈에 띕니다.",
+      "note": "피고 범위가 매체마다 달리 보도되고 있어(중국 AI 기업 포함 여부 등) 소장 원문 확인이 필요합니다.",
+      "insight": "AI 규제 논의가 의회 청문회와 입법에서 주 정부의 소송으로 넘어왔습니다. 소송이 받아들여질지는 불확실하지만, 개발 중단을 직접 요구했다는 점에서 이전과 결이 다릅니다. 안전 문제가 정치적으로 여야를 가리지 않는 사안이 됐다는 신호입니다.",
+      "dev_tag": "[지켜보기]",
+      "dev_impact": "당장 API 사용에 달라지는 것은 없습니다. 다만 규제나 소송 결과에 따라 **특정 모델의 제공 조건이 바뀔 가능성**은 있습니다. 한 업체의 모델에 코드가 깊게 묶여 있다면 교체 비용이 위험 요소가 됩니다.",
+      "dev_try": "우리 코드에서 LLM API를 호출하는 지점이 한 곳으로 추상화되어 있는지, 모델을 바꿀 때 몇 군데를 고쳐야 하는지 확인해 보기",
+      "flow": {
+        "summary": "의원들 앞에서 오가던 규제 압박이 이제 주 정부의 소송으로 옮겨 붙었습니다.",
+        "steps": [
+          {
+            "date": "12/12",
+            "title": "워런, AI 경영진 형사 책임 거론",
+            "page": "ai_briefing_2026_12_12.html"
+          },
+          {
+            "date": "12/13",
+            "title": "안전팀 출신들, 의원 찾아 규제 요청",
+            "page": "ai_briefing_2026_12_13.html"
+          },
+          {
+            "date": "12/17",
+            "title": "4개 주, 최첨단 AI 개발 중단 소송",
+            "now": true
+          }
+        ]
+      },
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+    },
+    {
+      "number": 3,
+      "category": "제품 업데이트",
+      "title": "제미나이의 맥 '컴퓨터 사용' 기능, 이제 무료... 애플 메일·메모·메시지까지 연결",
+      "body": "구글이 macOS용 Gemini 앱에서 **컴퓨터 사용(computer use) 기능을 무료**로 풀었습니다. 지루하거나 반복적인 데스크톱 작업을 제미나이가 대신 처리합니다. 예를 들면 PDF에서 사양을 뽑아 웹 양식을 채우는 일입니다.\n\n작업은 **백그라운드 창**에서 돌아가고, 채팅창에서 실시간 미리보기로 진행 상황을 볼 수 있습니다. 또 **애플 메일·메모·메시지**와도 연결된다는 보도가 나왔습니다.",
+      "note": "",
+      "insight": "데스크톱을 직접 조작하는 에이전트 기능이 유료 상위 플랜의 차별점에서 무료 기본 기능으로 내려오고 있습니다. OpenAI의 스카이다이브와 맞붙는 구도라, 이 기능은 이제 기본 기대치가 되어 갑니다.",
+      "dev_tag": "[바로 써보기]",
+      "dev_impact": "맥을 쓰는 개발자라면 **비용 부담 없이** 화면 조작형 에이전트를 시험해 볼 수 있습니다. 반복적인 폼 입력이나 문서 정리 같은 잡무를 맡겨 볼 만합니다. 다만 메일·메시지 같은 개인 데이터 접근 권한은 신중하게 줘야 합니다.",
+      "dev_try": "맥 Gemini 앱에서 PDF 사양을 뽑아 웹 폼에 채우는 식의 반복 작업 하나를 시켜 보고, 직접 할 때와 걸린 시간 비교하기",
+      "flow": {
+        "summary": "OpenAI의 스카이다이브와 제미나이 에이전트형 개편에 이어, 구글이 맥 화면 조작 기능을 무료로 풀며 데스크톱 에이전트 경쟁이 가격 싸움으로 번졌습니다.",
+        "steps": [
+          {
+            "date": "12/15",
+            "title": "OpenAI 스카이다이브, 맥 직접 조작",
+            "page": "ai_briefing_2026_12_15.html"
+          },
+          {
+            "date": "12/15",
+            "title": "제미나이, 에이전트형으로 변신",
+            "page": "ai_briefing_2026_12_15.html"
+          },
+          {
+            "date": "12/17",
+            "title": "제미나이 맥 컴퓨터 사용 무료화",
+            "now": true
+          }
+        ]
+      },
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+    },
+    {
+      "number": 4,
+      "category": "산업 동향",
+      "title": "업스테이지 대표 '퓨리오사AI 칩 쓰니 토큰 생산비가 GPU의 절반'",
+      "body": "김성훈 업스테이지 대표가 **퓨리오사AI 칩을 쓰니 토큰 생산비가 GPU의 절반**이라고 밝혔습니다. 국산 AI 반도체를 실제 서비스에 쓴 경험에서 나온 발언입니다.\n\n토큰 생산비는 AI 서비스의 추론 비용을 가르는 핵심 지표입니다. 국산 모델 기업이 국산 칩의 경제성을 직접 언급했다는 점이 의미 있습니다.",
+      "note": "비교 대상 GPU와 측정 조건은 확인되지 않아 원문 확인이 필요합니다.",
+      "insight": "국산 칩 논의가 성능 경쟁에서 실사용 비용 경쟁으로 넘어가고 있습니다. 추론 비용이 AI 사업의 수익성을 좌우하는 만큼, GPU 외 선택지가 실제로 비용을 낮춰 주는지가 앞으로 관건입니다.",
+      "dev_tag": "[공부해 둘 것]",
+      "dev_impact": "AI 서비스 비용이 **토큰당 단가**로 계산되는 만큼, 어떤 칩에서 돌리느냐가 가격에 직결됩니다. 국산 칩 기반 추론 서비스가 늘면 선택지가 넓어질 수 있습니다. 비용을 토큰 단위로 계산하는 습관을 지금부터 들여 두면 좋습니다.",
+      "dev_try": "우리 서비스의 월 토큰 사용량과 모델별 단가를 정리해 요청 1건당 비용을 계산해 보기",
+      "flow": {
+        "summary": "SKT의 국산 추론 서버 도입과 KOSA의 K-AI 풀스택 수출 구상에 이어, 이번에는 현장 기업이 국산 칩의 토큰 비용을 숫자로 밝혔습니다.",
+        "steps": [
+          {
+            "date": "12/14",
+            "title": "SKT, 국산 AI 추론 서버 40대 도입",
+            "page": "ai_briefing_2026_12_14.html"
+          },
+          {
+            "date": "12/16",
+            "title": "KOSA, K-AI 풀스택 수출 승부수",
+            "page": "ai_briefing_2026_12_16.html"
+          },
+          {
+            "date": "12/17",
+            "title": "업스테이지, 퓨리오사 칩 토큰비 절반",
+            "now": true
+          }
+        ]
+      },
+      "source": "KB Think",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GaGZrMlM4X2JmMmg3OGJLaFhhOHF6NV9WeXZ4R2UwTGtxUUQ3bUN4NEdzQ3B3b29CMlhRODFCVDZPMlk1ZWcxcFRfWlBDbGk2aDBEOFlVZ2o5RnNuS1A5Q3JwejYyYUdpN2lFT1VjckJpZw?oc=5"
+    },
+    {
+      "number": 5,
+      "category": "제품 업데이트",
+      "title": "'클로드 포 아웃룩' 정식 출시... 제미나이는 윈도우 데스크톱 기능 확대",
+      "body": "공식 계정 발표에 따르면 **Claude for Outlook이 정식 출시(GA)**됐습니다. 같은 날 **Gemini for Windows**에는 데스크톱 기능이 추가됐습니다.\n\n두 회사 모두 사용자가 매일 여는 메일 앱과 PC 환경 안으로 AI를 넣고 있습니다.",
+      "note": "추가된 기능의 세부 내용은 제목에서만 확인되어 공식 발표 확인이 필요합니다.",
+      "insight": "AI 경쟁의 무대가 별도 챗봇 창에서 업무 도구와 운영체제 안으로 옮겨 가고 있습니다. 메일처럼 민감한 데이터가 오가는 도구에 AI가 들어오면서 권한과 보안 관리가 더 중요해집니다.",
+      "dev_tag": "[지켜보기]",
+      "dev_impact": "팀 구성원이 메일과 PC에서 AI 도구를 쓰는 일이 늘 수 있습니다. 이때 **어떤 데이터에 접근 권한을 주는지**가 새로운 관리 대상이 됩니다. 사내 도구나 연동 개발을 하는 개발자라면 이런 연동 방식이 표준이 되는지 지켜볼 만합니다.",
+      "dev_try": "지금 쓰는 메일·캘린더용 AI 도구가 요구하는 접근 권한 목록을 열어 보고, 불필요하게 넓은 권한이 없는지 확인하기",
+      "source": "Digg",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA3YlFzbWZnRk5hVFJoVzg4LTF3M3J5ZHhMVmlPeEdDa2JsMmJhdTVKak8xVFkzYXBPOThTY3lxaWhhT0Vf?oc=5"
+    }
+  ],
+  "takeaways": [
+    "구글이 공개한 **제미나이 티타늄**은 48시간 만에 100개 넘는 취약점을 찾았다고 합니다. AI 때문에 **패치 속도가 곧 보안 경쟁력**이 되어 갑니다.",
+    "미국 4개 주가 **AI 개발 중단 소송**을 냈습니다. 결과는 불확실해도, 특정 모델 하나에 묶이지 않는 구조를 만들어 둘 이유가 생겼습니다.",
+    "맥에서 화면을 직접 조작하는 에이전트가 **무료**가 됐고, 국산 칩의 **토큰 비용 절감 사례**도 나왔습니다. AI 사용 비용을 토큰 단위로 따져 볼 때입니다."
+  ]
+}
