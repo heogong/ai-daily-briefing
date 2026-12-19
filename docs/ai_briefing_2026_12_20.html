@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#111111">
+<meta name="color-scheme" content="light">
+<title>AI Daily Briefing — 2026.12.20 (일)</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:title" content="AI Daily Briefing — 2026.12.20 (일)">
+<meta property="og:description" content="AI 업계가 &#x27;누가 우리 모델을 이용해 더 나은 AI를 만드는가&#x27;를 막기 시작했고, 음성 AI는 카메라까지 켠 채 경쟁한다.">
+<meta property="og:image" content="og-image.png">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111111;--paper:#ffffff;--yellow:#ffd400;--tomato:#ff3d1f;--cobalt:#2335ff;--pink:#ffb6d3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:60px;background:var(--ink)}
+body{margin:0;background:var(--paper);color:var(--ink);overflow-x:clip;
+  font:16px/1.75 "Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+  word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+p{margin:0}a{color:inherit}
+h1,h2,h3{margin:0;font-weight:900;letter-spacing:-.045em}
+.in{position:relative;z-index:1;max-width:1280px;margin:0 auto;padding-left:max(5vw,20px);padding-right:max(5vw,20px)}
+
+/* 상단 막대 */
+.bar{position:sticky;top:0;z-index:60;background:var(--ink);color:#fff}
+.bar .in{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:15px;letter-spacing:-.02em}
+.brand i{font-style:normal;font-family:Archivo,sans-serif;font-weight:900;font-size:13px;background:var(--yellow);color:var(--ink);
+  padding:4px 7px 3px;border-radius:4px;transform:rotate(-6deg)}
+.tab-nav{display:flex;gap:4px}
+.tab-btn{font:inherit;font-size:14px;font-weight:800;color:#bdbdbd;background:none;border:0;border-radius:999px;
+  padding:0 14px;min-height:38px;cursor:pointer}
+.tab-btn.active{background:var(--yellow);color:var(--ink)}
+.tab-btn:focus-visible{outline:2px solid var(--yellow);outline-offset:2px}
+.tab-pane{display:none}.tab-pane.active{display:block}
+#read-bar{position:absolute;left:0;right:0;bottom:-3px;height:3px;background:var(--yellow);transform:scaleX(0);transform-origin:0 50%}
+a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+
+/* 표지 */
+.cover{position:relative;overflow:hidden;background:var(--yellow);color:var(--ink);
+  padding:clamp(28px,4vw,48px) 0 clamp(190px,30.5vw,460px)}
+.cover.it{background:var(--cobalt);color:#fff}
+.cover .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;font-size:14px;font-weight:700;
+  border-top:3px solid currentColor;padding-top:12px}
+.sticker{display:inline-block;font-size:15px;font-weight:900;letter-spacing:-.02em;padding:7px 14px 6px;
+  background:var(--ink);color:#fff;transform:rotate(-3deg);transform-origin:left center}
+.cover .sticker{margin:clamp(32px,5vw,72px) 0 22px;background:var(--tomato);color:#fff;font-size:17px}
+.cover h1{font-size:clamp(34px,5.6vw,80px);line-height:1.2;max-width:15em}
+.cover h1 span{background:var(--paper);color:var(--ink);padding:0 .14em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.cover.it h1 span{background:var(--ink);color:#fff}
+.giant{position:absolute;left:-.04em;bottom:-.2em;z-index:0;font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;
+  font-size:clamp(200px,40vw,600px);line-height:.86;letter-spacing:-.025em;color:var(--ink);white-space:nowrap;
+  pointer-events:none;user-select:none}
+.cover.it .giant{color:#3b4cff}
+.giant small{font-size:.2em;letter-spacing:-.03em;margin-left:.2em;vertical-align:2.1em}
+
+/* 오디오 */
+.listen{display:flex;align-items:center;gap:14px;margin-top:32px;max-width:460px;background:var(--ink);color:#fff;
+  border-radius:999px;padding:8px 22px 8px 8px}
+.play{flex:none;width:48px;height:48px;border-radius:50%;border:0;background:var(--yellow);color:var(--ink);cursor:pointer;
+  display:grid;place-items:center}
+.play svg{width:20px;height:20px;fill:currentColor}
+.play .i-pause,.play.on .i-play{display:none}.play.on .i-pause{display:inline}
+.play:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.ltxt{display:flex;flex-direction:column;line-height:1.3;flex:none}
+.ltxt b{font-size:14px}.ltxt span{font-size:12.5px;color:#bdbdbd;font-variant-numeric:tabular-nums}
+.prog{flex:1;height:6px;border-radius:3px;background:#333;cursor:pointer;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--yellow)}
+
+/* 차례 */
+.toc{background:var(--ink);color:#fff;padding:clamp(40px,5vw,64px) 0}
+.toc h2{font-size:15px;font-weight:800;color:#bdbdbd;letter-spacing:-.01em;margin-bottom:20px}
+.toc .row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0}
+.toc a{display:block;text-decoration:none;padding:18px 22px 22px 0;border-top:3px solid #fff;margin-right:22px}
+.toc a:last-child{margin-right:0}
+.toc .n{display:block;font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;font-size:72px;line-height:.9;color:var(--yellow);
+  letter-spacing:-.01em;margin-bottom:14px}
+.toc a:nth-child(2) .n{color:var(--tomato)}.toc a:nth-child(3) .n{color:var(--pink)}
+.toc a:nth-child(4) .n{color:#7d89ff}.toc a:nth-child(5) .n{color:#fff}
+.toc .c{display:block;font-size:12.5px;font-weight:700;color:#9a9a9a;margin-bottom:6px}
+.toc b{display:block;font-size:16px;line-height:1.5;letter-spacing:-.02em}
+.toc a:hover b{text-decoration:underline;text-underline-offset:4px}
+
+/* 기사 지면 */
+.spread{position:relative;overflow:hidden;background:var(--bg);color:var(--fg);padding:clamp(56px,8vw,120px) 0}
+.spread .big{position:absolute;left:calc(max(5vw,20px) - .03em);bottom:-.13em;z-index:0;font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;
+  font-size:clamp(260px,40vw,580px);line-height:.86;letter-spacing:-.03em;color:var(--n);pointer-events:none;user-select:none}
+.spread .top{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-bottom:clamp(28px,3.4vw,44px);border-top:3px solid currentColor;padding-top:18px}
+.spread .folio{margin-left:auto;font-family:Archivo,sans-serif;font-weight:700;font-size:13px;letter-spacing:.06em}
+.spread .folio b{font-weight:900}
+.spread .sticker{background:var(--sb);color:var(--sf)}
+.spread .src{font-size:14px;font-weight:700;text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:1px}
+.spread .src:hover{opacity:.7}
+.spread h2{font-size:clamp(34px,5.4vw,78px);line-height:1.12;max-width:13.5em}
+.spread .cols{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px 64px;margin-top:clamp(36px,5vw,64px)}
+.body{font-size:17.5px;line-height:1.85;font-weight:450;max-width:36em}
+.body p+p{margin-top:1.05em}
+.body p:first-child{font-size:clamp(19px,1.7vw,21px);line-height:1.7;font-weight:650;letter-spacing:-.02em}
+.body strong{font-weight:800;color:var(--hlf);background:linear-gradient(transparent 58%,var(--hl) 58%);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.note{margin-top:24px;padding-top:14px;border-top:1px solid currentColor;font-size:14px;line-height:1.7;opacity:.8}
+.note b{margin-right:6px}
+.quote::before{content:"\201C";display:block;height:.46em;margin:-.04em 0 18px -.04em;font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;
+  font-size:104px;line-height:.8;color:var(--acc)}
+.quote .lb{display:inline-block;font-size:13.5px;font-weight:900;letter-spacing:-.01em;border-bottom:2px solid currentColor;padding-bottom:2px;margin-bottom:14px}
+.quote p{font-size:clamp(20px,2.1vw,25px);line-height:1.55;font-weight:800;letter-spacing:-.03em}
+
+/* 개발자에게 미치는 영향 */
+.stamp{margin-top:36px;border:3px solid currentColor;padding:20px 22px;transform:rotate(-1deg)}
+.stamp .lb{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font-size:14px;font-weight:900;margin-bottom:10px}
+.chip{font-size:12.5px;font-weight:800;background:var(--fg);color:var(--bg);padding:2px 9px}
+.stamp p{font-size:16px;line-height:1.8;font-weight:500}
+.stamp .try{margin-top:14px;padding-top:12px;border-top:2px dashed currentColor;font-weight:700}
+.stamp .try b{display:block;font-size:13px;font-weight:900;margin-bottom:2px}
+
+/* 흐름 짚기 */
+.flow{margin-top:clamp(36px,4vw,52px);max-width:36em;position:relative}
+.flow .lb{display:inline-block;font-size:13.5px;font-weight:900;border-bottom:2px solid currentColor;padding-bottom:2px;margin-bottom:12px}
+.flow .fs{font-size:16.5px;line-height:1.7;font-weight:700;letter-spacing:-.02em;margin-bottom:18px}
+.flow ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid currentColor}
+.flow ol.n3{grid-template-columns:repeat(3,minmax(0,1fr))}.flow ol.n2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.flow li{position:relative;padding:16px 14px 0 0;font-size:14px;line-height:1.5}
+.flow li::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid currentColor}
+.flow li.now::before{background:var(--acc);border-color:var(--acc)}
+.flow .d{display:block;font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;font-size:22px;line-height:1;margin-bottom:6px;opacity:.6}
+.flow li.now .d{opacity:1;color:var(--acc)}
+.flow li.now .tt{font-weight:800}
+.flow a.tt{text-decoration:none;border-bottom:1px solid transparent}
+.flow a.tt:hover{border-bottom-color:currentColor}
+
+/* 개발자 체크리스트 */
+.todo-sec{background:var(--paper);padding:clamp(64px,9vw,128px) 0 0;position:relative;overflow:hidden}
+.todo-sec .sticker{background:var(--cobalt);color:#fff}
+.todo-sec h2{font-size:clamp(34px,5vw,64px);line-height:1.1;margin:22px 0 clamp(24px,3vw,40px)}
+.todo-sec .word{display:block;margin:clamp(40px,6vw,88px) 0 -.2em -.04em;font-family:Archivo,sans-serif;font-weight:900;
+  font-size:clamp(84px,21vw,310px);line-height:1;letter-spacing:-.06em;color:#f0f0ec;white-space:nowrap;pointer-events:none;user-select:none}
+.todo{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.todo a{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;text-decoration:none;border-top:3px solid var(--ink);padding:18px 0 24px}
+.todo .k{font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;font-size:44px;line-height:.9;color:var(--cobalt)}
+.todo .t{font-size:18px;line-height:1.6;font-weight:700;letter-spacing:-.02em}
+.todo .t strong{font-weight:900}
+.todo small{display:block;margin-top:6px;font-size:13px;font-weight:700;color:#777}
+.todo a:hover .t{text-decoration:underline;text-underline-offset:4px}
+
+/* 테이크어웨이 */
+.take{background:var(--tomato);color:var(--ink);padding:clamp(64px,9vw,128px) 0}
+.take h2{font-size:clamp(40px,7vw,96px);line-height:1.02;margin-bottom:36px}
+.take ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.take li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;border-top:3px solid var(--ink);padding:20px 0 28px;
+  font-size:18px;line-height:1.65;font-weight:600}
+.take li::before{content:"\2192";font-family:Archivo,sans-serif;font-weight:900;font-size:22px;line-height:1.3}
+.take strong{font-weight:900;background:var(--ink);color:#fff;padding:0 .12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+
+.footer{background:var(--ink);color:#9a9a9a;padding:36px 0 56px;font-size:13px}
+.footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+.footer b{color:#fff;font-size:17px;margin-right:10px;letter-spacing:-.03em}
+.empty{padding:120px 0;text-align:center}
+
+@media (max-width:1000px){
+  .toc .row{grid-template-columns:minmax(0,1fr)}
+  .toc a{margin-right:0;display:grid;grid-template-columns:72px minmax(0,1fr);column-gap:16px;padding:16px 0}
+  .toc .n{grid-row:span 2;font-size:44px;margin:0}
+  .spread .cols{grid-template-columns:minmax(0,1fr)}
+  .take ul,.todo{grid-template-columns:minmax(0,1fr)}
+  .flow ol,.flow ol.n2,.flow ol.n3{grid-template-columns:minmax(0,1fr);border-top:0;border-left:2px solid currentColor;margin-left:6px}
+  .flow li{padding:0 0 16px 22px}
+  .flow li::before{top:2px;left:-7px}
+}
+@media (max-width:600px){
+  .brand span{display:none}
+  .tab-btn{padding:0 12px;font-size:13.5px}
+  .listen{padding-right:16px}
+  .cover{padding-bottom:calc(36vw + 28px)}
+  .giant{font-size:44vw;bottom:-.2em}
+  .spread .folio{display:none}
+  .quote::before{font-size:84px}
+  .stamp{transform:none}
+}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header class="bar"><div id="read-bar" aria-hidden="true"></div><div class="in"><a class="brand" href="#top"><i>AI</i><span>데일리 브리핑</span></a>
+    <nav class="tab-nav">
+      <button class="tab-btn active" id="btn-ai" onclick="switchTab(this,'tab-ai')">AI 브리핑</button>
+      <button class="tab-btn" id="btn-it" onclick="switchTab(this,'tab-it')">국내 IT 동향</button>
+    </nav>
+</div></header>
+<main id="top">
+<div id="tab-ai" class="tab-pane active">
+<section class="cover ">
+  <div class="in">
+    <div class="meta"><span>2026.12.20 (일)</span><span>매일 아침 6시 · 3분 읽기</span></div>
+    <span class="sticker">오늘의 한 줄</span>
+    <h1><span>AI 업계가 '누가 우리 모델을 이용해 더 나은 AI를 만드는가'를 막기 시작했고, 음성 AI는 카메라까지 켠 채 경쟁한다.</span></h1><!--listen--><div class="listen"><button type="button" class="play" id="play-btn" aria-label="재생"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4.5v15l13-7.5z"/><path class="i-pause" d="M6 4.5h4.2v15H6zM13.8 4.5H18v15h-4.2z"/></svg></button><div class="ltxt"><b>오늘 브리핑 듣기</b><span class="time" id="play-time">0:00</span></div><div class="prog" id="play-prog"><i></i></div><audio src="ai_briefing_2026_12_20.mp3" preload="metadata"></audio></div><!--/listen-->
+  </div>
+  <div class="giant" aria-hidden="true">12.20<small>일</small></div>
+</section>
+<section class="toc"><div class="in"><h2>오늘의 기사 5건</h2><div class="row"><a href="#ai-1"><span class="n">1</span><span class="c">산업 동향</span><b>앤스로픽, 차기 Opus에 '빗장'... Claude로 AI 만드는 법은 못 묻는다</b></a><a href="#ai-2"><span class="n">2</span><span class="c">모델 릴리스</span><b>ChatGPT 음성이 카메라로 본다... GPT-Live-1.2, 유료 사용자 기본값으로</b></a><a href="#ai-3"><span class="n">3</span><span class="c">글로벌 이슈</span><b>미 FTC·DOJ '리버스 어크하이어도 반독점 심사 받아라'... AI 인재 영입 딜에 제동</b></a><a href="#ai-4"><span class="n">4</span><span class="c">제품 업데이트</span><b>ChatGPT 음성 컴퓨터 제어 '스카이다이브', 윈도우로 확대... 저렴한 요금제에도 한시 개방</b></a><a href="#ai-5"><span class="n">5</span><span class="c">글로벌 이슈</span><b>중국 AI 베끼기에 칼 빼든 앤스로픽... '기술 격차 불과 6~12개월'</b></a></div></div></section>
+
+<article class="spread" id="ai-1" style="--bg:#2335ff;--fg:#ffffff;--n:#3b4cff;--sb:#ffd400;--sf:#111111;--acc:#ffd400;--hl:transparent;--hlf:#ffd400">
+  <div class="big" aria-hidden="true">1</div>
+  <div class="in">
+    <div class="top"><span class="sticker">산업 동향</span><a class="src" href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85Z3lReGt3cDBZM3lSU3dJbHNDSTVzWk1jNWNBdjJ3YkdybGlQT2lhakl4NDdXdkJsY2tfeGVQZV8xcnJuQ0xNN1hHdkpTbHk4blV5cW5XVm5CUUNtbnFNMHY1WW5mRTA?oc=5" target="_blank" rel="noopener noreferrer">International Business Times 원문 보기 ↗</a><span class="folio"><b>01</b> / 05</span></div>
+    <h2>앤스로픽, 차기 Opus에 '빗장'... Claude로 AI 만드는 법은 못 묻는다</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>앤스로픽이 차기 <strong>Opus</strong> 모델에 안전장치를 확대하고, <strong>LLM 사전학습(pretraining) 연구</strong>를 Claude가 돕지 못하게 막겠다고 밝혔다. 위험할 수 있는 AI 발전 속도를 늦추려는 조치로 해석된다. 국내 매체들은 이를 'Claude를 활용한 경쟁사 AI 개발 제한', 'AI 자기개발에 제동'으로 전했다. 외신 가운데 한 곳은 제목에서 앤스로픽 자사 모델은 대상이 아니라고 짚었다.</p><p class="note"><b>참고</b>차단 범위와 적용 시점은 보도마다 표현이 달라 앤스로픽 공식 안내로 확인이 필요하다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>AI 모델이 다음 세대 AI를 만드는 데 쓰이는 일을 모델 제공사가 직접 제한하는 흐름이 시작됐다. 모델 성능 경쟁이 곧 안전·통제 정책 경쟁이기도 하다는 신호다. 이용약관과 기능 제한이 모델 선택 기준으로 커질 수 있다.</p></div><div class="stamp"><div class="lb">개발자에게 미치는 영향 <span class="chip">주의</span></div><p>Claude 출력으로 <strong>자체 모델을 학습·평가·증류</strong>하는 파이프라인이 있다면 앞으로 정책이나 응답 제한에 걸릴 수 있다. 일반 서비스 개발에는 당장 영향이 크지 않아 보이지만, <strong>합성 데이터 생성이나 모델 연구 용도</strong>는 약관 확인이 필요하다.</p><p class="try"><b>지금 해볼 것</b>팀이 Claude 출력을 모델 학습·평가·데이터 생성에 쓰는 곳이 있는지 목록으로 정리하고 이용약관과 비교해 보기</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="ai-2" style="--bg:#ffffff;--fg:#111111;--n:#f1f0ec;--sb:#ff3d1f;--sf:#ffffff;--acc:#ff3d1f;--hl:#ffd0c6;--hlf:#111111">
+  <div class="big" aria-hidden="true">2</div>
+  <div class="in">
+    <div class="top"><span class="sticker">모델 릴리스</span><a class="src" href="https://news.google.com/rss/articles/CBMigwFBVV95cUxNN2JTZk5PYXkxQUpZOGpuVDU3SWtxRmh6ZUZzS3piRS1DU2tTUzFmSk9Ubks3d09LaklYWmtFTDNiZk1mYmhaUkp4dTE1YmJFR1dXNFZvczZNcU5fazlpZzhuUnhvRmFOT1ZqdF9jbmhOYkZkTjQwUTlwNi04SnkwYWFRdw?oc=5" target="_blank" rel="noopener noreferrer">Pasquale Pillitteri 원문 보기 ↗</a><span class="folio"><b>02</b> / 05</span></div>
+    <h2>ChatGPT 음성이 카메라로 본다... GPT-Live-1.2, 유료 사용자 기본값으로</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>OpenAI가 <strong>GPT-Live-1.2</strong>를 내놓았다. ChatGPT Voice가 <strong>카메라를 통해 보면서</strong> 동시에 듣고 말할 수 있다. 이 카메라+음성 모드는 <strong>유료 사용자에게 기본값</strong>으로 적용된다. 일부 보도에 따르면 사용자가 묻지 않아도 먼저 말을 거는 동작도 한다.</p></div><div class="flow"><div class="lb">흐름 짚기</div><p class="fs">구글의 듣고·보고·말하는 동시 처리 공개에 이어 OpenAI도 카메라 음성을 기본값으로 올리며 멀티모달 음성 경쟁이 본격화됐다.</p><ol class="n2"><li><span class="d">12/18</span><a class="tt" href="ai_briefing_2026_12_18.html">구글 제미나이 라이브 듀플렉스 1</a></li><li class=now><span class="d">12/20</span><span class="tt">GPT-Live-1.2, 카메라 음성 기본값</span></li></ol></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>음성 비서의 기본 조건이 '듣고 말하기'에서 '보면서 듣고 말하기'로 올라갔다. 구글이 어제 공개한 듀플렉스 방식에 OpenAI가 하루 만에 맞불을 놓은 셈이다. 앞으로 AI 서비스는 화면·카메라 맥락을 전제로 설계될 가능성이 크다.</p></div><div class="stamp"><div class="lb">개발자에게 미치는 영향 <span class="chip">지켜보기</span></div><p>음성 인터페이스를 만드는 개발자라면 <strong>실시간 멀티모달 입력</strong>(영상+음성)이 사용자 기대 수준이 될 수 있다. 다만 이번 기사만으로는 개발자용 API 제공 여부를 알 수 없어, 제품 설계에 반영하기 전에 공개 범위를 지켜봐야 한다.</p><p class="try"><b>지금 해볼 것</b>유료 계정이 있다면 음성+카메라 모드로 에러 화면이나 화이트보드 설계도를 비추고 설명을 요청해 실제 쓸 만한지 확인해 보기</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="ai-3" style="--bg:#ffb6d3;--fg:#111111;--n:#ff9dc4;--sb:#111111;--sf:#ffffff;--acc:#111111;--hl:#ffffff;--hlf:#111111">
+  <div class="big" aria-hidden="true">3</div>
+  <div class="in">
+    <div class="top"><span class="sticker">글로벌 이슈</span><a class="src" href="https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust" target="_blank" rel="noopener noreferrer">The Verge 원문 보기 ↗</a><span class="folio"><b>03</b> / 05</span></div>
+    <h2>미 FTC·DOJ '리버스 어크하이어도 반독점 심사 받아라'... AI 인재 영입 딜에 제동</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>미국 연방거래위원회(<strong>FTC</strong>)와 법무부(<strong>DOJ</strong>)가 정책 성명을 내고, 한 회사가 다른 회사의 <strong>인력과 기술을 함께 가져가는 '리버스 어크하이어'</strong> 거래도 <strong>반독점 심사를 위해 신고해야 한다</strong>고 밝혔다. 이런 딜은 빅테크가 스타트업을 흡수하는 방식으로, 특히 AI 시대에 흔해졌다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>인수합병이 아니라는 형식으로 규제를 피해 온 '인재+기술 통째 영입' 방식이 공식 심사 대상이 됐다. AI 스타트업 엑시트 구조와 빅테크의 인재 확보 전략이 모두 영향을 받을 수 있다.</p></div><div class="stamp"><div class="lb">개발자에게 미치는 영향 <span class="chip">지켜보기</span></div><p>딜 구조가 바뀌면 <strong>스타트업 창업팀·핵심 인력이 빅테크로 빠지는 속도</strong>가 달라질 수 있다. 외부 AI 서비스나 SDK에 크게 기대는 팀은 그 공급사의 지배구조·인수 가능성도 의존성 리스크로 볼 필요가 있다.</p><p class="try"><b>지금 해볼 것</b>우리 서비스가 의존하는 외부 AI API·SDK 중 소규모 스타트업 제품을 골라 대체 가능한 선택지를 한 줄씩 메모해 두기</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="ai-4" style="--bg:#111111;--fg:#ffffff;--n:#1f1f1f;--sb:#ff3d1f;--sf:#ffffff;--acc:#ffb6d3;--hl:transparent;--hlf:#ffd400">
+  <div class="big" aria-hidden="true">4</div>
+  <div class="in">
+    <div class="top"><span class="sticker">제품 업데이트</span><a class="src" href="https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control" target="_blank" rel="noopener noreferrer">The Verge 원문 보기 ↗</a><span class="folio"><b>04</b> / 05</span></div>
+    <h2>ChatGPT 음성 컴퓨터 제어 '스카이다이브', 윈도우로 확대... 저렴한 요금제에도 한시 개방</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>OpenAI가 이번 주 맥OS에서 선보인 <strong>Skydive 음성 제어 모드</strong>를 <strong>ChatGPT 윈도우 데스크톱 앱</strong>에서도 쓸 수 있게 했다. 처음에는 Pro 요금제 전용이었으나, 이번에 <strong>더 저렴한 ChatGPT 요금제에도 적어도 한시적으로 개방</strong>했다.</p></div><div class="flow"><div class="lb">흐름 짚기</div><p class="fs">맥에서 사람보다 훨씬 빠르다고 주장하며 시작한 스카이다이브가 윈도우와 더 저렴한 요금제로 번지며 사용 범위가 커졌다.</p><ol class="n2"><li><span class="d">12/15</span><a class="tt" href="ai_briefing_2026_12_15.html">OpenAI 스카이다이브, 맥 직접 제어</a></li><li class=now><span class="d">12/20</span><span class="tt">스카이다이브 윈도우 확대·요금제 개방</span></li></ol></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>컴퓨터를 직접 조작하는 AI 에이전트가 맥에서 윈도우로, 최상위 요금제에서 일반 유료 요금제로 빠르게 넓어지고 있다. 업무용 PC 대부분이 윈도우이므로 기업 환경에서 쓰일 가능성도 함께 커진다.</p></div><div class="stamp"><div class="lb">개발자에게 미치는 영향 <span class="chip">주의</span></div><p>AI가 화면을 보고 앱을 조작하는 기능이 일반 유료 사용자까지 퍼지면 <strong>사내 PC에서 쓰이는 시나리오</strong>가 늘어난다. 개발 환경에서는 <strong>터미널·클라우드 콘솔·비밀키가 열린 창</strong> 같은 민감한 화면이 노출되지 않게 주의해야 한다.</p><p class="try"><b>지금 해볼 것</b>윈도우 PC가 있다면 민감 정보가 없는 새 작업 공간에서 Skydive로 파일 정리 같은 단순 작업을 시켜보고, 어떤 권한을 요구하는지 기록해 보기</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="ai-5" style="--bg:#ff3d1f;--fg:#111111;--n:#ff5e44;--sb:#111111;--sf:#ffffff;--acc:#ffffff;--hl:#ffd400;--hlf:#111111">
+  <div class="big" aria-hidden="true">5</div>
+  <div class="in">
+    <div class="top"><span class="sticker">글로벌 이슈</span><a class="src" href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QX0hZNGoxcFRLTjk5dGlBbzBYd184RDFuT0VKOEpKOThVNmN1cmhlclRYbjg5SU9TbjlDbHc5LVNOeGtJYW5rck5kY3dnRTJKQWEwN2x3cUk5MEnSAWBBVV95cUxOMHNxangzNmVQUnVudWNEOXpFemt3d0tYenBsdWNqWTFCd3B2bFJ0d2IzN3pZRWtQOUNhR200OS1OZEptQmplSFU4bGd6Q0ZXczE1OGFLbEN0cU81dHZKMjQ?oc=5" target="_blank" rel="noopener noreferrer">연합뉴스(Google 뉴스) 원문 보기 ↗</a><span class="folio"><b>05</b> / 05</span></div>
+    <h2>중국 AI 베끼기에 칼 빼든 앤스로픽... '기술 격차 불과 6~12개월'</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>앤스로픽이 <strong>중국 AI의 베끼기</strong>에 강경하게 대응하고 나섰다. 앤스로픽은 중국과 미국의 <strong>AI 기술 격차를 불과 6~12개월</strong>로 본다. 연합뉴스가 전했다.</p><p class="note"><b>참고</b>확인된 보도는 제목과 요약 수준이라, 구체적인 대응 조치는 원문 확인이 필요하다.</p></div><div class="flow"><div class="lb">흐름 짚기</div><p class="fs">WSJ가 짚은 싼 중국 모델로의 대이동이 이제 앤스로픽의 모방 대응과 '6~12개월 격차' 발언으로 이어지며 경쟁이 갈등 국면으로 넘어가고 있다.</p><ol class="n2"><li><span class="d">12/14</span><a class="tt" href="ai_briefing_2026_12_14.html">WSJ, 싼 중국 모델로 대이동</a></li><li class=now><span class="d">12/20</span><span class="tt">앤스로픽, 중국 AI 베끼기 대응</span></li></ol></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>선도 모델 업체가 후발 모델의 모방을 공개적으로 문제 삼는다는 것은 격차가 줄었다는 위기감의 표현이다. 모델 접근 제한과 약관 강화로 이어질 수 있어 '싸고 좋은 모델'의 선택지에도 영향을 줄 수 있다.</p></div><div class="stamp"><div class="lb">개발자에게 미치는 영향 <span class="chip">지켜보기</span></div><p>저렴한 중국 모델로 옮기려는 팀이 늘던 상황에서, 모방 논란과 접근 제한이 겹치면 <strong>특정 모델에 고정된 설계가 위험</strong>해질 수 있다. 모델을 교체할 수 있는 구조인지 점검할 만하다.</p><p class="try"><b>지금 해볼 것</b>우리 코드에서 모델 이름·엔드포인트가 하드코딩된 곳을 검색해 설정으로 분리 가능한지 확인해 보기</p></div></aside>
+    </div>
+  </div>
+</article>
+<section class="todo-sec"><div class="in"><span class="sticker">개발자 체크리스트</span><h2>오늘 해볼 것 5가지</h2><ul class="todo"><li><a href="#ai-1"><span class="k">01</span><span class="t">팀이 Claude 출력을 모델 학습·평가·데이터 생성에 쓰는 곳이 있는지 목록으로 정리하고 이용약관과 비교해 보기<small>산업 동향</small></span></a></li><li><a href="#ai-2"><span class="k">02</span><span class="t">유료 계정이 있다면 음성+카메라 모드로 에러 화면이나 화이트보드 설계도를 비추고 설명을 요청해 실제 쓸 만한지 확인해 보기<small>모델 릴리스</small></span></a></li><li><a href="#ai-3"><span class="k">03</span><span class="t">우리 서비스가 의존하는 외부 AI API·SDK 중 소규모 스타트업 제품을 골라 대체 가능한 선택지를 한 줄씩 메모해 두기<small>글로벌 이슈</small></span></a></li><li><a href="#ai-4"><span class="k">04</span><span class="t">윈도우 PC가 있다면 민감 정보가 없는 새 작업 공간에서 Skydive로 파일 정리 같은 단순 작업을 시켜보고, 어떤 권한을 요구하는지 기록해 보기<small>제품 업데이트</small></span></a></li><li><a href="#ai-5"><span class="k">05</span><span class="t">우리 코드에서 모델 이름·엔드포인트가 하드코딩된 곳을 검색해 설정으로 분리 가능한지 확인해 보기<small>글로벌 이슈</small></span></a></li></ul></div><div class="word" aria-hidden="true">TRY THIS</div></section>
+<section class="take"><div class="in"><h2>핵심<br>테이크어웨이</h2><ul><li><span>앤스로픽이 차기 Opus로 <strong>AI 개발 연구에 Claude를 쓰는 길</strong>을 좁히고 있다. 학습·증류에 쓰는 파이프라인은 <strong>약관 점검</strong>이 필요하다.</span></li><li><span>OpenAI와 구글 모두 <strong>카메라·화면을 보며 듣고 말하는 AI</strong>를 기본 기능으로 밀고 있다. 입력 방식이 음성·영상 중심으로 바뀔 준비를 해야 한다.</span></li><li><span><strong>컴퓨터를 직접 조작하는 에이전트</strong>는 윈도우와 저가 요금제로 확산 중이고, 미국은 <strong>리버스 어크하이어 반독점 심사</strong>로 AI 인재 영입 딜에도 제동을 걸었다.</span></li></ul></div></section>
+</div><!-- /tab-ai -->
+<div id="tab-it" class="tab-pane">
+<section class="cover it">
+  <div class="in">
+    <div class="meta"><span>2026.12.20 (일)</span><span>매일 아침 6시 · 3분 읽기</span></div>
+    <span class="sticker">국내 IT 회사 동향</span>
+    <h1><span>홈플러스 인수 선언과 BNK금융 자회사 CEO 인선 확정 등 연말 기업 지배구조·인사 움직임이 이어진 하루였습니다.</span></h1>
+  </div>
+  <div class="giant" aria-hidden="true">12.20<small>일</small></div>
+</section><section class="toc"><div class="in"><h2>오늘의 기사 2건</h2><div class="row"><a href="#it-1"><span class="n">1</span><span class="c">M&amp;A·인수합병</span><b>더와이즈 신철승 회장, 홈플러스 인수 선언…'부동산 먹튀 아니다'</b></a><a href="#it-2"><span class="n">2</span><span class="c">경영·인사</span><b>BNK금융 자회사 CEO 인선 확정…경남은행장 김태한 연임, BNK시스템 대표 배진호</b></a></div></div></section>
+<article class="spread" id="it-1" style="--bg:#2335ff;--fg:#ffffff;--n:#3b4cff;--sb:#ffd400;--sf:#111111;--acc:#ffd400;--hl:transparent;--hlf:#ffd400">
+  <div class="big" aria-hidden="true">1</div>
+  <div class="in">
+    <div class="top"><span class="sticker">M&amp;A·인수합병</span><a class="src" href="https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwNWRmUW1LNGRnQk5NbXVIMkJSNTg3bTlkWVNJRTlrTndyZTNaSy1oVVZuTnpfaG1NQzRqWVpFVFFiSkhYMlA4dG5UY0RVSWVUbDBRM0cwUnBobXBuMTNN?oc=5" target="_blank" rel="noopener noreferrer">저스트 이코노믹스 원문 보기 ↗</a><span class="folio"><b>01</b> / 02</span></div>
+    <h2>더와이즈 신철승 회장, 홈플러스 인수 선언…'부동산 먹튀 아니다'</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>신철승 <strong>더와이즈 회장</strong>이 <strong>홈플러스 인수</strong>를 공식적으로 선언했습니다. 신 회장은 '부동산 먹튀'라는 시각을 정면으로 부인하며 인수 의지를 밝힌 것으로 전해집니다.</p><p>이번 보도는 인수를 선언한 신 회장이 어떤 인물인지 짚는 인물 중심 기사입니다. 홈플러스 인수전에 새 인수 후보가 공개적으로 등장했다는 점이 핵심입니다.</p><p class="note"><b>참고</b>기사 제목과 요약만 확인되어 인수 금액·구조·일정 등은 확인되지 않았으며, 유통 업종 이슈라 IT 업계와의 직접 연관성은 제한적입니다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>홈플러스 인수 후보가 공개적으로 나서면서 매각 구도에 변화가 생겼습니다. 인수 의지를 밝히며 '부동산 먹튀' 논란을 먼저 부인한 점은, 인수 자금과 자산 활용 방식을 둘러싼 시장의 우려가 크다는 방증입니다. 오프라인 유통과 이커머스·디지털 전환이 맞물린 업계 재편 흐름에서 향후 인수 구조와 자금 조달 방식이 주목됩니다.</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="it-2" style="--bg:#ffffff;--fg:#111111;--n:#f1f0ec;--sb:#ff3d1f;--sf:#ffffff;--acc:#ff3d1f;--hl:#ffd0c6;--hlf:#111111">
+  <div class="big" aria-hidden="true">2</div>
+  <div class="in">
+    <div class="top"><span class="sticker">경영·인사</span><a class="src" href="https://news.google.com/rss/articles/CBMic0FVX3lxTFBNcWxUdGQyTkhfd3kxbVpxeEd2R1hCalA5SHFmNEpjWl9zSE1zOHJxc3dJQUY2ZlNZbmYwMzlTalFWUTBvMHZXYnJrRU9JdTR4andCS0xpcHl5UkZoblNrQU9nR1d2NXhIWnZnbWs1T29WWFXSAXdBVV95cUxOd05tX1Z4eVBwQmNPVHpybzNKOEx0Uks4ZUtxQUpiMEU5TlVkNlVFb0hnd25pWWhyMkxQb241c0U2djRHSThpMHAwYnNfeXFYSURHN1hiOTNma2pxUFpfeHFPSHNEQmRmM0poeDhFYW42OGNMRGM0dw?oc=5" target="_blank" rel="noopener noreferrer">스트레이트뉴스 원문 보기 ↗</a><span class="folio"><b>02</b> / 02</span></div>
+    <h2>BNK금융 자회사 CEO 인선 확정…경남은행장 김태한 연임, BNK시스템 대표 배진호</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p><strong>경남은행장</strong>에는 <strong>김태한</strong> 현 행장이 <strong>연임</strong>하는 것으로 결정됐습니다. IT 계열사인 <strong>BNK시스템 대표</strong>에는 <strong>배진호</strong>씨가 선임됐습니다.</p><p>앞서 [1213-1]에서 다룬 BNK금융 자회사 CEO 후보 확정 이후 구체적인 인선 결과가 나온 것으로, 은행과 금융 IT 계열사의 수장이 정해졌다는 점이 새로운 사실입니다.</p><p class="note"><b>참고</b>기사 제목과 요약만 확인되어 배진호 신임 대표의 경력과 임기, 나머지 자회사 인선 내용은 확인되지 않았습니다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>금융지주 자회사 CEO 인선에서 은행은 연임으로 연속성을, 금융 IT 계열사는 새 대표로 변화를 택한 모양새입니다. 금융권이 AI·디지털 전환 속에서 IT 계열사 리더십을 어떻게 가져갈지 보여주는 사례입니다. 연말 CEO 인사철 흐름([1216-2], [1215-5] 등)의 연장선에서 볼 수 있습니다.</p></div></aside>
+    </div>
+  </div>
+</article><section class="take"><div class="in"><h2>핵심<br>테이크어웨이</h2><ul><li><span><strong>홈플러스 인수전</strong>에 더와이즈 신철승 회장이 공식 도전장을 내밀며 매각 구도에 새로운 변수가 생겼습니다.</span></li><li><span>BNK금융 자회사 CEO 인선이 확정돼 <strong>경남은행장 김태한 연임</strong>, <strong>BNK시스템 대표 배진호</strong> 체제가 정해졌습니다.</span></li><li><span>대동 회생 신청 관련 기사 2건은 [1219-2]에서 이미 다룬 사안이고 새로운 사실이 확인되지 않아 이번 브리핑에서 제외했습니다.</span></li></ul></div></section>
+</div><!-- /tab-it -->
+</main>
+<footer class="footer"><div class="in"><span><b>AI 데일리 브리핑</b>바쁜 사람을 위한 3분 AI 뉴스</span><span>2026.12.20 (일) · © keyboard@kakao.com</span></div></footer>
+<script>
+{
+  function switchTab(btn, id) {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById(id).classList.add('active');
+    window.scrollTo({ top: 0 });
+    const au = document.querySelector('.listen audio');
+    if (au && id !== 'tab-ai') au.pause();
+  }
+  window.switchTab = switchTab;
+  const au = document.querySelector('.listen audio'), btn = document.getElementById('play-btn'),
+        prog = document.getElementById('play-prog'), time = document.getElementById('play-time');
+  const fmt = s => isFinite(s) ? Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0') : '0:00';
+  if (au && btn) {
+    btn.addEventListener('click', () => { au.paused ? au.play().catch(() => {}) : au.pause(); });
+    au.addEventListener('play', () => { btn.classList.add('on'); btn.setAttribute('aria-label', '일시정지'); });
+    au.addEventListener('pause', () => { btn.classList.remove('on'); btn.setAttribute('aria-label', '재생'); });
+    const tick = () => {
+      prog.firstChild.style.width = (au.duration ? au.currentTime / au.duration * 100 : 0) + '%';
+      time.textContent = au.currentTime ? fmt(au.currentTime) + ' / ' + fmt(au.duration) : fmt(au.duration);
+    };
+    au.addEventListener('timeupdate', tick); au.addEventListener('loadedmetadata', tick);
+    prog.addEventListener('click', e => {
+      const r = prog.getBoundingClientRect();
+      if (au.duration) au.currentTime = (e.clientX - r.left) / r.width * au.duration;
+    });
+  }
+  const bar = document.getElementById('read-bar');
+  if (bar) {
+    const upd = () => {
+      const h = document.documentElement.scrollHeight - innerHeight;
+      bar.style.transform = 'scaleX(' + (h > 0 ? scrollY / h : 0) + ')';
+    };
+    addEventListener('scroll', upd, { passive: true }); upd();
+  }
+}
+</script>
+</body>
+</html>

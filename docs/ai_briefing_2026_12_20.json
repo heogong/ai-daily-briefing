@@ -1,0 +1,121 @@
+{
+  "date": "2026.12.20 (일)",
+  "one_liner": "AI 업계가 '누가 우리 모델을 이용해 더 나은 AI를 만드는가'를 막기 시작했고, 음성 AI는 카메라까지 켠 채 경쟁한다.",
+  "news": [
+    {
+      "number": 1,
+      "category": "산업 동향",
+      "title": "앤스로픽, 차기 Opus에 '빗장'... Claude로 AI 만드는 법은 못 묻는다",
+      "body": "앤스로픽이 차기 **Opus** 모델에 안전장치를 확대하고, **LLM 사전학습(pretraining) 연구**를 Claude가 돕지 못하게 막겠다고 밝혔다. 위험할 수 있는 AI 발전 속도를 늦추려는 조치로 해석된다. 국내 매체들은 이를 'Claude를 활용한 경쟁사 AI 개발 제한', 'AI 자기개발에 제동'으로 전했다. 외신 가운데 한 곳은 제목에서 앤스로픽 자사 모델은 대상이 아니라고 짚었다.",
+      "note": "차단 범위와 적용 시점은 보도마다 표현이 달라 앤스로픽 공식 안내로 확인이 필요하다.",
+      "insight": "AI 모델이 다음 세대 AI를 만드는 데 쓰이는 일을 모델 제공사가 직접 제한하는 흐름이 시작됐다. 모델 성능 경쟁이 곧 안전·통제 정책 경쟁이기도 하다는 신호다. 이용약관과 기능 제한이 모델 선택 기준으로 커질 수 있다.",
+      "dev_tag": "[주의]",
+      "dev_impact": "Claude 출력으로 **자체 모델을 학습·평가·증류**하는 파이프라인이 있다면 앞으로 정책이나 응답 제한에 걸릴 수 있다. 일반 서비스 개발에는 당장 영향이 크지 않아 보이지만, **합성 데이터 생성이나 모델 연구 용도**는 약관 확인이 필요하다.",
+      "dev_try": "팀이 Claude 출력을 모델 학습·평가·데이터 생성에 쓰는 곳이 있는지 목록으로 정리하고 이용약관과 비교해 보기",
+      "source": "International Business Times",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85Z3lReGt3cDBZM3lSU3dJbHNDSTVzWk1jNWNBdjJ3YkdybGlQT2lhakl4NDdXdkJsY2tfeGVQZV8xcnJuQ0xNN1hHdkpTbHk4blV5cW5XVm5CUUNtbnFNMHY1WW5mRTA?oc=5"
+    },
+    {
+      "number": 2,
+      "category": "모델 릴리스",
+      "title": "ChatGPT 음성이 카메라로 본다... GPT-Live-1.2, 유료 사용자 기본값으로",
+      "body": "OpenAI가 **GPT-Live-1.2**를 내놓았다. ChatGPT Voice가 **카메라를 통해 보면서** 동시에 듣고 말할 수 있다. 이 카메라+음성 모드는 **유료 사용자에게 기본값**으로 적용된다. 일부 보도에 따르면 사용자가 묻지 않아도 먼저 말을 거는 동작도 한다.",
+      "note": "",
+      "insight": "음성 비서의 기본 조건이 '듣고 말하기'에서 '보면서 듣고 말하기'로 올라갔다. 구글이 어제 공개한 듀플렉스 방식에 OpenAI가 하루 만에 맞불을 놓은 셈이다. 앞으로 AI 서비스는 화면·카메라 맥락을 전제로 설계될 가능성이 크다.",
+      "dev_tag": "[지켜보기]",
+      "dev_impact": "음성 인터페이스를 만드는 개발자라면 **실시간 멀티모달 입력**(영상+음성)이 사용자 기대 수준이 될 수 있다. 다만 이번 기사만으로는 개발자용 API 제공 여부를 알 수 없어, 제품 설계에 반영하기 전에 공개 범위를 지켜봐야 한다.",
+      "dev_try": "유료 계정이 있다면 음성+카메라 모드로 에러 화면이나 화이트보드 설계도를 비추고 설명을 요청해 실제 쓸 만한지 확인해 보기",
+      "flow": {
+        "summary": "구글의 듣고·보고·말하는 동시 처리 공개에 이어 OpenAI도 카메라 음성을 기본값으로 올리며 멀티모달 음성 경쟁이 본격화됐다.",
+        "steps": [
+          {
+            "date": "12/18",
+            "title": "구글 제미나이 라이브 듀플렉스 1",
+            "page": "ai_briefing_2026_12_18.html"
+          },
+          {
+            "date": "12/20",
+            "title": "GPT-Live-1.2, 카메라 음성 기본값",
+            "now": true
+          }
+        ]
+      },
+      "source": "Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNN2JTZk5PYXkxQUpZOGpuVDU3SWtxRmh6ZUZzS3piRS1DU2tTUzFmSk9Ubks3d09LaklYWmtFTDNiZk1mYmhaUkp4dTE1YmJFR1dXNFZvczZNcU5fazlpZzhuUnhvRmFOT1ZqdF9jbmhOYkZkTjQwUTlwNi04SnkwYWFRdw?oc=5"
+    },
+    {
+      "number": 3,
+      "category": "글로벌 이슈",
+      "title": "미 FTC·DOJ '리버스 어크하이어도 반독점 심사 받아라'... AI 인재 영입 딜에 제동",
+      "body": "미국 연방거래위원회(**FTC**)와 법무부(**DOJ**)가 정책 성명을 내고, 한 회사가 다른 회사의 **인력과 기술을 함께 가져가는 '리버스 어크하이어'** 거래도 **반독점 심사를 위해 신고해야 한다**고 밝혔다. 이런 딜은 빅테크가 스타트업을 흡수하는 방식으로, 특히 AI 시대에 흔해졌다.",
+      "note": "",
+      "insight": "인수합병이 아니라는 형식으로 규제를 피해 온 '인재+기술 통째 영입' 방식이 공식 심사 대상이 됐다. AI 스타트업 엑시트 구조와 빅테크의 인재 확보 전략이 모두 영향을 받을 수 있다.",
+      "dev_tag": "[지켜보기]",
+      "dev_impact": "딜 구조가 바뀌면 **스타트업 창업팀·핵심 인력이 빅테크로 빠지는 속도**가 달라질 수 있다. 외부 AI 서비스나 SDK에 크게 기대는 팀은 그 공급사의 지배구조·인수 가능성도 의존성 리스크로 볼 필요가 있다.",
+      "dev_try": "우리 서비스가 의존하는 외부 AI API·SDK 중 소규모 스타트업 제품을 골라 대체 가능한 선택지를 한 줄씩 메모해 두기",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+    },
+    {
+      "number": 4,
+      "category": "제품 업데이트",
+      "title": "ChatGPT 음성 컴퓨터 제어 '스카이다이브', 윈도우로 확대... 저렴한 요금제에도 한시 개방",
+      "body": "OpenAI가 이번 주 맥OS에서 선보인 **Skydive 음성 제어 모드**를 **ChatGPT 윈도우 데스크톱 앱**에서도 쓸 수 있게 했다. 처음에는 Pro 요금제 전용이었으나, 이번에 **더 저렴한 ChatGPT 요금제에도 적어도 한시적으로 개방**했다.",
+      "note": "",
+      "insight": "컴퓨터를 직접 조작하는 AI 에이전트가 맥에서 윈도우로, 최상위 요금제에서 일반 유료 요금제로 빠르게 넓어지고 있다. 업무용 PC 대부분이 윈도우이므로 기업 환경에서 쓰일 가능성도 함께 커진다.",
+      "dev_tag": "[주의]",
+      "dev_impact": "AI가 화면을 보고 앱을 조작하는 기능이 일반 유료 사용자까지 퍼지면 **사내 PC에서 쓰이는 시나리오**가 늘어난다. 개발 환경에서는 **터미널·클라우드 콘솔·비밀키가 열린 창** 같은 민감한 화면이 노출되지 않게 주의해야 한다.",
+      "dev_try": "윈도우 PC가 있다면 민감 정보가 없는 새 작업 공간에서 Skydive로 파일 정리 같은 단순 작업을 시켜보고, 어떤 권한을 요구하는지 기록해 보기",
+      "flow": {
+        "summary": "맥에서 사람보다 훨씬 빠르다고 주장하며 시작한 스카이다이브가 윈도우와 더 저렴한 요금제로 번지며 사용 범위가 커졌다.",
+        "steps": [
+          {
+            "date": "12/15",
+            "title": "OpenAI 스카이다이브, 맥 직접 제어",
+            "page": "ai_briefing_2026_12_15.html"
+          },
+          {
+            "date": "12/20",
+            "title": "스카이다이브 윈도우 확대·요금제 개방",
+            "now": true
+          }
+        ]
+      },
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+    },
+    {
+      "number": 5,
+      "category": "글로벌 이슈",
+      "title": "중국 AI 베끼기에 칼 빼든 앤스로픽... '기술 격차 불과 6~12개월'",
+      "body": "앤스로픽이 **중국 AI의 베끼기**에 강경하게 대응하고 나섰다. 앤스로픽은 중국과 미국의 **AI 기술 격차를 불과 6~12개월**로 본다. 연합뉴스가 전했다.",
+      "note": "확인된 보도는 제목과 요약 수준이라, 구체적인 대응 조치는 원문 확인이 필요하다.",
+      "insight": "선도 모델 업체가 후발 모델의 모방을 공개적으로 문제 삼는다는 것은 격차가 줄었다는 위기감의 표현이다. 모델 접근 제한과 약관 강화로 이어질 수 있어 '싸고 좋은 모델'의 선택지에도 영향을 줄 수 있다.",
+      "dev_tag": "[지켜보기]",
+      "dev_impact": "저렴한 중국 모델로 옮기려는 팀이 늘던 상황에서, 모방 논란과 접근 제한이 겹치면 **특정 모델에 고정된 설계가 위험**해질 수 있다. 모델을 교체할 수 있는 구조인지 점검할 만하다.",
+      "dev_try": "우리 코드에서 모델 이름·엔드포인트가 하드코딩된 곳을 검색해 설정으로 분리 가능한지 확인해 보기",
+      "flow": {
+        "summary": "WSJ가 짚은 싼 중국 모델로의 대이동이 이제 앤스로픽의 모방 대응과 '6~12개월 격차' 발언으로 이어지며 경쟁이 갈등 국면으로 넘어가고 있다.",
+        "steps": [
+          {
+            "date": "12/14",
+            "title": "WSJ, 싼 중국 모델로 대이동",
+            "page": "ai_briefing_2026_12_14.html"
+          },
+          {
+            "date": "12/20",
+            "title": "앤스로픽, 중국 AI 베끼기 대응",
+            "now": true
+          }
+        ]
+      },
+      "source": "연합뉴스(Google 뉴스)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QX0hZNGoxcFRLTjk5dGlBbzBYd184RDFuT0VKOEpKOThVNmN1cmhlclRYbjg5SU9TbjlDbHc5LVNOeGtJYW5rck5kY3dnRTJKQWEwN2x3cUk5MEnSAWBBVV95cUxOMHNxangzNmVQUnVudWNEOXpFemt3d0tYenBsdWNqWTFCd3B2bFJ0d2IzN3pZRWtQOUNhR200OS1OZEptQmplSFU4bGd6Q0ZXczE1OGFLbEN0cU81dHZKMjQ?oc=5"
+    }
+  ],
+  "takeaways": [
+    "앤스로픽이 차기 Opus로 **AI 개발 연구에 Claude를 쓰는 길**을 좁히고 있다. 학습·증류에 쓰는 파이프라인은 **약관 점검**이 필요하다.",
+    "OpenAI와 구글 모두 **카메라·화면을 보며 듣고 말하는 AI**를 기본 기능으로 밀고 있다. 입력 방식이 음성·영상 중심으로 바뀔 준비를 해야 한다.",
+    "**컴퓨터를 직접 조작하는 에이전트**는 윈도우와 저가 요금제로 확산 중이고, 미국은 **리버스 어크하이어 반독점 심사**로 AI 인재 영입 딜에도 제동을 걸었다."
+  ]
+}
