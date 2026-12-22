@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#111111">
+<meta name="color-scheme" content="light">
+<title>AI Daily Briefing — 2026.12.23 (수)</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:title" content="AI Daily Briefing — 2026.12.23 (수)">
+<meta property="og:description" content="AI 칩 수출 규제는 법안으로 굳어지고, 에이전트끼리 대화하기 시작했고, 검색 AI는 웹사이트 방문자를 줄이고 있습니다.">
+<meta property="og:image" content="og-image.png">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111111;--paper:#ffffff;--yellow:#ffd400;--tomato:#ff3d1f;--cobalt:#2335ff;--pink:#ffb6d3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:60px;background:var(--ink)}
+body{margin:0;background:var(--paper);color:var(--ink);overflow-x:clip;
+  font:16px/1.75 "Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+  word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+p{margin:0}a{color:inherit}
+h1,h2,h3{margin:0;font-weight:900;letter-spacing:-.045em}
+.in{position:relative;z-index:1;max-width:1280px;margin:0 auto;padding-left:max(5vw,20px);padding-right:max(5vw,20px)}
+
+/* 상단 막대 */
+.bar{position:sticky;top:0;z-index:60;background:var(--ink);color:#fff}
+.bar .in{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:15px;letter-spacing:-.02em}
+.brand i{font-style:normal;font-family:Archivo,sans-serif;font-weight:900;font-size:13px;background:var(--yellow);color:var(--ink);
+  padding:4px 7px 3px;border-radius:4px;transform:rotate(-6deg)}
+.tab-nav{display:flex;gap:4px}
+.tab-btn{font:inherit;font-size:14px;font-weight:800;color:#bdbdbd;background:none;border:0;border-radius:999px;
+  padding:0 14px;min-height:38px;cursor:pointer}
+.tab-btn.active{background:var(--yellow);color:var(--ink)}
+.tab-btn:focus-visible{outline:2px solid var(--yellow);outline-offset:2px}
+.tab-pane{display:none}.tab-pane.active{display:block}
+#read-bar{position:absolute;left:0;right:0;bottom:-3px;height:3px;background:var(--yellow);transform:scaleX(0);transform-origin:0 50%}
+a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+
+/* 표지 */
+.cover{position:relative;overflow:hidden;background:var(--yellow);color:var(--ink);
+  padding:clamp(28px,4vw,48px) 0 clamp(190px,30.5vw,460px)}
+.cover.it{background:var(--cobalt);color:#fff}
+.cover .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;font-size:14px;font-weight:700;
+  border-top:3px solid currentColor;padding-top:12px}
+.sticker{display:inline-block;font-size:15px;font-weight:900;letter-spacing:-.02em;padding:7px 14px 6px;
+  background:var(--ink);color:#fff;transform:rotate(-3deg);transform-origin:left center}
+.cover .sticker{margin:clamp(32px,5vw,72px) 0 22px;background:var(--tomato);color:#fff;font-size:17px}
+.cover h1{font-size:clamp(34px,5.6vw,80px);line-height:1.2;max-width:15em}
+.cover h1 span{background:var(--paper);color:var(--ink);padding:0 .14em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.cover.it h1 span{background:var(--ink);color:#fff}
+.giant{position:absolute;left:-.04em;bottom:-.2em;z-index:0;font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;
+  font-size:clamp(200px,40vw,600px);line-height:.86;letter-spacing:-.025em;color:var(--ink);white-space:nowrap;
+  pointer-events:none;user-select:none}
+.cover.it .giant{color:#3b4cff}
+.giant small{font-size:.2em;letter-spacing:-.03em;margin-left:.2em;vertical-align:2.1em}
+
+/* 오디오 */
+.listen{display:flex;align-items:center;gap:14px;margin-top:32px;max-width:460px;background:var(--ink);color:#fff;
+  border-radius:999px;padding:8px 22px 8px 8px}
+.play{flex:none;width:48px;height:48px;border-radius:50%;border:0;background:var(--yellow);color:var(--ink);cursor:pointer;
+  display:grid;place-items:center}
+.play svg{width:20px;height:20px;fill:currentColor}
+.play .i-pause,.play.on .i-play{display:none}.play.on .i-pause{display:inline}
+.play:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.ltxt{display:flex;flex-direction:column;line-height:1.3;flex:none}
+.ltxt b{font-size:14px}.ltxt span{font-size:12.5px;color:#bdbdbd;font-variant-numeric:tabular-nums}
+.prog{flex:1;height:6px;border-radius:3px;background:#333;cursor:pointer;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--yellow)}
+
+/* 차례 */
+.toc{background:var(--ink);color:#fff;padding:clamp(40px,5vw,64px) 0}
+.toc h2{font-size:15px;font-weight:800;color:#bdbdbd;letter-spacing:-.01em;margin-bottom:20px}
+.toc .row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0}
+.toc a{display:block;text-decoration:none;padding:18px 22px 22px 0;border-top:3px solid #fff;margin-right:22px}
+.toc a:last-child{margin-right:0}
+.toc .n{display:block;font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;font-size:72px;line-height:.9;color:var(--yellow);
+  letter-spacing:-.01em;margin-bottom:14px}
+.toc a:nth-child(2) .n{color:var(--tomato)}.toc a:nth-child(3) .n{color:var(--pink)}
+.toc a:nth-child(4) .n{color:#7d89ff}.toc a:nth-child(5) .n{color:#fff}
+.toc .c{display:block;font-size:12.5px;font-weight:700;color:#9a9a9a;margin-bottom:6px}
+.toc b{display:block;font-size:16px;line-height:1.5;letter-spacing:-.02em}
+.toc a:hover b{text-decoration:underline;text-underline-offset:4px}
+
+/* 기사 지면 */
+.spread{position:relative;overflow:hidden;background:var(--bg);color:var(--fg);padding:clamp(56px,8vw,120px) 0}
+.spread .big{position:absolute;left:calc(max(5vw,20px) - .03em);bottom:-.13em;z-index:0;font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;
+  font-size:clamp(260px,40vw,580px);line-height:.86;letter-spacing:-.03em;color:var(--n);pointer-events:none;user-select:none}
+.spread .top{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-bottom:clamp(28px,3.4vw,44px);border-top:3px solid currentColor;padding-top:18px}
+.spread .folio{margin-left:auto;font-family:Archivo,sans-serif;font-weight:700;font-size:13px;letter-spacing:.06em}
+.spread .folio b{font-weight:900}
+.spread .sticker{background:var(--sb);color:var(--sf)}
+.spread .src{font-size:14px;font-weight:700;text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:1px}
+.spread .src:hover{opacity:.7}
+.spread h2{font-size:clamp(34px,5.4vw,78px);line-height:1.12;max-width:13.5em}
+.spread .cols{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px 64px;margin-top:clamp(36px,5vw,64px)}
+.body{font-size:17.5px;line-height:1.85;font-weight:450;max-width:36em}
+.body p+p{margin-top:1.05em}
+.body p:first-child{font-size:clamp(19px,1.7vw,21px);line-height:1.7;font-weight:650;letter-spacing:-.02em}
+.body strong{font-weight:800;color:var(--hlf);background:linear-gradient(transparent 58%,var(--hl) 58%);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.note{margin-top:24px;padding-top:14px;border-top:1px solid currentColor;font-size:14px;line-height:1.7;opacity:.8}
+.note b{margin-right:6px}
+.quote::before{content:"\201C";display:block;height:.46em;margin:-.04em 0 18px -.04em;font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;
+  font-size:104px;line-height:.8;color:var(--acc)}
+.quote .lb{display:inline-block;font-size:13.5px;font-weight:900;letter-spacing:-.01em;border-bottom:2px solid currentColor;padding-bottom:2px;margin-bottom:14px}
+.quote p{font-size:clamp(20px,2.1vw,25px);line-height:1.55;font-weight:800;letter-spacing:-.03em}
+
+/* 개발자에게 미치는 영향 */
+.stamp{margin-top:36px;border:3px solid currentColor;padding:20px 22px;transform:rotate(-1deg)}
+.stamp .lb{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font-size:14px;font-weight:900;margin-bottom:10px}
+.chip{font-size:12.5px;font-weight:800;background:var(--fg);color:var(--bg);padding:2px 9px}
+.stamp p{font-size:16px;line-height:1.8;font-weight:500}
+.stamp .try{margin-top:14px;padding-top:12px;border-top:2px dashed currentColor;font-weight:700}
+.stamp .try b{display:block;font-size:13px;font-weight:900;margin-bottom:2px}
+
+/* 흐름 짚기 */
+.flow{margin-top:clamp(36px,4vw,52px);max-width:36em;position:relative}
+.flow .lb{display:inline-block;font-size:13.5px;font-weight:900;border-bottom:2px solid currentColor;padding-bottom:2px;margin-bottom:12px}
+.flow .fs{font-size:16.5px;line-height:1.7;font-weight:700;letter-spacing:-.02em;margin-bottom:18px}
+.flow ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid currentColor}
+.flow ol.n3{grid-template-columns:repeat(3,minmax(0,1fr))}.flow ol.n2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.flow li{position:relative;padding:16px 14px 0 0;font-size:14px;line-height:1.5}
+.flow li::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid currentColor}
+.flow li.now::before{background:var(--acc);border-color:var(--acc)}
+.flow .d{display:block;font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;font-size:22px;line-height:1;margin-bottom:6px;opacity:.6}
+.flow li.now .d{opacity:1;color:var(--acc)}
+.flow li.now .tt{font-weight:800}
+.flow a.tt{text-decoration:none;border-bottom:1px solid transparent}
+.flow a.tt:hover{border-bottom-color:currentColor}
+
+/* 개발자 체크리스트 */
+.todo-sec{background:var(--paper);padding:clamp(64px,9vw,128px) 0 0;position:relative;overflow:hidden}
+.todo-sec .sticker{background:var(--cobalt);color:#fff}
+.todo-sec h2{font-size:clamp(34px,5vw,64px);line-height:1.1;margin:22px 0 clamp(24px,3vw,40px)}
+.todo-sec .word{display:block;margin:clamp(40px,6vw,88px) 0 -.2em -.04em;font-family:Archivo,sans-serif;font-weight:900;
+  font-size:clamp(84px,21vw,310px);line-height:1;letter-spacing:-.06em;color:#f0f0ec;white-space:nowrap;pointer-events:none;user-select:none}
+.todo{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.todo a{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;text-decoration:none;border-top:3px solid var(--ink);padding:18px 0 24px}
+.todo .k{font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;font-size:44px;line-height:.9;color:var(--cobalt)}
+.todo .t{font-size:18px;line-height:1.6;font-weight:700;letter-spacing:-.02em}
+.todo .t strong{font-weight:900}
+.todo small{display:block;margin-top:6px;font-size:13px;font-weight:700;color:#777}
+.todo a:hover .t{text-decoration:underline;text-underline-offset:4px}
+
+/* 테이크어웨이 */
+.take{background:var(--tomato);color:var(--ink);padding:clamp(64px,9vw,128px) 0}
+.take h2{font-size:clamp(40px,7vw,96px);line-height:1.02;margin-bottom:36px}
+.take ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.take li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;border-top:3px solid var(--ink);padding:20px 0 28px;
+  font-size:18px;line-height:1.65;font-weight:600}
+.take li::before{content:"\2192";font-family:Archivo,sans-serif;font-weight:900;font-size:22px;line-height:1.3}
+.take strong{font-weight:900;background:var(--ink);color:#fff;padding:0 .12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+
+.footer{background:var(--ink);color:#9a9a9a;padding:36px 0 56px;font-size:13px}
+.footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+.footer b{color:#fff;font-size:17px;margin-right:10px;letter-spacing:-.03em}
+.empty{padding:120px 0;text-align:center}
+
+@media (max-width:1000px){
+  .toc .row{grid-template-columns:minmax(0,1fr)}
+  .toc a{margin-right:0;display:grid;grid-template-columns:72px minmax(0,1fr);column-gap:16px;padding:16px 0}
+  .toc .n{grid-row:span 2;font-size:44px;margin:0}
+  .spread .cols{grid-template-columns:minmax(0,1fr)}
+  .take ul,.todo{grid-template-columns:minmax(0,1fr)}
+  .flow ol,.flow ol.n2,.flow ol.n3{grid-template-columns:minmax(0,1fr);border-top:0;border-left:2px solid currentColor;margin-left:6px}
+  .flow li{padding:0 0 16px 22px}
+  .flow li::before{top:2px;left:-7px}
+}
+@media (max-width:600px){
+  .brand span{display:none}
+  .tab-btn{padding:0 12px;font-size:13.5px}
+  .listen{padding-right:16px}
+  .cover{padding-bottom:calc(36vw + 28px)}
+  .giant{font-size:44vw;bottom:-.2em}
+  .spread .folio{display:none}
+  .quote::before{font-size:84px}
+  .stamp{transform:none}
+}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header class="bar"><div id="read-bar" aria-hidden="true"></div><div class="in"><a class="brand" href="#top"><i>AI</i><span>데일리 브리핑</span></a>
+    <nav class="tab-nav">
+      <button class="tab-btn active" id="btn-ai" onclick="switchTab(this,'tab-ai')">AI 브리핑</button>
+      <button class="tab-btn" id="btn-it" onclick="switchTab(this,'tab-it')">국내 IT 동향</button>
+    </nav>
+</div></header>
+<main id="top">
+<div id="tab-ai" class="tab-pane active">
+<section class="cover ">
+  <div class="in">
+    <div class="meta"><span>2026.12.23 (수)</span><span>매일 아침 6시 · 3분 읽기</span></div>
+    <span class="sticker">오늘의 한 줄</span>
+    <h1><span>AI 칩 수출 규제는 법안으로 굳어지고, 에이전트끼리 대화하기 시작했고, 검색 AI는 웹사이트 방문자를 줄이고 있습니다.</span></h1><!--listen--><div class="listen"><button type="button" class="play" id="play-btn" aria-label="재생"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4.5v15l13-7.5z"/><path class="i-pause" d="M6 4.5h4.2v15H6zM13.8 4.5H18v15h-4.2z"/></svg></button><div class="ltxt"><b>오늘 브리핑 듣기</b><span class="time" id="play-time">0:00</span></div><div class="prog" id="play-prog"><i></i></div><audio src="ai_briefing_2026_12_23.mp3" preload="metadata"></audio></div><!--/listen-->
+  </div>
+  <div class="giant" aria-hidden="true">12.23<small>수</small></div>
+</section>
+<section class="toc"><div class="in"><h2>오늘의 기사 5건</h2><div class="row"><a href="#ai-1"><span class="n">1</span><span class="c">글로벌 이슈</span><b>엔비디아 스캔들이 美 의회를 움직였다... 칩 수출 통제 법안 3건, 찬성 331 대 반대 0으로 트럼프 책상에</b></a><a href="#ai-2"><span class="n">2</span><span class="c">제품 업데이트</span><b>메타 '뮤즈'끼리 대화한다... 가족·친구·동료의 AI 에이전트가 뒤에서 일정과 정보를 맞춘다</b></a><a href="#ai-3"><span class="n">3</span><span class="c">산업 동향</span><b>구글이 인정했다... 'AI 검색 때문에 웹사이트 찾는 사람이 훨씬 줄었다'</b></a><a href="#ai-4"><span class="n">4</span><span class="c">산업 동향</span><b>'국가 대표 AI' 후보 업스테이지마저 뚫렸다... AI 강국 구상에 보안 경고등</b></a><a href="#ai-5"><span class="n">5</span><span class="c">글로벌 이슈</span><b>수학자들이 OpenAI에 요구했다... '풀었다면 풀이 과정을 보여달라'</b></a></div></div></section>
+
+<article class="spread" id="ai-1" style="--bg:#2335ff;--fg:#ffffff;--n:#3b4cff;--sb:#ffd400;--sf:#111111;--acc:#ffd400;--hl:transparent;--hlf:#ffd400">
+  <div class="big" aria-hidden="true">1</div>
+  <div class="in">
+    <div class="top"><span class="sticker">글로벌 이슈</span><a class="src" href="https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia" target="_blank" rel="noopener noreferrer">The Verge 원문 보기 ↗</a><span class="folio"><b>01</b> / 05</span></div>
+    <h2>엔비디아 스캔들이 美 의회를 움직였다... 칩 수출 통제 법안 3건, 찬성 331 대 반대 0으로 트럼프 책상에</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>미국 의회가 <strong>칩 수출 통제 법안 3건</strong>을 도널드 트럼프 대통령에게 넘겼습니다. 엔비디아에서 터진 대규모 보안 스캔들이 연말 의회를 한목소리로 묶은 결과입니다. 하원은 월요일 <strong>331 대 0</strong>으로 <strong>AI OVERWATCH Act</strong>, <strong>MATCH Act</strong> 등이 포함된 패키지를 통과시켰습니다.</p><p>찬성 331표에 반대가 한 표도 없었다는 점이 눈에 띕니다. 여야 구분 없이 칩 수출 관리 강화에 합의했다는 뜻입니다. 이제 남은 절차는 대통령의 서명입니다.</p><p class="note"><b>참고</b>스캔들의 구체적인 내용과 법안별 세부 조항은 요약에 나오지 않아 원문 확인이 필요하다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>AI 칩 수출 통제가 행정부 재량 수준을 넘어 <strong>의회 입법으로 제도화</strong>되는 단계에 들어섰습니다. 법으로 굳어지면 정권이 바뀌어도 쉽게 되돌리기 어렵습니다. 칩을 만드는 기업, 클라우드 사업자, 칩을 사 쓰는 기업 모두 규정 준수 부담이 커질 수 있습니다.</p></div><div class="stamp"><div class="lb">개발자에게 미치는 영향 <span class="chip">주의</span></div><p>당장 코드가 바뀌는 건 아니지만 <strong>GPU 조달과 해외 리전 사용 계획</strong>은 영향을 받을 수 있습니다. 해외 사업장이나 해외 고객이 있는 팀은 어느 리전의 어떤 가속기에 워크로드를 올릴지 규제 리스크를 함께 봐야 합니다. 서명 이후 시행 범위가 확정되면 클라우드 사업자의 약관과 공지가 바뀔 수 있습니다.</p><p class="try"><b>지금 해볼 것</b>우리 서비스가 쓰는 GPU 인스턴스와 클라우드 리전 목록을 정리해 두고, 특정 리전이 막힐 때 옮길 대체 후보를 한 줄씩 적어 보기</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="ai-2" style="--bg:#ffffff;--fg:#111111;--n:#f1f0ec;--sb:#ff3d1f;--sf:#ffffff;--acc:#ff3d1f;--hl:#ffd0c6;--hlf:#111111">
+  <div class="big" aria-hidden="true">2</div>
+  <div class="in">
+    <div class="top"><span class="sticker">제품 업데이트</span><a class="src" href="https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces" target="_blank" rel="noopener noreferrer">The Verge 원문 보기 ↗</a><span class="folio"><b>02</b> / 05</span></div>
+    <h2>메타 '뮤즈'끼리 대화한다... 가족·친구·동료의 AI 에이전트가 뒤에서 일정과 정보를 맞춘다</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>메타가 자사 <strong>Muse 에이전트</strong>끼리 소통하고 공동 목표를 위해 협업하는 기능을 내놨습니다. 새로 발표된 <strong>Muse Network</strong>를 쓰면 내 개인 Muse가 가족, 친구, 동료가 가진 Muse와 연결됩니다.</p><p>연결된 에이전트들은 백그라운드에서 조율하고 정보를 교환해 양쪽이 같은 내용을 파악하도록 맞춥니다. 사람이 일일이 메시지를 주고받지 않아도 에이전트끼리 먼저 조율해 두는 방식입니다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>AI 비서의 경쟁 축이 <strong>한 사람을 돕는 에이전트에서 에이전트끼리 협업하는 네트워크</strong>로 옮겨가고 있습니다. 서로 다른 사람의 에이전트가 정보를 주고받으려면 <strong>권한, 공유 범위, 신원 확인</strong> 문제가 따라옵니다. 이 문제를 어떻게 풀지가 앞으로의 쟁점입니다.</p></div><div class="stamp"><div class="lb">개발자에게 미치는 영향 <span class="chip">지켜보기</span></div><p>에이전트가 사람이 아니라 <strong>다른 에이전트를 상대</strong>하는 구조가 소비자 제품에 들어왔습니다. 앞으로 서비스가 마주할 호출 주체가 사용자 앱이 아니라 누군가의 에이전트일 수 있습니다. 외부 개발자용 API가 열릴지는 기사에 나오지 않았으므로 지켜봐야 합니다.</p><p class="try"><b>지금 해볼 것</b>내가 만든 서비스를 에이전트가 대신 호출한다고 가정하고, 인증과 권한 범위가 사람 사용자 기준으로만 설계돼 있지 않은지 점검해 보기</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="ai-3" style="--bg:#ffb6d3;--fg:#111111;--n:#ff9dc4;--sb:#111111;--sf:#ffffff;--acc:#111111;--hl:#ffffff;--hlf:#111111">
+  <div class="big" aria-hidden="true">3</div>
+  <div class="in">
+    <div class="top"><span class="sticker">산업 동향</span><a class="src" href="https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites" target="_blank" rel="noopener noreferrer">The Verge 원문 보기 ↗</a><span class="folio"><b>03</b> / 05</span></div>
+    <h2>구글이 인정했다... 'AI 검색 때문에 웹사이트 찾는 사람이 훨씬 줄었다'</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>구글이 AI 검색 기능이 정보를 가져오는 퍼블리셔와 웹사이트의 <strong>트래픽을 실제로 줄이고 있다</strong>고 인정했습니다. 12월 15일 올라온 구글 클라우드 블로그 글에서 구글 담당자 비노드 무랄리다르와 마이크 핸슨이 '<strong>훨씬 적은 사람들</strong>이 출처 링크를 클릭한다'고 썼습니다.</p><p>이 글은 현재 <strong>삭제된 상태</strong>입니다. 서치 엔진 라운드테이블이 삭제 전에 발견해 알려졌습니다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>AI 검색이 답을 직접 보여주면서 웹 생태계의 <strong>방문 기반 수익 구조</strong>가 흔들리고 있다는 점을 구글 스스로 시인한 셈입니다. 콘텐츠 사이트, 커머스, 문서 사이트는 검색 유입에 의존하는 모델을 다시 점검해야 합니다. 글이 삭제된 점은 이 주제가 민감하다는 신호로도 읽힙니다.</p></div><div class="stamp"><div class="lb">개발자에게 미치는 영향 <span class="chip">공부해 둘 것</span></div><p>블로그, 문서 사이트, 커머스처럼 <strong>검색 유입에 기대는 서비스</strong>를 운영한다면 방문자 수치가 AI 검색 영향으로 바뀔 수 있습니다. 유입 감소가 서비스 문제인지 검색 환경 변화인지 구분하려면 유입 경로별 지표를 따로 볼 수 있어야 합니다. 분석 대시보드와 트래킹 설계가 앞으로 더 중요해집니다.</p><p class="try"><b>지금 해볼 것</b>운영 중인 사이트의 최근 3개월 검색 유입 추이를 유입 경로별로 뽑아 보고, 급감한 페이지가 있는지 확인하기</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="ai-4" style="--bg:#111111;--fg:#ffffff;--n:#1f1f1f;--sb:#ff3d1f;--sf:#ffffff;--acc:#ffb6d3;--hl:transparent;--hlf:#ffd400">
+  <div class="big" aria-hidden="true">4</div>
+  <div class="in">
+    <div class="top"><span class="sticker">산업 동향</span><a class="src" href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xOXFVWVlaNGI0ZTVfS1VoZU9fRXVXdGNwd3h3dVk1ejV5R3dQT0YtNGU0MDJhN3pNWDFtQ05nSDZBbGFhWTJoeFEzYVdnbmRiRkdfWXJFenhTMENiZnNtM2k3VnI?oc=5" target="_blank" rel="noopener noreferrer">ppss.kr (Google 뉴스) 원문 보기 ↗</a><span class="folio"><b>04</b> / 05</span></div>
+    <h2>'국가 대표 AI' 후보 업스테이지마저 뚫렸다... AI 강국 구상에 보안 경고등</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>국가 대표 AI 후보 기업으로 꼽히는 <strong>업스테이지가 보안 침해를 당했다</strong>는 보도가 나왔습니다. 매체는 'AI 강국'을 꿈꾸는 대한민국의 대표 후보마저 뚫렸다는 점을 제목으로 내세웠습니다.</p><p>업스테이지는 국내 독자 AI 모델 개발을 이끄는 기업 중 하나로 거론되는 곳입니다. 대표 후보 기업의 보안 사고는 국내 AI 산업 전반의 보안 수준을 묻는 사건이 됐습니다.</p><p class="note"><b>참고</b>제목 중심으로 확인된 내용이라 침해 경로, 유출 범위, 업스테이지의 공식 입장은 원문 확인이 필요하다.</p></div><div class="flow"><div class="lb">흐름 짚기</div><p class="fs">칩 효율로 비용 경쟁력을 앞세우던 업스테이지가 이번에는 보안 사고로 거론됐습니다.</p><ol class="n2"><li><span class="d">12/17</span><a class="tt" href="ai_briefing_2026_12_17.html">업스테이지, 퓨리오사 칩 토큰비 절반</a></li><li class=now><span class="d">12/23</span><span class="tt">업스테이지 보안 침해 보도</span></li></ol></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>국가 차원의 AI 경쟁이 <strong>모델 성능과 인프라 투자</strong> 중심으로 흘러왔다면, 이번 사건은 <strong>보안이 경쟁력의 일부</strong>라는 점을 일깨웁니다. 정부 지원을 받는 대표 기업이 공격 대상이 되면 공공·기업 고객의 신뢰와 도입 결정에도 영향을 줄 수 있습니다.</p></div><div class="stamp"><div class="lb">개발자에게 미치는 영향 <span class="chip">주의</span></div><p>AI 서비스를 만드는 팀이라면 <strong>API 키, 학습·평가 데이터, 프롬프트 로그</strong> 같은 자산이 공격 표적이 될 수 있다는 점을 다시 확인해야 합니다. 외부 모델 제공사나 솔루션 업체를 쓰는 경우, 그쪽에서 사고가 나도 내 데이터가 어디까지 노출되는지 알아야 합니다. 구체적인 피해 범위는 추가 보도를 봐야 합니다.</p><p class="try"><b>지금 해볼 것</b>우리 서비스가 외부 AI 업체에 보내는 데이터 항목을 나열하고, 민감 정보가 섞여 있는지 확인하기</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="ai-5" style="--bg:#ff3d1f;--fg:#111111;--n:#ff5e44;--sb:#111111;--sf:#ffffff;--acc:#ffffff;--hl:#ffd400;--hlf:#111111">
+  <div class="big" aria-hidden="true">5</div>
+  <div class="in">
+    <div class="top"><span class="sticker">글로벌 이슈</span><a class="src" href="https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize" target="_blank" rel="noopener noreferrer">The Verge 원문 보기 ↗</a><span class="folio"><b>05</b> / 05</span></div>
+    <h2>수학자들이 OpenAI에 요구했다... '풀었다면 풀이 과정을 보여달라'</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>수학자들이 OpenAI에 <strong>증명 과정을 공개하라</strong>고 요구하고 나섰습니다. OpenAI와 앤스로픽은 세계에서 가장 큰 수학 난제 일부를 풀었다고 주장하지만, 수학계의 기본 원칙인 '<strong>풀이 과정을 보여준다</strong>'를 따르는 데는 소극적이라는 지적입니다.</p><p>두 회사가 발견을 제대로 공식 발표하는 일조차 <strong>포기한 듯 보인다</strong>는 비판도 나옵니다. 연구 결과를 검증받는 통상적인 절차가 빠져 있다는 문제 제기입니다.</p></div><div class="flow"><div class="lb">흐름 짚기</div><p class="fs">OpenAI가 난제를 풀었다는 발표에서 시작된 검증 문제가, 이제 수학자들의 공개 요구로 번졌습니다.</p><ol class="n3"><li><span class="d">12/19</span><a class="tt" href="ai_briefing_2026_12_19.html">AI가 암호 체계 결함을 찾아냈다</a></li><li><span class="d">12/21</span><a class="tt" href="ai_briefing_2026_12_21.html">OpenAI 밀레니엄 난제, 검증이 관건</a></li><li class=now><span class="d">12/23</span><span class="tt">수학자들, 풀이 과정 공개 요구</span></li></ol></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>AI의 연구 성과 주장이 늘어나면서 <strong>검증 가능성</strong>이 핵심 쟁점으로 떠올랐습니다. 성과를 먼저 알리고 증명은 나중에 공개하는 방식이 과학계에서 통할지 시험대에 오른 셈입니다. 결과를 신뢰하려면 재현 가능한 공개와 외부 검증이 필요하다는 압력이 커질 것입니다.</p></div><div class="stamp"><div class="lb">개발자에게 미치는 영향 <span class="chip">지켜보기</span></div><p>AI가 낸 결과를 업무에 쓸 때도 같은 원칙이 적용됩니다. 코드, 분석, 수치가 그럴듯해 보여도 <strong>재현하고 검증할 수 있는 형태</strong>로 받아야 합니다. 모델 제공사의 성과 발표는 외부 검증이 붙을 때까지 참고 정보로 보는 편이 안전합니다.</p><p class="try"><b>지금 해볼 것</b>최근 AI가 만든 코드나 분석 결과 하나를 골라, 재현 가능한 테스트나 독립적인 계산으로 직접 검증해 보기</p></div></aside>
+    </div>
+  </div>
+</article>
+<section class="todo-sec"><div class="in"><span class="sticker">개발자 체크리스트</span><h2>오늘 해볼 것 5가지</h2><ul class="todo"><li><a href="#ai-1"><span class="k">01</span><span class="t">우리 서비스가 쓰는 GPU 인스턴스와 클라우드 리전 목록을 정리해 두고, 특정 리전이 막힐 때 옮길 대체 후보를 한 줄씩 적어 보기<small>글로벌 이슈</small></span></a></li><li><a href="#ai-2"><span class="k">02</span><span class="t">내가 만든 서비스를 에이전트가 대신 호출한다고 가정하고, 인증과 권한 범위가 사람 사용자 기준으로만 설계돼 있지 않은지 점검해 보기<small>제품 업데이트</small></span></a></li><li><a href="#ai-3"><span class="k">03</span><span class="t">운영 중인 사이트의 최근 3개월 검색 유입 추이를 유입 경로별로 뽑아 보고, 급감한 페이지가 있는지 확인하기<small>산업 동향</small></span></a></li><li><a href="#ai-4"><span class="k">04</span><span class="t">우리 서비스가 외부 AI 업체에 보내는 데이터 항목을 나열하고, 민감 정보가 섞여 있는지 확인하기<small>산업 동향</small></span></a></li><li><a href="#ai-5"><span class="k">05</span><span class="t">최근 AI가 만든 코드나 분석 결과 하나를 골라, 재현 가능한 테스트나 독립적인 계산으로 직접 검증해 보기<small>글로벌 이슈</small></span></a></li></ul></div><div class="word" aria-hidden="true">TRY THIS</div></section>
+<section class="take"><div class="in"><h2>핵심<br>테이크어웨이</h2><ul><li><span><strong>칩 수출 통제</strong>가 의회 입법 단계로 올라갔습니다. GPU 조달과 해외 리전 계획에는 규제 변수가 하나 더 생겼습니다.</span></li><li><span>AI 에이전트가 <strong>사람이 아닌 다른 에이전트</strong>를 상대하기 시작했습니다. 인증과 권한 설계를 사람 사용자 기준으로만 해서는 안 됩니다.</span></li><li><span><strong>AI 검색이 방문자를 줄인다</strong>는 사실을 구글이 시인했고, 국내에서는 <strong>업스테이지 보안 사고</strong>가 보도됐습니다. 유입 지표와 외부 AI 업체로 나가는 데이터를 점검해야 할 때입니다.</span></li></ul></div></section>
+</div><!-- /tab-ai -->
+<div id="tab-it" class="tab-pane">
+<section class="cover it">
+  <div class="in">
+    <div class="meta"><span>2026.12.23 (수)</span><span>매일 아침 6시 · 3분 읽기</span></div>
+    <span class="sticker">국내 IT 회사 동향</span>
+    <h1><span>넥슨이 공동대표 체제로 글로벌 경영 연계에 나서고, 신한투자증권·LG유플러스·LG전자는 플랫폼·AI 에이전트·피지컬 AI로 사업 축을 옮기며, 국내 투자자의 눈은 일본 M&amp;A로 향하고 있습니다.</span></h1>
+  </div>
+  <div class="giant" aria-hidden="true">12.23<small>수</small></div>
+</section><section class="toc"><div class="in"><h2>오늘의 기사 5건</h2><div class="row"><a href="#it-1"><span class="n">1</span><span class="c">M&amp;A·인수합병</span><b>엔저 속 '바이 재팬' 가속…韓 투자자, 일본 M&amp;A 시장으로 몰린다</b></a><a href="#it-2"><span class="n">2</span><span class="c">경영·인사</span><b>넥슨코리아, 강대현·이승면 공동대표 내정…'개발력+재무·전략' 투톱으로 글로벌 경영 연계 강화</b></a><a href="#it-3"><span class="n">3</span><span class="c">경영·인사</span><b>신한투자증권, 플랫폼 인력 집중 수혈…'슈퍼SOL 증권' 존재감 키운다</b></a><a href="#it-4"><span class="n">4</span><span class="c">사업 전략</span><b>LG유플러스, 개인 AI 에이전트 '피클'과 AI 사업 협력…통신사의 에이전트 생태계 확장</b></a><a href="#it-5"><span class="n">5</span><span class="c">사업 전략</span><b>류재철 LG전자 사장 '피지컬 AI 상용화, 제조기업 경험이 경쟁력'</b></a></div></div></section>
+<article class="spread" id="it-1" style="--bg:#2335ff;--fg:#ffffff;--n:#3b4cff;--sb:#ffd400;--sf:#111111;--acc:#ffd400;--hl:transparent;--hlf:#ffd400">
+  <div class="big" aria-hidden="true">1</div>
+  <div class="in">
+    <div class="top"><span class="sticker">M&amp;A·인수합병</span><a class="src" href="https://news.google.com/rss/articles/CBMigAFBVV95cUxOZC1MVmI3bWtzdnZEYlpWNHotYUdFbDE4dUpFSDk1TFg1SVBRTjQzNFE1SldBZkNacVd1NE93czVSR2phWDBXVUlnOG9pMjdMS2ZvVFA2TlJIejFoVVRmR2xleHk5X3NHa1BvbnQya09hRzNPb3FkYXVyVEQ4RmNhcQ?oc=5" target="_blank" rel="noopener noreferrer">이데일리 원문 보기 ↗</a><span class="folio"><b>01</b> / 05</span></div>
+    <h2>엔저 속 '바이 재팬' 가속…韓 투자자, 일본 M&amp;A 시장으로 몰린다</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>이데일리는 일본 시장에 <strong>기회가 많은 데다 엔저까지 겹치면서</strong> 국내 투자자들이 <strong>'바이 재팬'</strong> 에 나서고 있다고 보도했습니다. 일본 기업·자산 인수에 대한 한국 자본의 관심이 커지고 있다는 내용입니다.</p><p>같은 날 파이낸셜뉴스는 일본 M&amp;A에서 <strong>자금력만으로는 한계가 있으며 현지 이해와 기획력이 관건</strong>이라는 진단을 내놓았습니다. 엔저 같은 가격 요인만으로는 성과를 담보하기 어렵다는 뜻입니다.</p><p class="note"><b>참고</b>기사 제목과 요약만으로는 구체적인 거래 규모나 대상 기업을 확인할 수 없습니다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>[1222-5] 2027 M&amp;A 시장 미리보기에서 짚은 '실탄 쌓은 대기업의 전면 등장'이 해외, 특히 일본으로 확장되는 흐름입니다. 환율 같은 가격 변수보다 현지 네트워크와 인수 후 운영 역량이 성패를 가를 것입니다. IT·테크 기업의 일본 진출과 인수 전략도 같은 기준으로 평가받을 가능성이 큽니다.</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="it-2" style="--bg:#ffffff;--fg:#111111;--n:#f1f0ec;--sb:#ff3d1f;--sf:#ffffff;--acc:#ff3d1f;--hl:#ffd0c6;--hlf:#111111">
+  <div class="big" aria-hidden="true">2</div>
+  <div class="in">
+    <div class="top"><span class="sticker">경영·인사</span><a class="src" href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HSW1IeGlGcXBjVVhmaHZyN041WElmQi1ZLWlEM1ZvWlFBdTlDYWJpaWk2WmVpMmZHa09KV0lranpIdjkyMTRqaFlVSU5reUJQVTJGejNTMndKdmtVeGxHRWNRN0I?oc=5" target="_blank" rel="noopener noreferrer">데이터뉴스 원문 보기 ↗</a><span class="folio"><b>02</b> / 05</span></div>
+    <h2>넥슨코리아, 강대현·이승면 공동대표 내정…'개발력+재무·전략' 투톱으로 글로벌 경영 연계 강화</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>넥슨코리아가 <strong>강대현·이승면 공동대표 체제</strong>를 내정했습니다. 글로벌 경영과의 연계를 강화하는 것이 목적입니다.</p><p>테크M은 이번 인선을 <strong>강대현 대표의 개발력에 이승면 대표의 재무·전략 역량을 더한 조합</strong>으로 평가했습니다. 글로벌 IP 확장을 위한 승부수라는 분석입니다. 별도 인물 기사에서는 <strong>'4조 시대'의 핵심 주역으로 꼽힌 김정욱</strong>이 글로벌 총괄이라는 중책을 맡는다고 전했습니다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>개발 중심 리더십에 재무·전략 전문가를 결합한 구조로, 게임 업계가 IP 확장과 글로벌 의사결정 속도를 경영진 구성에서부터 챙기고 있음을 보여줍니다. [1221-2] 엔씨의 김택진 단독체제와 대비되는 행보여서, 국내 게임 빅2의 지배구조 전략 차이를 비교해 볼 만합니다.</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="it-3" style="--bg:#ffb6d3;--fg:#111111;--n:#ff9dc4;--sb:#111111;--sf:#ffffff;--acc:#111111;--hl:#ffffff;--hlf:#111111">
+  <div class="big" aria-hidden="true">3</div>
+  <div class="in">
+    <div class="top"><span class="sticker">경영·인사</span><a class="src" href="https://news.google.com/rss/articles/CBMibkFVX3lxTFBPcHdzdFcwdFFfdHIyQ2Jqdmc2eVhaZ0x6ekh0TnVPRDdFMUVUT2ZZUXZKcTIwRmk0VTRsYi1yUll4OHV0ekdtQ292WENuTS1YQ0dOZ0hWUnBiaHVkSGk2VFZuS2xMZjR3dVIwUkln?oc=5" target="_blank" rel="noopener noreferrer">아시아투데이 원문 보기 ↗</a><span class="folio"><b>03</b> / 05</span></div>
+    <h2>신한투자증권, 플랫폼 인력 집중 수혈…'슈퍼SOL 증권' 존재감 키운다</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>신한투자증권이 <strong>플랫폼 분야 인력을 집중적으로 영입</strong>하고 있습니다. 목적은 <strong>슈퍼SOL 증권</strong>의 존재감을 키우는 것입니다.</p><p>증권사 경쟁의 무게중심이 전통 영업에서 앱·플랫폼 경쟁력으로 이동하고 있다는 점이 이번 인력 확충에서 드러납니다.</p><p class="note"><b>참고</b>영입 인원 규모와 대상 직무는 기사 요약만으로 확인되지 않습니다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>금융사가 IT·플랫폼 인재를 직접 확보해 서비스 경쟁력을 높이려는 흐름입니다. 핀테크와 빅테크 출신 인력 수요가 커지고, 금융-IT 간 인재 이동이 활발해질 수 있습니다. [1222-4] 토스뱅크의 사업 확장과 함께 금융 플랫폼 경쟁이 한층 치열해지는 모습입니다.</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="it-4" style="--bg:#111111;--fg:#ffffff;--n:#1f1f1f;--sb:#ff3d1f;--sf:#ffffff;--acc:#ffb6d3;--hl:transparent;--hlf:#ffd400">
+  <div class="big" aria-hidden="true">4</div>
+  <div class="in">
+    <div class="top"><span class="sticker">사업 전략</span><a class="src" href="https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ2dPcU9FcGhyS1J5RTlkb3Fod0ZzcV94NE9icHotOGo3QkdBdl8zamxuRk9ZYmM0M2s5QURYTDdTb3NYTVh1RkhELXdJVldwdEk5M0JCejVickNzaFJlbnJKU2EwcTBJYXhKYk1ILTdfOGdZaFIxU0FXYUZnRlRvWmVnREVXLUdqRk9CeEhIMA?oc=5" target="_blank" rel="noopener noreferrer">Naver Blog 원문 보기 ↗</a><span class="folio"><b>04</b> / 05</span></div>
+    <h2>LG유플러스, 개인 AI 에이전트 '피클'과 AI 사업 협력…통신사의 에이전트 생태계 확장</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>LG유플러스가 개인 AI 에이전트 <strong>'피클'</strong> 과 <strong>AI 사업 협력</strong>에 나섰습니다. 'IT는 지금' 코너에서 주요 소식으로 소개됐습니다.</p><p>통신사가 자체 AI 서비스에 더해 외부 AI 에이전트 서비스와 손잡고 사업 영역을 넓히는 사례입니다.</p><p class="note"><b>참고</b>협력의 구체적인 범위와 조건은 기사 요약에서 확인되지 않습니다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>통신사가 자체 개발에만 의존하지 않고 AI 에이전트 스타트업과 제휴해 서비스 접점을 늘리는 전략입니다. 개인화 AI 에이전트 시장에서 통신사의 고객 기반과 스타트업의 서비스가 결합하는 파트너십 모델이 늘어날 수 있습니다.</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="it-5" style="--bg:#ff3d1f;--fg:#111111;--n:#ff5e44;--sb:#111111;--sf:#ffffff;--acc:#ffffff;--hl:#ffd400;--hlf:#111111">
+  <div class="big" aria-hidden="true">5</div>
+  <div class="in">
+    <div class="top"><span class="sticker">사업 전략</span><a class="src" href="https://news.google.com/rss/articles/CBMic0FVX3lxTFBMMnRxRDhSaTU5MDBGTHBuS3ZWWmROSS13TWdmZndFQllSUDhlYU5fSkdXQmMtd0VBYlZ4Y1EyTU8wWEQ4RXRrd3dvUncxU016VVNnd3RGNWhNQktJNTdhR3NPN2FoUjVzODlyTjR4Y3dvTGM?oc=5" target="_blank" rel="noopener noreferrer">마켓인 원문 보기 ↗</a><span class="folio"><b>05</b> / 05</span></div>
+    <h2>류재철 LG전자 사장 '피지컬 AI 상용화, 제조기업 경험이 경쟁력'</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>류재철 LG전자 사장은 <strong>피지컬 AI 상용화</strong>에서 <strong>제조기업으로서 쌓은 경험이 경쟁력</strong>이라고 밝혔습니다.</p><p>소프트웨어 중심 AI 경쟁이 로봇·기기 등 현실 세계로 확장되는 상황에서, 제조 역량을 핵심 차별점으로 내세운 발언입니다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>피지컬 AI는 알고리즘뿐 아니라 하드웨어 제조, 양산, 품질 관리 경험이 승부처가 되는 영역입니다. LG전자의 이런 메시지는 [1218-3]에서 다룬 삼성SDS·LG CNS의 AI·로봇 경쟁과 맞물려, 국내 대기업 전반의 피지컬 AI 선점 경쟁을 보여줍니다.</p></div></aside>
+    </div>
+  </div>
+</article><section class="take"><div class="in"><h2>핵심<br>테이크어웨이</h2><ul><li><span><strong>일본 M&amp;A</strong>에 대한 국내 자본의 관심이 커지고 있지만, 엔저보다 <strong>현지 이해와 기획력</strong>이 성패를 가를 변수로 지목됩니다.</span></li><li><span>넥슨의 <strong>공동대표 체제</strong>는 개발력과 재무·전략을 결합해 글로벌 IP 확장을 노리는 인선으로, [1221-2] 엔씨의 단독체제와 대비됩니다.</span></li><li><span>금융(신한투자증권), 통신(LG유플러스), 제조(LG전자) 모두 <strong>플랫폼·AI 에이전트·피지컬 AI</strong>로 사업 축을 옮기고 있으며, 인재 확보와 외부 제휴가 핵심 수단입니다.</span></li></ul></div></section>
+</div><!-- /tab-it -->
+</main>
+<footer class="footer"><div class="in"><span><b>AI 데일리 브리핑</b>바쁜 사람을 위한 3분 AI 뉴스</span><span>2026.12.23 (수) · © keyboard@kakao.com</span></div></footer>
+<script>
+{
+  function switchTab(btn, id) {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById(id).classList.add('active');
+    window.scrollTo({ top: 0 });
+    const au = document.querySelector('.listen audio');
+    if (au && id !== 'tab-ai') au.pause();
+  }
+  window.switchTab = switchTab;
+  const au = document.querySelector('.listen audio'), btn = document.getElementById('play-btn'),
+        prog = document.getElementById('play-prog'), time = document.getElementById('play-time');
+  const fmt = s => isFinite(s) ? Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0') : '0:00';
+  if (au && btn) {
+    btn.addEventListener('click', () => { au.paused ? au.play().catch(() => {}) : au.pause(); });
+    au.addEventListener('play', () => { btn.classList.add('on'); btn.setAttribute('aria-label', '일시정지'); });
+    au.addEventListener('pause', () => { btn.classList.remove('on'); btn.setAttribute('aria-label', '재생'); });
+    const tick = () => {
+      prog.firstChild.style.width = (au.duration ? au.currentTime / au.duration * 100 : 0) + '%';
+      time.textContent = au.currentTime ? fmt(au.currentTime) + ' / ' + fmt(au.duration) : fmt(au.duration);
+    };
+    au.addEventListener('timeupdate', tick); au.addEventListener('loadedmetadata', tick);
+    prog.addEventListener('click', e => {
+      const r = prog.getBoundingClientRect();
+      if (au.duration) au.currentTime = (e.clientX - r.left) / r.width * au.duration;
+    });
+  }
+  const bar = document.getElementById('read-bar');
+  if (bar) {
+    const upd = () => {
+      const h = document.documentElement.scrollHeight - innerHeight;
+      bar.style.transform = 'scaleX(' + (h > 0 ? scrollY / h : 0) + ')';
+    };
+    addEventListener('scroll', upd, { passive: true }); upd();
+  }
+}
+</script>
+</body>
+</html>
