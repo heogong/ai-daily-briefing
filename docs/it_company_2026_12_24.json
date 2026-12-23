@@ -1,0 +1,61 @@
+{
+  "date": "2026.12.24 (목)",
+  "one_liner": "제약바이오 업계의 2.7조 원대 빅딜과 글로벌 빅파마의 AI 병리기업 인수가 이어지는 가운데, KT와 현대차그룹은 AI 반도체와 피지컬 AI 투자·확장에 나서며 IT와 타 산업의 경계가 흐려지고 있다.",
+  "news": [
+    {
+      "number": 1,
+      "category": "M&A·인수합병",
+      "title": "삼성바이오 2.7조 빅딜…급식·신발기업까지 제약바이오 M&A 눈독",
+      "body": "데일리팜은 **삼성바이오 2.7조 원 규모 빅딜**을 계기로 제약바이오 업종의 M&A 열기를 짚었다. 보도에 따르면 **급식·신발 등 비제약 업종 기업**들도 제약바이오 분야 진출을 노리고 있다.\n\n2.7조 원이라는 거래 규모와 함께, 제약바이오와 무관한 업종의 기업들이 인수 후보군으로 거론된다는 점이 핵심이다.",
+      "note": "수집된 기사에는 제목과 짧은 요약만 있어 거래 상대방과 구조, 관심을 보이는 구체적 기업명은 원문에서 확인이 필요하다.",
+      "insight": "제약바이오가 타 업종 대기업의 사업 다각화 대상으로 부상하면서 업종 간 M&A 경계가 허물어지고 있다. 바이오와 디지털 헬스케어, AI 신약 분야의 IT 기업에도 협력·피인수 기회가 넓어질 수 있다.",
+      "source": "데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90RDc1QzZsZll6OXByVUZPa24wUzhYdDZVYUpDTnp0X0sxMndCamVDd29fTUN5MGlhdG85LTNYMlBhUmcwTzRUcmEteFdHWHA5?oc=5"
+    },
+    {
+      "number": 2,
+      "category": "M&A·인수합병",
+      "title": "글로벌 빅파마, AI 병리기업 잇달아 인수…K-의료AI에 기회 될까",
+      "body": "이투데이는 **글로벌 빅파마들이 AI 병리기업을 잇달아 인수**하고 있다고 전했다. 보도는 이 흐름이 **국내 의료AI 기업**에 어떤 기회가 될지를 짚었다.\n\n빅파마가 신약 개발과 진단 역량 강화를 위해 AI 병리 기술을 직접 내재화하려는 움직임이 이어지고 있다는 해석이다.",
+      "note": "수집된 기사에는 제목과 짧은 요약만 있어 인수 사례별 금액과 대상 기업은 원문에서 확인이 필요하다.",
+      "insight": "빅파마의 AI 병리기업 인수는 의료AI 기술의 가치가 거래로 확인되고 있다는 신호다. 국내 의료AI 기업은 단독 성장뿐 아니라 글로벌 제약사와의 협업이나 지분 거래라는 엑시트 경로도 고려할 만하다.",
+      "source": "이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBeVNWX1JiZlB5dTRlZEotYlU5cV85ZVhaN1ZPcHJheFVlWEZ2MDN3OU9vSkVrV0pyQm4wVm16TW5zcVFkdlVIVXZpMUcwWVpVWUNMYw?oc=5"
+    },
+    {
+      "number": 3,
+      "category": "투자·펀딩",
+      "title": "KT, 800억 원 펀드 조성…AI 반도체·피지컬 AI 투자 확대",
+      "body": "서울경제에 따르면 KT가 **800억 원 규모의 펀드**를 조성한다. 투자 분야는 **AI 반도체와 피지컬 AI**다.\n\n통신사가 자체 사업 영역을 넘어 AI 하드웨어와 로봇·자율 시스템 등 피지컬 AI 분야의 외부 기업에 투자 접점을 넓히는 행보다.",
+      "note": "수집된 기사에는 제목과 짧은 요약만 있어 펀드 출자자 구성과 운용사, 조성 시기는 원문에서 확인이 필요하다.",
+      "insight": "통신사의 AI 전략이 서비스·인프라에서 AI 반도체와 피지컬 AI 밸류체인 투자로 확장되고 있다. 이 분야 국내 스타트업에는 새로운 자금 유입 통로가 될 수 있고, 통신 3사의 AI 투자 경쟁도 한층 뚜렷해질 전망이다.",
+      "source": "서울경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WNk5sbklfS2dKNUFMLTRsakhKYjlmQ2ZCaWNRakFld1Nfb1NhYnllQUtRcWJXb1FjbHUzWlhjY2tJcFJjdi1VY0dxSWU5SnRUTXfSAVNBVV95cUxNX2x3VjhDWGRFS3RaRk9SYUVKZ25KZ05mYjhvSmVxLWZnV3dheDNOSzU1VGt2SG16Q0pZT21JYVB4ck9QaHBpVngwVHVIamJjZDFROA?oc=5"
+    },
+    {
+      "number": 4,
+      "category": "사업 전략",
+      "title": "현대차그룹, 피지컬 AI 영토 확장…로봇 기술 물류산업으로 넓힌다",
+      "body": "이코리아는 **현대차그룹이 피지컬 AI 영역을 확장**하며 **로봇 기술을 물류산업으로 확대**하고 있다고 보도했다.\n\n제조 현장 중심이던 로봇 기술을 물류 분야로 넓혀 피지컬 AI의 적용 범위를 키우는 전략이다.",
+      "note": "수집된 기사에는 제목과 짧은 요약만 있어 구체적인 투자 규모와 도입 일정, 협력 파트너는 원문에서 확인이 필요하다.",
+      "insight": "피지컬 AI가 제조에서 물류로 적용 범위를 넓히면서 로봇·AI 소프트웨어·물류 IT 기업 간 협력 수요가 커질 수 있다. 전날 브리핑한 LG전자의 피지컬 AI 상용화 발언과 함께, 대기업 간 피지컬 AI 주도권 경쟁이 본격화하는 흐름이다.",
+      "source": "이코리아",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tRjJYQ3ZCWGlkRHRFYWU3amdBZkczNm45Um5PckRqTVRVN2tOeFgyeWdJTDkxb1BiYW1GYTBqaVlJM2hpaHRrcDFNa2NfLTRKMFQyR3UwRjRPd1N3bldEdHJPM20wd1FUdVljVmM1Zw?oc=5"
+    },
+    {
+      "number": 5,
+      "category": "투자·펀딩",
+      "title": "엔비디아, 2026년 148건 투자 라운드에 최소 700억 달러 투자",
+      "body": "Unite.AI에 따르면 **엔비디아는 2026년 148건의 투자 유치 라운드에 최소 700억 달러를 투자**했다.\n\n연간 기준 라운드 참여 건수와 금액이 함께 공개되면서, AI 반도체 선두 기업이 스타트업 생태계의 핵심 투자자로 자리 잡았음이 수치로 드러났다.",
+      "note": "",
+      "insight": "엔비디아의 대규모 투자는 AI 스타트업의 자금 조달과 GPU 수요가 맞물리는 구조를 보여준다. 국내 AI 반도체·AI 서비스 기업도 글로벌 투자 지형 변화를 염두에 두고 펀딩과 협력 전략을 짜야 한다.",
+      "source": "Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTUEwRlVJc2hvWWJkYTVmejZqdTJxYktOVlM0SHdwZW1paGxyMXhRbEZhMTFwbHF2TWNEVERSUTExTXY0UkFvY0tTNU44Qk1uUW1Gb2p2d1pnbzZFSUJMTkVUY011Mk1jMlRtNHR3TUtfMTR0WS1KUTh1NWU5YjVxVGl0WHdHZndFOUNTWVRrYw?oc=5"
+    }
+  ],
+  "takeaways": [
+    "**제약바이오 M&A**가 2.7조 원대 빅딜을 계기로 비제약 업종까지 관심을 끌며 업종 간 인수 경쟁으로 번지고 있다.",
+    "글로벌 빅파마의 **AI 병리기업 인수**는 K-의료AI 기업에 협업과 엑시트 기회를 열어줄 변수다.",
+    "**KT의 800억 원 펀드**, **현대차그룹의 물류 로봇 확장**, **엔비디아의 700억 달러 투자**는 AI 반도체와 피지컬 AI로 자금과 사업 전략이 몰리는 흐름을 보여준다."
+  ]
+}
