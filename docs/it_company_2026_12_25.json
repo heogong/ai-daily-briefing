@@ -1,0 +1,61 @@
+{
+  "date": "2026.12.25 (금)",
+  "one_liner": "AI 하드웨어 스타트업의 대형 시리즈A와 증권사의 AI·테크 조직 전면 재편, 오너 2세 체제의 M&A 시험대까지 성장 투자와 조직 개편이 이어진 하루였습니다.",
+  "news": [
+    {
+      "number": 1,
+      "category": "M&A·인수합병",
+      "title": "미메딕스, 사나라 메드테크 인수 규제 문턱 넘었다…주가 19.86%↑",
+      "body": "**미메딕스 그룹(MDXG)**의 **사나라 메드테크(SMTI) 인수**가 **규제 문턱**을 넘은 것으로 24일 전해졌습니다. 인수 추진 과정에서 가장 큰 변수로 꼽히던 규제 절차를 통과했다는 점이 핵심입니다.\n\n이 소식과 함께 주가는 **19.86% 상승**했습니다. 시장은 규제 불확실성 해소를 거래 성사 가능성이 높아진 신호로 받아들인 것으로 보입니다.",
+      "note": "미국 상장사 간 거래로 보이며, 거래 금액과 클로징 일정은 제공된 기사 정보에 없습니다.",
+      "insight": "인수합병에서 규제 승인은 거래 성사 여부를 가르는 최대 관문입니다. 이번 사례처럼 승인 소식이 주가에 즉각 반영되는 만큼, 국내 기업의 해외 M&A에서도 규제 리스크 관리가 거래 가치를 좌우한다는 점을 보여줍니다.",
+      "source": "인포스탁데일리",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WYjVGSXNhZ2lJUWg4SHBiY2tDWllWTVhaUmFhUVJpTEpGaUtjdFhKM20tU1BFSl90VkVxcmNQLTNoOUtYMF9sUGlGVi1OaXN4d3U0Y0lyc2JQY3NjWTYyQVZrMVVmLXlHRUwwcjJDWGNRMWxWX0E?oc=5"
+    },
+    {
+      "number": 2,
+      "category": "투자·펀딩",
+      "title": "AI 녹음기 '플라우드', 7300만 달러 시리즈A 유치…AI 하드웨어에 자금 몰린다",
+      "body": "AI 녹음기 기업 **플라우드**가 **7300만 달러(약 1000억 원대) 규모의 시리즈A 투자**를 유치했다고 25일 보도됐습니다.\n\n**시리즈A에서 7300만 달러**라는 규모는 초기 단계 라운드로는 이례적으로 큽니다. 소프트웨어를 넘어 **AI를 탑재한 전용 기기**로 투자 관심이 번지고 있음을 보여줍니다.",
+      "note": "리드 투자자, 기업가치, 자금 사용처는 제공된 기사 정보에 없습니다.",
+      "insight": "AI 녹음·요약처럼 일상 업무에 바로 쓰이는 하드웨어와 서비스의 결합 모델이 투자 시장에서 검증받고 있습니다. 국내 AI 디바이스·온디바이스 AI 스타트업의 펀딩 환경에도 참고 지표가 될 수 있습니다.",
+      "source": "와우테일",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCUzV6eDJ3Mk9ydHdhU3Z3Tk5FY1YwUnBuanVvS251MHhwc1A3Y2wxVjhpTzVOX1pFM1FBV2Z6OUctRkpTNWtSTVJfT3BwblU?oc=5"
+    },
+    {
+      "number": 3,
+      "category": "경영·인사",
+      "title": "강진두 체제 KB증권, 2027년 조직개편…디지털플랫폼본부·테크그룹 신설",
+      "body": "**KB증권**이 24일 **2027년도 조직개편**을 실시했습니다. **디지털플랫폼본부**와 **테크그룹**을 신설한 것이 핵심입니다.\n\n**AI·성장투자 조직은 CEO 직속**으로 배치됐습니다. **강진두 대표 체제**에서 단행된 개편으로, 디지털·AI 역량과 성장 투자 기능을 경영 최상단에서 직접 챙기겠다는 의도로 읽힙니다.",
+      "note": "",
+      "insight": "증권업계에서 IT와 AI 조직이 지원 부서에서 CEO 직속의 전략 조직으로 격상되는 흐름이 뚜렷합니다. 앞서 신한투자증권의 플랫폼 인력 영입과 함께, 증권사 간 디지털 플랫폼·AI 경쟁이 조직과 인력 구조 경쟁으로 번지고 있습니다.",
+      "source": "데일리한국",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE14VFhVejNlTkpUVXpUVHJlR01rcC1IVVR1dzFfR0wzaENjRy1QaDlhTF9ObG9MRzl6UFVuZ19SMU5BMmtWM0V1YmduaXBweGd6U1BVSE1LUENGS2lTOUZBQWM3VUtCZ25rb1kyLXdmUdIBc0FVX3lxTE13ZVFrLXp2TTZ5Nl9QQS1LbVlzRTRmdld3YnRzVkV3RHB5TTFUN0NfMjBlYkxZNVZxWG56Z3FtdzBaT24xSnRPaUhjYkZUQk5PV2JJODYtSHl0Q3N4emtvNmppcFE4aUExV3BTMDFONGx0dFU?oc=5"
+    },
+    {
+      "number": 4,
+      "category": "경영·인사",
+      "title": "뉴보텍, 오너 2세 등판…M&A·자사주 활용이 새판짜기 관건",
+      "body": "**뉴보텍**에 **오너 2세가 등판**하면서 경영 체제가 새로 짜이고 있습니다. 블로터는 이를 '새판짜기' 시리즈 첫 편으로 다루며 **M&A**와 **자사주 활용**을 핵심 과제로 짚었습니다.\n\n2세 경영 체제가 성장 동력을 확보하는 수단으로 **외부 인수**와 **자사주 활용**이 거론된다는 점이 눈에 띕니다.",
+      "note": "오너 2세의 구체적 직책과 M&A 대상은 제공된 기사 정보에 없습니다.",
+      "insight": "오너 2세 체제 전환기에는 지배구조 정비와 신성장 동력 확보가 함께 추진되는 경우가 많습니다. 뉴보텍의 M&A와 자사주 활용 방향은 중견 IT 기업의 승계 이후 성장 전략을 가늠할 사례가 될 수 있습니다.",
+      "source": "블로터",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yT1NCQnY5Q25aLUloV0VoNzc2aFAzS1NYTU9TbWhUdDdYT2lpLXd6VHg4dnJTZlYyNUE0Q1dJY1NVSTlPdDRtczV4Y21XQ2t0ZjlCM3dSZExvLUE5SDRZMVVYZTVDbWhj0gFsQVVfeXFMTi05U2J4V1dURVFuSVFuYjdIb0hYZUxVM282OS1pRTk1dGlFa0dwbWZvTmRPUGlyYzc3dER4dEQxQ3ZPR0ZSa2ZPclBuVlh2TzB0NUlOcXpTZV96Tm9CWHpsSV82cnAyR1dJY1ZM?oc=5"
+    },
+    {
+      "number": 5,
+      "category": "투자·펀딩",
+      "title": "나로벤처, '밀착 밸류업' 전략 통했다…팁스 선정률 83%",
+      "body": "스타트업 투자사 **나로벤처**의 **'밀착 밸류업' 전략**이 성과를 내고 있다는 소식입니다. 투자 기업의 **팁스(TIPS) 선정률이 83%**에 달했습니다.\n\n단순 자금 지원에 그치지 않고 투자 후 성장 단계마다 밀착 지원하는 방식이 정부 연계 R&D 자금 확보로 이어졌다는 설명입니다.",
+      "note": "팁스 선정 기업 수와 산정 기준은 제공된 기사 정보에 없습니다.",
+      "insight": "초기 투자 시장에서 투자사의 경쟁력이 자금 규모에서 투자 후 밸류업 역량으로 옮겨가고 있습니다. 팁스 같은 후속 자금 연계 능력은 스타트업이 투자사를 고르는 기준으로 더 중요해질 전망입니다.",
+      "source": "Naver Blog",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY2dYSTRTTUlHbERSMlljZURyU1B3OXM5RWtoZnh1WTIyNU5EOVY5SzJPWU1UY0h4R2RzczQwRG1QbjVUX2RHM29faHduMnpHUzRXc1N2R2lJVFpvWVZuQ1pTQ0VHT05YNDI1V3NCV3pTMFVoQ0ZueVZUNUNmckNyQWxXVnc4TlBmRnk0VGZEZw?oc=5"
+    }
+  ],
+  "takeaways": [
+    "**AI 하드웨어**에도 대형 초기 투자가 몰리고 있습니다. **플라우드의 7300만 달러 시리즈A**가 그 신호입니다.",
+    "증권사의 **AI·테크 조직이 CEO 직속**으로 올라서고 있습니다. **KB증권 개편**은 신한투자증권 인력 영입과 함께 금융권 디지털 경쟁이 조직 단위로 번지고 있음을 보여줍니다.",
+    "M&A는 **규제 승인**이 주가와 성사 가능성을 좌우합니다. **오너 2세 체제**의 인수·자사주 전략과 투자사의 **밸류업 역량**도 함께 지켜볼 변수입니다."
+  ]
+}
