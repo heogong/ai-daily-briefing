@@ -1,0 +1,31 @@
+{
+  "date": "2026.12.26 (토)",
+  "one_liner": "수집된 기사가 2건에 그쳐, 금융권 CEO 선임 파행과 사모신용 운용사의 퀀트 암호화 자산 전략 인수만 선별했습니다.",
+  "news": [
+    {
+      "number": 1,
+      "category": "M&A·인수합병",
+      "title": "사모신용 운용사 아난케, ML 테크 인수…퀀트 암호화 자산 전략 추가",
+      "body": "프라이빗 크레딧(사모신용) 운용사 **아난케**가 **ML 테크**를 인수한 것으로 전해졌습니다. 이번 인수로 아난케는 **양적(퀀트) 암호화 자산 전략**을 운용 라인업에 추가하게 됩니다.\n\n기존 사모신용 중심 포트폴리오에 알고리즘 기반 암호화 자산 운용 역량을 결합하는 구도입니다. 기사는 12월 25일 Cryptopolitan을 통해 보도됐습니다.",
+      "note": "기사 제목 기준으로 인수 사실만 확인되며, 거래 금액·지분율·국내 시장과의 직접 연관성은 별도 확인이 필요합니다.",
+      "insight": "전통 대체투자 운용사가 데이터·모델 기반 팀을 인수해 전략을 넓히는 흐름이 이어지고 있습니다. 퀀트 역량을 지닌 기술 조직이 M&A 대상이 되는 사례로, 국내 자산운용·핀테크 업계도 비슷한 사업 다각화를 검토할 수 있습니다.",
+      "source": "Cryptopolitan (Google 뉴스)",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZmpLeG82MVVQX0VKLTEwamZMX0RFNVdsOU16dzVCODA2b2g0ODJTLUFxRDVLVmVRUnFOdkpZNkhIMmtYR3had0x6bG15TWh3cWtWTnY2YUxoamJCVVFmZERkMXkwcm83U2JwanRxX29SQnZIZjVmN3ptc01QdjF1YllR?oc=5"
+    },
+    {
+      "number": 2,
+      "category": "경영·인사",
+      "title": "수협은행장 선임 파행 속 부행장 6인 전원 연임행",
+      "body": "**수협은행장 선임 절차가 파행**을 빚는 가운데 **부행장 6인이 전원 연임**하는 방향으로 정리됐습니다. 행장 후보 레이스가 매끄럽게 진행되지 않는 상황에서 핵심 임원진은 그대로 유지되는 모양새입니다.\n\n기사는 12월 25일 네이버 블로그를 통해 공유됐습니다.",
+      "note": "IT 기업이 아닌 금융권 인사 소식이며, 원문이 블로그 게시물이라 연임 대상자와 행장 선임 일정 등 세부 사항은 별도 확인이 필요합니다.",
+      "insight": "CEO 선임이 지연되는 동안 부행장단을 전원 유지한 것은 경영 연속성을 우선한 선택으로 읽힙니다. 금융권 지배구조와 인사 일정은 디지털·IT 투자 의사결정에도 영향을 주므로, 후속 행장 선임 결과가 조직 개편과 IT 전략에 어떤 방향을 줄지 지켜볼 필요가 있습니다.",
+      "source": "네이버 블로그 (Google 뉴스)",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdGViaU9oQW8wb0FLcFE4clFSdzRSUVVLeXN6YkEtX2lPQXRxQkRlaTQwZ0MyTXpZbjRDVVNKQVBKaHkwbER3d0NlN1plTnp0OWJHeG1JUVRDYnQ0RVBsdXFZVXNOd1d1V0VNbDE4VjB4U0tlaXJHc0RpazY0WFhxQk5MazMxdDVBNkZJeGVXbw?oc=5"
+    }
+  ],
+  "takeaways": [
+    "**전통 대체투자 운용사의 퀀트·암호화 자산 역량 확보**: 아난케의 ML 테크 인수는 기술 기반 운용 조직을 사들여 전략을 넓히는 M&A 흐름을 보여줍니다.",
+    "**금융권 CEO 선임 지연과 임원진 유지**: 수협은행은 행장 선임이 파행 중이지만 부행장 6인이 전원 연임해 경영 연속성을 택했습니다. 12/25 브리핑의 KB증권 조직개편 [1225-3]과 달리 안정 중심의 인사 기조입니다.",
+    "**기사 풀이 좁았던 하루**: 수집 기사가 2건뿐이어서 5건을 채우지 못했습니다. 국내 IT 기업의 신규 M&A·투자 발표는 다음 브리핑에서 이어서 확인하겠습니다."
+  ]
+}
