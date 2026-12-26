@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#111111">
+<meta name="color-scheme" content="light">
+<title>AI Daily Briefing — 2026.12.27 (일)</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:title" content="AI Daily Briefing — 2026.12.27 (일)">
+<meta property="og:description" content="북한 해커가 4대 챗봇을 모두 동원해 4억 달러를 털었다는 보도가 나왔고, AI 에이전트에게 열쇠를 쥐여 주는 기능은 계속 늘고 있습니다.">
+<meta property="og:image" content="og-image.png">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111111;--paper:#ffffff;--yellow:#ffd400;--tomato:#ff3d1f;--cobalt:#2335ff;--pink:#ffb6d3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:60px;background:var(--ink)}
+body{margin:0;background:var(--paper);color:var(--ink);overflow-x:clip;
+  font:16px/1.75 "Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+  word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+p{margin:0}a{color:inherit}
+h1,h2,h3{margin:0;font-weight:900;letter-spacing:-.045em}
+.in{position:relative;z-index:1;max-width:1280px;margin:0 auto;padding-left:max(5vw,20px);padding-right:max(5vw,20px)}
+
+/* 상단 막대 */
+.bar{position:sticky;top:0;z-index:60;background:var(--ink);color:#fff}
+.bar .in{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:15px;letter-spacing:-.02em}
+.brand i{font-style:normal;font-family:Archivo,sans-serif;font-weight:900;font-size:13px;background:var(--yellow);color:var(--ink);
+  padding:4px 7px 3px;border-radius:4px;transform:rotate(-6deg)}
+.tab-nav{display:flex;gap:4px}
+.tab-btn{font:inherit;font-size:14px;font-weight:800;color:#bdbdbd;background:none;border:0;border-radius:999px;
+  padding:0 14px;min-height:38px;cursor:pointer}
+.tab-btn.active{background:var(--yellow);color:var(--ink)}
+.tab-btn:focus-visible{outline:2px solid var(--yellow);outline-offset:2px}
+.tab-pane{display:none}.tab-pane.active{display:block}
+#read-bar{position:absolute;left:0;right:0;bottom:-3px;height:3px;background:var(--yellow);transform:scaleX(0);transform-origin:0 50%}
+a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+
+/* 표지 */
+.cover{position:relative;overflow:hidden;background:var(--yellow);color:var(--ink);
+  padding:clamp(28px,4vw,48px) 0 clamp(190px,30.5vw,460px)}
+.cover.it{background:var(--cobalt);color:#fff}
+.cover .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;font-size:14px;font-weight:700;
+  border-top:3px solid currentColor;padding-top:12px}
+.sticker{display:inline-block;font-size:15px;font-weight:900;letter-spacing:-.02em;padding:7px 14px 6px;
+  background:var(--ink);color:#fff;transform:rotate(-3deg);transform-origin:left center}
+.cover .sticker{margin:clamp(32px,5vw,72px) 0 22px;background:var(--tomato);color:#fff;font-size:17px}
+.cover h1{font-size:clamp(34px,5.6vw,80px);line-height:1.2;max-width:15em}
+.cover h1 span{background:var(--paper);color:var(--ink);padding:0 .14em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.cover.it h1 span{background:var(--ink);color:#fff}
+.giant{position:absolute;left:-.04em;bottom:-.2em;z-index:0;font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;
+  font-size:clamp(200px,40vw,600px);line-height:.86;letter-spacing:-.025em;color:var(--ink);white-space:nowrap;
+  pointer-events:none;user-select:none}
+.cover.it .giant{color:#3b4cff}
+.giant small{font-size:.2em;letter-spacing:-.03em;margin-left:.2em;vertical-align:2.1em}
+
+/* 오디오 */
+.listen{display:flex;align-items:center;gap:14px;margin-top:32px;max-width:460px;background:var(--ink);color:#fff;
+  border-radius:999px;padding:8px 22px 8px 8px}
+.play{flex:none;width:48px;height:48px;border-radius:50%;border:0;background:var(--yellow);color:var(--ink);cursor:pointer;
+  display:grid;place-items:center}
+.play svg{width:20px;height:20px;fill:currentColor}
+.play .i-pause,.play.on .i-play{display:none}.play.on .i-pause{display:inline}
+.play:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.ltxt{display:flex;flex-direction:column;line-height:1.3;flex:none}
+.ltxt b{font-size:14px}.ltxt span{font-size:12.5px;color:#bdbdbd;font-variant-numeric:tabular-nums}
+.prog{flex:1;height:6px;border-radius:3px;background:#333;cursor:pointer;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--yellow)}
+
+/* 차례 */
+.toc{background:var(--ink);color:#fff;padding:clamp(40px,5vw,64px) 0}
+.toc h2{font-size:15px;font-weight:800;color:#bdbdbd;letter-spacing:-.01em;margin-bottom:20px}
+.toc .row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0}
+.toc a{display:block;text-decoration:none;padding:18px 22px 22px 0;border-top:3px solid #fff;margin-right:22px}
+.toc a:last-child{margin-right:0}
+.toc .n{display:block;font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;font-size:72px;line-height:.9;color:var(--yellow);
+  letter-spacing:-.01em;margin-bottom:14px}
+.toc a:nth-child(2) .n{color:var(--tomato)}.toc a:nth-child(3) .n{color:var(--pink)}
+.toc a:nth-child(4) .n{color:#7d89ff}.toc a:nth-child(5) .n{color:#fff}
+.toc .c{display:block;font-size:12.5px;font-weight:700;color:#9a9a9a;margin-bottom:6px}
+.toc b{display:block;font-size:16px;line-height:1.5;letter-spacing:-.02em}
+.toc a:hover b{text-decoration:underline;text-underline-offset:4px}
+
+/* 기사 지면 */
+.spread{position:relative;overflow:hidden;background:var(--bg);color:var(--fg);padding:clamp(56px,8vw,120px) 0}
+.spread .big{position:absolute;left:calc(max(5vw,20px) - .03em);bottom:-.13em;z-index:0;font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;
+  font-size:clamp(260px,40vw,580px);line-height:.86;letter-spacing:-.03em;color:var(--n);pointer-events:none;user-select:none}
+.spread .top{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-bottom:clamp(28px,3.4vw,44px);border-top:3px solid currentColor;padding-top:18px}
+.spread .folio{margin-left:auto;font-family:Archivo,sans-serif;font-weight:700;font-size:13px;letter-spacing:.06em}
+.spread .folio b{font-weight:900}
+.spread .sticker{background:var(--sb);color:var(--sf)}
+.spread .src{font-size:14px;font-weight:700;text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:1px}
+.spread .src:hover{opacity:.7}
+.spread h2{font-size:clamp(34px,5.4vw,78px);line-height:1.12;max-width:13.5em}
+.spread .cols{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px 64px;margin-top:clamp(36px,5vw,64px)}
+.body{font-size:17.5px;line-height:1.85;font-weight:450;max-width:36em}
+.body p+p{margin-top:1.05em}
+.body p:first-child{font-size:clamp(19px,1.7vw,21px);line-height:1.7;font-weight:650;letter-spacing:-.02em}
+.body strong{font-weight:800;color:var(--hlf);background:linear-gradient(transparent 58%,var(--hl) 58%);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.note{margin-top:24px;padding-top:14px;border-top:1px solid currentColor;font-size:14px;line-height:1.7;opacity:.8}
+.note b{margin-right:6px}
+.quote::before{content:"\201C";display:block;height:.46em;margin:-.04em 0 18px -.04em;font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;
+  font-size:104px;line-height:.8;color:var(--acc)}
+.quote .lb{display:inline-block;font-size:13.5px;font-weight:900;letter-spacing:-.01em;border-bottom:2px solid currentColor;padding-bottom:2px;margin-bottom:14px}
+.quote p{font-size:clamp(20px,2.1vw,25px);line-height:1.55;font-weight:800;letter-spacing:-.03em}
+
+/* 개발자에게 미치는 영향 */
+.stamp{margin-top:36px;border:3px solid currentColor;padding:20px 22px;transform:rotate(-1deg)}
+.stamp .lb{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font-size:14px;font-weight:900;margin-bottom:10px}
+.chip{font-size:12.5px;font-weight:800;background:var(--fg);color:var(--bg);padding:2px 9px}
+.stamp p{font-size:16px;line-height:1.8;font-weight:500}
+.stamp .try{margin-top:14px;padding-top:12px;border-top:2px dashed currentColor;font-weight:700}
+.stamp .try b{display:block;font-size:13px;font-weight:900;margin-bottom:2px}
+
+/* 흐름 짚기 */
+.flow{margin-top:clamp(36px,4vw,52px);max-width:36em;position:relative}
+.flow .lb{display:inline-block;font-size:13.5px;font-weight:900;border-bottom:2px solid currentColor;padding-bottom:2px;margin-bottom:12px}
+.flow .fs{font-size:16.5px;line-height:1.7;font-weight:700;letter-spacing:-.02em;margin-bottom:18px}
+.flow ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid currentColor}
+.flow ol.n3{grid-template-columns:repeat(3,minmax(0,1fr))}.flow ol.n2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.flow li{position:relative;padding:16px 14px 0 0;font-size:14px;line-height:1.5}
+.flow li::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid currentColor}
+.flow li.now::before{background:var(--acc);border-color:var(--acc)}
+.flow .d{display:block;font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;font-size:22px;line-height:1;margin-bottom:6px;opacity:.6}
+.flow li.now .d{opacity:1;color:var(--acc)}
+.flow li.now .tt{font-weight:800}
+.flow a.tt{text-decoration:none;border-bottom:1px solid transparent}
+.flow a.tt:hover{border-bottom-color:currentColor}
+
+/* 개발자 체크리스트 */
+.todo-sec{background:var(--paper);padding:clamp(64px,9vw,128px) 0 0;position:relative;overflow:hidden}
+.todo-sec .sticker{background:var(--cobalt);color:#fff}
+.todo-sec h2{font-size:clamp(34px,5vw,64px);line-height:1.1;margin:22px 0 clamp(24px,3vw,40px)}
+.todo-sec .word{display:block;margin:clamp(40px,6vw,88px) 0 -.2em -.04em;font-family:Archivo,sans-serif;font-weight:900;
+  font-size:clamp(84px,21vw,310px);line-height:1;letter-spacing:-.06em;color:#f0f0ec;white-space:nowrap;pointer-events:none;user-select:none}
+.todo{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.todo a{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;text-decoration:none;border-top:3px solid var(--ink);padding:18px 0 24px}
+.todo .k{font-family:Archivo,sans-serif;font-stretch:62%;font-variation-settings:'wdth' 62;font-weight:900;font-size:44px;line-height:.9;color:var(--cobalt)}
+.todo .t{font-size:18px;line-height:1.6;font-weight:700;letter-spacing:-.02em}
+.todo .t strong{font-weight:900}
+.todo small{display:block;margin-top:6px;font-size:13px;font-weight:700;color:#777}
+.todo a:hover .t{text-decoration:underline;text-underline-offset:4px}
+
+/* 테이크어웨이 */
+.take{background:var(--tomato);color:var(--ink);padding:clamp(64px,9vw,128px) 0}
+.take h2{font-size:clamp(40px,7vw,96px);line-height:1.02;margin-bottom:36px}
+.take ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.take li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;border-top:3px solid var(--ink);padding:20px 0 28px;
+  font-size:18px;line-height:1.65;font-weight:600}
+.take li::before{content:"\2192";font-family:Archivo,sans-serif;font-weight:900;font-size:22px;line-height:1.3}
+.take strong{font-weight:900;background:var(--ink);color:#fff;padding:0 .12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+
+.footer{background:var(--ink);color:#9a9a9a;padding:36px 0 56px;font-size:13px}
+.footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+.footer b{color:#fff;font-size:17px;margin-right:10px;letter-spacing:-.03em}
+.empty{padding:120px 0;text-align:center}
+
+@media (max-width:1000px){
+  .toc .row{grid-template-columns:minmax(0,1fr)}
+  .toc a{margin-right:0;display:grid;grid-template-columns:72px minmax(0,1fr);column-gap:16px;padding:16px 0}
+  .toc .n{grid-row:span 2;font-size:44px;margin:0}
+  .spread .cols{grid-template-columns:minmax(0,1fr)}
+  .take ul,.todo{grid-template-columns:minmax(0,1fr)}
+  .flow ol,.flow ol.n2,.flow ol.n3{grid-template-columns:minmax(0,1fr);border-top:0;border-left:2px solid currentColor;margin-left:6px}
+  .flow li{padding:0 0 16px 22px}
+  .flow li::before{top:2px;left:-7px}
+}
+@media (max-width:600px){
+  .brand span{display:none}
+  .tab-btn{padding:0 12px;font-size:13.5px}
+  .listen{padding-right:16px}
+  .cover{padding-bottom:calc(36vw + 28px)}
+  .giant{font-size:44vw;bottom:-.2em}
+  .spread .folio{display:none}
+  .quote::before{font-size:84px}
+  .stamp{transform:none}
+}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header class="bar"><div id="read-bar" aria-hidden="true"></div><div class="in"><a class="brand" href="#top"><i>AI</i><span>데일리 브리핑</span></a>
+    <nav class="tab-nav">
+      <button class="tab-btn active" id="btn-ai" onclick="switchTab(this,'tab-ai')">AI 브리핑</button>
+      <button class="tab-btn" id="btn-it" onclick="switchTab(this,'tab-it')">국내 IT 동향</button>
+    </nav>
+</div></header>
+<main id="top">
+<div id="tab-ai" class="tab-pane active">
+<section class="cover ">
+  <div class="in">
+    <div class="meta"><span>2026.12.27 (일)</span><span>매일 아침 6시 · 3분 읽기</span></div>
+    <span class="sticker">오늘의 한 줄</span>
+    <h1><span>북한 해커가 4대 챗봇을 모두 동원해 4억 달러를 털었다는 보도가 나왔고, AI 에이전트에게 열쇠를 쥐여 주는 기능은 계속 늘고 있습니다.</span></h1><!--listen--><div class="listen"><button type="button" class="play" id="play-btn" aria-label="재생"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4.5v15l13-7.5z"/><path class="i-pause" d="M6 4.5h4.2v15H6zM13.8 4.5H18v15h-4.2z"/></svg></button><div class="ltxt"><b>오늘 브리핑 듣기</b><span class="time" id="play-time">0:00</span></div><div class="prog" id="play-prog"><i></i></div><audio src="ai_briefing_2026_12_27.mp3" preload="metadata"></audio></div><!--/listen-->
+  </div>
+  <div class="giant" aria-hidden="true">12.27<small>일</small></div>
+</section>
+<section class="toc"><div class="in"><h2>오늘의 기사 5건</h2><div class="row"><a href="#ai-1"><span class="n">1</span><span class="c">글로벌 이슈</span><b>북한 해커, 챗GPT·제미나이·클로드·그록 총동원해 4억 달러 암호화폐 털었다... 얼굴 훔쳐 가짜 화상통화까지</b></a><a href="#ai-2"><span class="n">2</span><span class="c">제품 업데이트</span><b>구글, 제미나이 'AI 스킬'을 전 사용자에게 무료 개방</b></a><a href="#ai-3"><span class="n">3</span><span class="c">제품 업데이트</span><b>클로드, '저장된 로그인' 베타 시작... 미국 유료 사용자부터</b></a><a href="#ai-4"><span class="n">4</span><span class="c">산업 동향</span><b>젠슨 황의 '네모트론 4' 구상... 엔비디아, 프런티어 모델 경쟁에 발 넓힌다</b></a><a href="#ai-5"><span class="n">5</span><span class="c">산업 동향</span><b>2027년 AI 보안 8대 전망... 기업 보안의 최대 과제는 'AI 에이전트의 접근 권한'</b></a></div></div></section>
+
+<article class="spread" id="ai-1" style="--bg:#2335ff;--fg:#ffffff;--n:#3b4cff;--sb:#ffd400;--sf:#111111;--acc:#ffd400;--hl:transparent;--hlf:#ffd400">
+  <div class="big" aria-hidden="true">1</div>
+  <div class="in">
+    <div class="top"><span class="sticker">글로벌 이슈</span><a class="src" href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLXJzc3FVaGZxZUtaNHoyRTE2LXRxdDE1U2NzM3NlMUNtdm14UXBrMWprYTl6bU9tcWlzeVV0d2YxczlUYWl5bzBwMEFzdGlPZjNQcDZGdUpBQ2tYVTlIc0N0Rm84U1c5NWU1bThqU0wtVDVjOHBaQVE4OHp6YUk0YXV4bmxfSm1MQjJ6ZkdkZ202NnNoeUFkb2FhZEZPc1dCY0xERzVkb09kOHRWNF8zUDV6NXRMTl95c0lsdmRjMnI?oc=5" target="_blank" rel="noopener noreferrer">UA.NEWS (WSJ 인용) 원문 보기 ↗</a><span class="folio"><b>01</b> / 05</span></div>
+    <h2>북한 해커, 챗GPT·제미나이·클로드·그록 총동원해 4억 달러 암호화폐 털었다... 얼굴 훔쳐 가짜 화상통화까지</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>월스트리트저널(WSJ) 보도를 인용한 다수 매체에 따르면, 북한 해킹 조직이 <strong>FaceStealer</strong>라는 수법으로 <strong>4억 달러 이상</strong>의 암호화폐를 탈취했습니다. 이 과정에서 <strong>제미나이, 챗GPT, 클로드, 그록</strong> 등 미국산 AI 챗봇을 활용했다고 합니다.</p><p>이들은 피해자의 얼굴을 확보한 뒤 AI로 만든 얼굴로 <strong>가짜 화상통화</strong>에 끌어들이는 방식을 썼다고 전해집니다. 해커들의 AI 사용 로그에서는 제미나이가 가장 많았고, 챗GPT와 클로드가 뒤를 이었다는 보도도 나왔습니다. SBS, 뉴스1, 서울경제 등 국내 매체도 같은 내용을 일제히 전했습니다.</p><p class="note"><b>참고</b>대부분 WSJ 보도를 재인용한 기사라 구체적인 공격 절차와 각 챗봇의 역할은 원문 확인이 필요하다.</p></div><div class="flow"><div class="lb">흐름 짚기</div><p class="fs">AI가 점검 도구에서 공격 무기로 쓰인 사례(아르텍스)에 이어, 이번에는 상용 챗봇이 대형 금전 피해에 동원됐다는 보도가 나왔습니다.</p><ol class="n2"><li><span class="d">12/21</span><a class="tt" href="ai_briefing_2026_12_21.html">점검용 AI 아르텍스, 해킹에 악용</a></li><li class=now><span class="d">12/27</span><span class="tt">북한, 4대 챗봇으로 4억 달러 탈취</span></li></ol></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>AI 서비스가 공격자의 생산성 도구로 쓰인 사례가 이제 수억 달러 규모의 실제 피해로 확인됐습니다. 영상통화 속 얼굴과 목소리를 신뢰의 근거로 삼던 관행이 흔들리고 있습니다. AI 업체들이 계정 모니터링과 오남용 차단을 얼마나 강화하느냐도 다음 쟁점이 됩니다.</p></div><div class="stamp"><div class="lb">개발자에게 미치는 영향 <span class="chip">주의</span></div><p><strong>얼굴이나 영상통화만으로 본인을 확인하는 흐름</strong>은 더 이상 안전하다고 보기 어렵습니다. 송금, 권한 변경, 계정 복구처럼 돈과 권한이 오가는 구간은 추가 인증 단계가 필요한지 다시 따져야 합니다.</p><p class="try"><b>지금 해볼 것</b>내가 다루는 서비스에서 영상 통화나 얼굴 확인에만 의존하는 중요 단계가 있는지 목록으로 정리해 보기</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="ai-2" style="--bg:#ffffff;--fg:#111111;--n:#f1f0ec;--sb:#ff3d1f;--sf:#ffffff;--acc:#ff3d1f;--hl:#ffd0c6;--hlf:#111111">
+  <div class="big" aria-hidden="true">2</div>
+  <div class="in">
+    <div class="top"><span class="sticker">제품 업데이트</span><a class="src" href="https://news.google.com/rss/articles/CBMijAFBVV95cUxPLXgwVmstZDhUZnhtX3dlcXh5QXNTamFkdTZzUzY3bW9DZldBZVlqR0dDT2tyS0RXQ0t1RTl4NEU4dm9XZU1pU2RxbFI0T2l2TmV4bHZ2QWhKdElncnM1T3BLZWIxVUZPbWVQMGZabHF3bDhhNW12T0ZhTE5PN3pVLWkzczljLTJjNjBDUg?oc=5" target="_blank" rel="noopener noreferrer">The Tech Buzz 원문 보기 ↗</a><span class="folio"><b>02</b> / 05</span></div>
+    <h2>구글, 제미나이 'AI 스킬'을 전 사용자에게 무료 개방</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>구글이 <strong>제미나이의 AI 스킬(Skills)</strong> 기능을 <strong>모든 사용자에게 무료로</strong> 열었다고 The Tech Buzz가 전했습니다. 이전까지는 일부 사용자나 유료 이용자 중심이었던 기능이 무료 계정까지 확대된 것입니다.</p><p>경쟁 서비스들이 에이전트형 기능을 유료 요금제에 묶어 두는 가운데, 구글은 무료 사용자 기반에 먼저 풀어 사용 습관을 선점하는 쪽을 택한 모양새입니다.</p><p class="note"><b>참고</b>스킬의 구체적인 구성 방식과 제공 범위는 원문에서 확인해야 한다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>챗봇 경쟁의 축이 모델 성능에서 반복 작업을 얼마나 쉽게 맡길 수 있느냐로 옮겨가고 있습니다. 핵심 기능을 무료로 푸는 전략은 사용자 습관과 데이터를 먼저 확보하려는 점유율 경쟁의 일부입니다.</p></div><div class="stamp"><div class="lb">개발자에게 미치는 영향 <span class="chip">바로 써보기</span></div><p>무료 계정으로도 써볼 수 있어 <strong>반복 업무를 챗봇에 위임하는 방식</strong>을 비용 부담 없이 실험할 수 있습니다. 코드 리뷰 요약, 로그 해석, 문서 초안처럼 매번 같은 프롬프트를 쓰던 작업이 후보입니다.</p><p class="try"><b>지금 해볼 것</b>제미나이 무료 계정에서 스킬 메뉴를 열어 내가 매주 반복하는 작업 하나를 맡길 수 있는지 시험해 보기</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="ai-3" style="--bg:#ffb6d3;--fg:#111111;--n:#ff9dc4;--sb:#111111;--sf:#ffffff;--acc:#111111;--hl:#ffffff;--hlf:#111111">
+  <div class="big" aria-hidden="true">3</div>
+  <div class="in">
+    <div class="top"><span class="sticker">제품 업데이트</span><a class="src" href="https://news.google.com/rss/articles/CBMicEFVX3lxTE9xOTZVX3lIV21yOTlKcDd2bVNJN0VCZUdNc1hXcVctc3lSTXNrMmdyQkNHblhfeDBjYU1SWmcwekxfYjZ0ZjY1Rmt0U3FxOW41ZGZHTjdxcUxFY1Y0UUwweWt2Y1JJV1Myek5VLWk3QzQ?oc=5" target="_blank" rel="noopener noreferrer">Emergent 원문 보기 ↗</a><span class="folio"><b>03</b> / 05</span></div>
+    <h2>클로드, '저장된 로그인' 베타 시작... 미국 유료 사용자부터</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>Emergent에 따르면 앤스로픽이 <strong>Claude의 'Saved Logins(저장된 로그인)' 베타</strong>를 <strong>미국 유료 사용자</strong>부터 순차적으로 제공하기 시작했습니다. 아직은 미국 유료 사용자로 한정된 베타 단계입니다.</p><p>로그인 정보를 저장해 두는 기능은 AI가 사용자 대신 웹 서비스에 접속해 일을 처리하는 흐름과 맞닿아 있습니다. 편의성이 커지는 만큼 AI에 어떤 계정 권한을 맡길지가 중요한 문제가 됩니다.</p><p class="note"><b>참고</b>저장된 로그인의 구체적인 동작 방식과 보안 구조는 기사 정보만으로는 확인되지 않는다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>AI가 대화 상대를 넘어 사용자 계정으로 직접 일하는 단계로 가고 있습니다. 이때 계정 자격 증명을 어디에 어떻게 보관하고 어디까지 쓰게 하느냐가 제품 신뢰의 핵심이 됩니다.</p></div><div class="stamp"><div class="lb">개발자에게 미치는 영향 <span class="chip">주의</span></div><p>AI 에이전트에 로그인 권한을 맡기는 사례가 늘면 <strong>업무 계정과 AI의 접근 범위를 분리해서 설계</strong>해야 합니다. 에이전트가 쓰는 계정은 권한을 최소화하고 접근 기록을 남기는 것이 기본이 됩니다.</p><p class="try"><b>지금 해볼 것</b>AI 도구에 연결해 둔 계정이나 토큰이 있다면 권한 범위를 확인하고 불필요한 권한을 줄여 보기</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="ai-4" style="--bg:#111111;--fg:#ffffff;--n:#1f1f1f;--sb:#ff3d1f;--sf:#ffffff;--acc:#ffb6d3;--hl:transparent;--hlf:#ffd400">
+  <div class="big" aria-hidden="true">4</div>
+  <div class="in">
+    <div class="top"><span class="sticker">산업 동향</span><a class="src" href="https://news.google.com/rss/articles/CBMicEFVX3lxTE80YlJWVzc2VnZMNzk5d3ZXbmdvbWNMcDd2ZU1pUGdHQkg1dlFwUXJzLTZ3aEZhRHdsNDQyaGhSYXpybExucE1NUWxuQ2FDcFdGUFdocTFWaGMxUlFmM0oxUmMwbU5LUVJKN3hKRTR6aXk?oc=5" target="_blank" rel="noopener noreferrer">theoptimist.news 원문 보기 ↗</a><span class="folio"><b>04</b> / 05</span></div>
+    <h2>젠슨 황의 '네모트론 4' 구상... 엔비디아, 프런티어 모델 경쟁에 발 넓힌다</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>theoptimist.news는 엔비디아가 <strong>프런티어급 AI 모델</strong>을 겨냥해 <strong>Nemotron 4</strong> 계획을 내놓았다고 전했습니다. GPU 공급사로 알려진 엔비디아가 자체 모델 라인업을 키우겠다는 신호입니다.</p><p>엔비디아는 이미 Nemotron 시리즈를 운영해 왔습니다. 이번 구상은 그 후속 세대로 모델 영역의 존재감을 더 키우려는 움직임으로 읽힙니다.</p><p class="note"><b>참고</b>Nemotron 4의 공개 시점, 규모, 라이선스는 기사 제목만으로는 확인되지 않는다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>칩을 파는 기업이 모델까지 만들면 모델 회사, 클라우드, 칩 회사의 경계가 흐려집니다. 모델을 하드웨어에 맞춰 최적화하는 전략이 강해질 수 있어, 선택지가 늘어나는 동시에 특정 생태계 종속에 대한 고민도 커집니다.</p></div><div class="stamp"><div class="lb">개발자에게 미치는 영향 <span class="chip">지켜보기</span></div><p>당장 바뀌는 것은 없지만, <strong>엔비디아 계열 모델이 선택지로 추가될 가능성</strong>이 생겼습니다. 모델 교체가 쉽도록 호출부를 추상화해 두면 새 선택지가 나올 때 비교 비용이 줄어듭니다.</p><p class="try"><b>지금 해볼 것</b>현재 프로젝트에서 LLM 호출 코드가 특정 벤더 SDK에 직접 묶여 있는지 확인하고 교체 지점을 메모해 보기</p></div></aside>
+    </div>
+  </div>
+</article>
+<article class="spread" id="ai-5" style="--bg:#ff3d1f;--fg:#111111;--n:#ff5e44;--sb:#111111;--sf:#ffffff;--acc:#ffffff;--hl:#ffd400;--hlf:#111111">
+  <div class="big" aria-hidden="true">5</div>
+  <div class="in">
+    <div class="top"><span class="sticker">산업 동향</span><a class="src" href="https://news.google.com/rss/articles/CBMibEFVX3lxTFByU0pmN1dnN0VpOWszMEtuSTZHZEJWNFVBR2VPb1QtaXVadWFDMG4yU1VUTU5kc1ZpVzFjS1pDZkp4Q3JVaGczVFcxWi1WNGpCN2QxMXhJZ1FLNlJQUDNwcEd5cmY1U0RUa3pwMg?oc=5" target="_blank" rel="noopener noreferrer">데일리시큐 원문 보기 ↗</a><span class="folio"><b>05</b> / 05</span></div>
+    <h2>2027년 AI 보안 8대 전망... 기업 보안의 최대 과제는 'AI 에이전트의 접근 권한'</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>데일리시큐는 <strong>2027년 AI 보안 8대 전망</strong>을 정리하며 <strong>AI 에이전트의 접근 권한</strong>을 기업 보안의 최대 과제로 꼽았습니다. 에이전트가 사내 시스템과 데이터에 접근하는 일이 늘면서 권한 관리가 핵심 쟁점이 된다는 진단입니다.</p><p>앞서 국내에서는 국가 대표 AI 후보 기업의 보안 취약점 논란이 있었고, 해외에서는 AI 접근권을 가로채는 LLMjacking이 이어졌습니다. 이번 전망은 이런 사고들을 내년 보안 과제로 정리한 성격입니다.</p><p class="note"><b>참고</b>8대 전망의 나머지 항목은 기사 제목만으로는 확인되지 않는다.</p></div><div class="flow"><div class="lb">흐름 짚기</div><p class="fs">국내 AI 보안 경고와 AI 접근권 탈취 사고가 이어지더니, 이제 에이전트 권한 관리가 내년의 최대 보안 과제로 꼽힙니다.</p><ol class="n3"><li><span class="d">12/23</span><a class="tt" href="ai_briefing_2026_12_23.html">업스테이지마저 뚫렸다, 보안 경고등</a></li><li><span class="d">12/26</span><a class="tt" href="ai_briefing_2026_12_26.html">LLMjacking, AI 접근권 탈취</a></li><li class=now><span class="d">12/27</span><span class="tt">2027 AI 보안 전망, 에이전트 권한이 1순위</span></li></ol></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>보안의 초점이 모델 자체의 안전성에서 에이전트에게 어떤 권한을 주느냐로 옮겨가고 있습니다. 사람 계정 중심으로 짜인 권한 체계는 자동으로 움직이는 에이전트에 맞게 다시 설계해야 합니다.</p></div><div class="stamp"><div class="lb">개발자에게 미치는 영향 <span class="chip">공부해 둘 것</span></div><p>에이전트 도입이 늘수록 <strong>최소 권한, 토큰 범위 제한, 호출 로그 추적</strong>이 개발자의 기본 업무가 됩니다. API 키와 서비스 계정을 에이전트용으로 따로 발급하고 만료 정책을 두는 습관이 필요해집니다.</p><p class="try"><b>지금 해볼 것</b>내가 쓰는 AI 도구나 자동화 스크립트가 가진 API 키와 권한 범위를 한 장짜리 표로 정리해 보기</p></div></aside>
+    </div>
+  </div>
+</article>
+<section class="todo-sec"><div class="in"><span class="sticker">개발자 체크리스트</span><h2>오늘 해볼 것 5가지</h2><ul class="todo"><li><a href="#ai-1"><span class="k">01</span><span class="t">내가 다루는 서비스에서 영상 통화나 얼굴 확인에만 의존하는 중요 단계가 있는지 목록으로 정리해 보기<small>글로벌 이슈</small></span></a></li><li><a href="#ai-2"><span class="k">02</span><span class="t">제미나이 무료 계정에서 스킬 메뉴를 열어 내가 매주 반복하는 작업 하나를 맡길 수 있는지 시험해 보기<small>제품 업데이트</small></span></a></li><li><a href="#ai-3"><span class="k">03</span><span class="t">AI 도구에 연결해 둔 계정이나 토큰이 있다면 권한 범위를 확인하고 불필요한 권한을 줄여 보기<small>제품 업데이트</small></span></a></li><li><a href="#ai-4"><span class="k">04</span><span class="t">현재 프로젝트에서 LLM 호출 코드가 특정 벤더 SDK에 직접 묶여 있는지 확인하고 교체 지점을 메모해 보기<small>산업 동향</small></span></a></li><li><a href="#ai-5"><span class="k">05</span><span class="t">내가 쓰는 AI 도구나 자동화 스크립트가 가진 API 키와 권한 범위를 한 장짜리 표로 정리해 보기<small>산업 동향</small></span></a></li></ul></div><div class="word" aria-hidden="true">TRY THIS</div></section>
+<section class="take"><div class="in"><h2>핵심<br>테이크어웨이</h2><ul><li><span>북한 해커가 <strong>챗GPT·제미나이·클로드·그록</strong>을 모두 썼다는 보도가 나왔습니다. 영상통화 속 얼굴만으로 본인을 믿는 시대는 끝나가고 있습니다.</span></li><li><span>구글은 <strong>제미나이 스킬을 무료 개방</strong>했고 앤스로픽은 <strong>클로드 저장된 로그인 베타</strong>를 시작했습니다. AI가 대신 일하는 기능이 빠르게 퍼지는 만큼 맡기는 권한의 범위를 먼저 정해야 합니다.</span></li><li><span>국내외 모두 보안의 초점이 <strong>AI 에이전트의 접근 권한</strong>으로 모이고 있습니다. 오늘 쓰는 키와 토큰의 권한부터 점검해 두세요.</span></li></ul></div></section>
+</div><!-- /tab-ai -->
+<div id="tab-it" class="tab-pane">
+<section class="cover it">
+  <div class="in">
+    <div class="meta"><span>2026.12.27 (일)</span><span>매일 아침 6시 · 3분 읽기</span></div>
+    <span class="sticker">국내 IT 회사 동향</span>
+    <h1><span>오늘은 수집 기간 내 M&amp;A·투자·경영 이슈가 확인되지 않은 가운데, 이용자 100만 명이 몰린 서비스 논란만 포착됐습니다.</span></h1>
+  </div>
+  <div class="giant" aria-hidden="true">12.27<small>일</small></div>
+</section><section class="toc"><div class="in"><h2>오늘의 기사 1건</h2><div class="row"><a href="#it-1"><span class="n">1</span><span class="c">시장 동향</span><b>'킥라니' 비난에도 100만 명 몰렸다…논란 속 이용자 쏠림 포착</b></a></div></div></section>
+<article class="spread" id="it-1" style="--bg:#2335ff;--fg:#ffffff;--n:#3b4cff;--sb:#ffd400;--sf:#111111;--acc:#ffd400;--hl:transparent;--hlf:#ffd400">
+  <div class="big" aria-hidden="true">1</div>
+  <div class="in">
+    <div class="top"><span class="sticker">시장 동향</span><a class="src" href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RNkUtdUdoaEhiNF9idzZ3Y2FVNUtCWDJOb2hkTGowRHplM0RBc1VhSUNTZ09VRWNycGNQMWE1SzNmVGtMbjd3MnRaTFU1MU0xRlJZRWl3?oc=5" target="_blank" rel="noopener noreferrer">헤럴드경제 원문 보기 ↗</a><span class="folio"><b>01</b> / 01</span></div>
+    <h2>'킥라니' 비난에도 100만 명 몰렸다…논란 속 이용자 쏠림 포착</h2>
+    <div class="cols">
+      <div class="main"><div class="body"><p>헤럴드경제는 12월 26일 <strong>'킥라니'</strong>라는 비난이 쏟아지는 상황에서도 <strong>100만 명</strong>이 몰렸다고 보도했습니다. '킥라니'는 무분별하게 주행하는 킥보드 이용자를 비꼬는 표현으로 쓰입니다. 기사 제목은 부정 여론과 이용자 쏠림이 동시에 나타났다는 점을 부각합니다.</p><p class="note"><b>참고</b>수집된 정보가 기사 제목뿐이라 해당 서비스·기업명과 100만 명이 몰린 구체적 맥락은 확인되지 않았습니다.</p></div></div>
+      <aside><div class="quote"><span class="lb">시사점</span><p>여론의 비판과 실제 이용 수요가 엇갈리는 현상은 모빌리티·플랫폼 업계가 안전 규제와 이용자 확대 사이에서 균형을 잡아야 하는 과제를 보여줍니다.</p></div></aside>
+    </div>
+  </div>
+</article><section class="take"><div class="in"><h2>핵심<br>테이크어웨이</h2><ul><li><span>수집 기간 내 기사 2건 중 국내 IT 기업의 <strong>M&amp;A·투자·경영 변동</strong>에 해당하는 신규 사안은 확인되지 않았습니다.</span></li><li><span><strong>'킥라니' 논란 속 100만 명 쏠림</strong>은 부정 여론과 이용 수요가 공존하는 플랫폼 시장의 단면입니다.</span></li><li><span>[2]번 기사는 <strong>베트남 기업의 해외 진출</strong> 관련 내용이라 국내 IT 업계 동향 기준에서 제외했습니다.</span></li></ul></div></section>
+</div><!-- /tab-it -->
+</main>
+<footer class="footer"><div class="in"><span><b>AI 데일리 브리핑</b>바쁜 사람을 위한 3분 AI 뉴스</span><span>2026.12.27 (일) · © keyboard@kakao.com</span></div></footer>
+<script>
+{
+  function switchTab(btn, id) {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById(id).classList.add('active');
+    window.scrollTo({ top: 0 });
+    const au = document.querySelector('.listen audio');
+    if (au && id !== 'tab-ai') au.pause();
+  }
+  window.switchTab = switchTab;
+  const au = document.querySelector('.listen audio'), btn = document.getElementById('play-btn'),
+        prog = document.getElementById('play-prog'), time = document.getElementById('play-time');
+  const fmt = s => isFinite(s) ? Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0') : '0:00';
+  if (au && btn) {
+    btn.addEventListener('click', () => { au.paused ? au.play().catch(() => {}) : au.pause(); });
+    au.addEventListener('play', () => { btn.classList.add('on'); btn.setAttribute('aria-label', '일시정지'); });
+    au.addEventListener('pause', () => { btn.classList.remove('on'); btn.setAttribute('aria-label', '재생'); });
+    const tick = () => {
+      prog.firstChild.style.width = (au.duration ? au.currentTime / au.duration * 100 : 0) + '%';
+      time.textContent = au.currentTime ? fmt(au.currentTime) + ' / ' + fmt(au.duration) : fmt(au.duration);
+    };
+    au.addEventListener('timeupdate', tick); au.addEventListener('loadedmetadata', tick);
+    prog.addEventListener('click', e => {
+      const r = prog.getBoundingClientRect();
+      if (au.duration) au.currentTime = (e.clientX - r.left) / r.width * au.duration;
+    });
+  }
+  const bar = document.getElementById('read-bar');
+  if (bar) {
+    const upd = () => {
+      const h = document.documentElement.scrollHeight - innerHeight;
+      bar.style.transform = 'scaleX(' + (h > 0 ? scrollY / h : 0) + ')';
+    };
+    addEventListener('scroll', upd, { passive: true }); upd();
+  }
+}
+</script>
+</body>
+</html>
