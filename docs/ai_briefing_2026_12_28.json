@@ -1,0 +1,106 @@
+{
+  "date": "2026.12.28 (월)",
+  "one_liner": "구글도 제미나이에 '암호 해독 금지' 안전장치를 달았고, 그록 4.8과 클로드 오퍼스 5.6은 벤치마크로, 앤스로픽과 중국은 접근 제한으로 맞붙은 하루.",
+  "news": [
+    {
+      "number": 1,
+      "category": "제품 업데이트",
+      "title": "구글, 제미나이에도 '암호 해독 금지' 빗장... OpenAI·앤스로픽 뒤따랐다",
+      "body": "구글이 **Gemini 4 Carbon**과 **Gemini 4 Neon**에 **암호 해독(cryptanalysis) 방지 안전장치**를 넣기 시작했다. 널리 쓰이는 암호를 AI가 깨거나 약화하는 데 도움을 주지 못하도록 막는 조치다. TechCrunch, Gizmodo, 9to5Google, Business Insider 등 주요 매체가 일제히 보도했다.\n\n이로써 구글은 **앤스로픽, OpenAI에 이어 AI의 암호 해독 활용을 제한하는 세 번째 대형 모델 업체**가 됐다. 일부 보도는 구글이 불과 몇 주 전 AI의 도움을 받은 **RSA 공격 연구**를 공개했다는 점을 짚으며 이번 조치의 시점에 주목했다.",
+      "note": "",
+      "insight": "프런티어 모델 3사가 모두 암호 해독 보조를 제한하게 되면서, 이 영역은 업계 공통의 안전 기준으로 자리 잡는 분위기다. 보안 연구자는 모델이 정당한 연구까지 거절하는 부작용을 겪을 수 있다.",
+      "dev_tag": "[주의]",
+      "dev_impact": "암호화·보안 관련 코드를 AI와 함께 작성하거나 검토할 때 **모델이 요청을 거절하거나 답을 제한할 수 있다**. 보안 테스트, 암호 라이브러리 마이그레이션, 취약점 분석 자동화 파이프라인이 있다면 응답 실패에 대비한 예외 처리가 필요하다.",
+      "dev_try": "사내 보안·암호 관련 프롬프트나 자동화 스크립트 중 AI에 의존하는 부분을 목록으로 정리하고, 거절 응답이 올 때의 대체 경로가 있는지 점검해 보기",
+      "source": "9to5Google",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkVk9jUzNpbHVtNjhwdkM1dUdjc1dnVnE0QUh6bFVhUGtwZVFDWDRTTEtfRnZsd19xd3NGOXdyTDY1b0ZCdkhkX1R5RDA1cmxHeDVvd3gzdy11U2FtbldJX3NGa1IwVG9PRE1HWTFabXdDdw?oc=5"
+    },
+    {
+      "number": 2,
+      "category": "모델 릴리스",
+      "title": "그록 4.8, 순위표 6위로 껑충... 머스크 '제미나이 4 네온을 여러 벤치마크서 앞섰다'",
+      "body": "머스크가 **1.8조(1.8T) 파라미터 규모의 Grok 4.8**을 공개했고, 이 모델이 순위표에서 **6위로 크게 뛰어올랐다**는 보도가 나왔다. 머스크는 Grok 4.8이 **Gemini 4 Neon을 여러 벤치마크에서 앞선다**고 주장했다.\n\n12/26 브리핑에서 크리스마스 직후 베타 공개가 예고됐던 모델이다. 예고된 모델의 실제 성능 수치와 순위가 처음 나왔다는 점이 새로운 부분이다.",
+      "note": "제미나이 4 네온 우위는 머스크 본인의 주장이며, 순위표의 종류는 제목만으로는 확인되지 않는다.",
+      "insight": "상위권 경쟁이 구글·앤스로픽·OpenAI의 3강에서 xAI까지 넓어지는 모습이다. 다만 벤치마크는 공개 주체에 따라 해석이 갈리므로, 발표 수치보다 독립 평가 결과를 함께 봐야 한다.",
+      "dev_tag": "[지켜보기]",
+      "dev_impact": "당장 API로 쓸 수 있는지는 기사에서 확인되지 않는다. 모델 선택지가 하나 더 늘어날 가능성이 있는 만큼, **여러 모델을 쉽게 교체할 수 있는 추상화 계층**을 갖춰 두면 이런 순위 변동에 유연하게 대응할 수 있다.",
+      "dev_try": "현재 쓰는 LLM 호출 코드에서 모델 이름과 프로바이더가 설정값으로 분리돼 있는지 확인해 보기",
+      "flow": {
+        "summary": "크리스마스 직후 나온다던 Grok 4.8이 실제로 공개되어 순위와 경쟁 모델 대비 성능 주장이 나왔다.",
+        "steps": [
+          {
+            "date": "12/26",
+            "title": "Grok 4.8 베타 예고, 1.8T 모델",
+            "page": "ai_briefing_2026_12_26.html"
+          },
+          {
+            "date": "12/28",
+            "title": "Grok 4.8 공개, 순위 6위 도약",
+            "now": true
+          }
+        ]
+      },
+      "source": "WinCentral",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xU2hhaExwRGJ0X2Z5SXNJRDlhdmZrUUFWeFhFcllKNU8xMW5hakJoNmNsZm8wLVp0YVp0N1FhYlMxQkNIRlFPSlRwQzQwdmxYMkpsQ052VlFiZGo2eEFuMU5PZWV3cFRsR0RTd0xuZTY1eGZwc2JWY0ZLMUtqX3M?oc=5"
+    },
+    {
+      "number": 3,
+      "category": "모델 릴리스",
+      "title": "클로드 오퍼스 5.6, 이더리움 재단의 새 AI 코딩 벤치마크 1위",
+      "body": "이더리움 재단이 새로 만든 **AI 코딩 벤치마크**에서 앤스로픽의 **Claude Opus 5.6**이 **1위**를 차지했다는 보도가 나왔다. 12/22에 공개된 Opus 5.6이 외부 기관의 새 평가에서 가장 높은 성적을 낸 사례다.\n\n이 벤치마크는 블록체인·스마트 컨트랙트 계열 코딩 능력을 보는 평가로 보인다. 다른 모델과의 구체적 점수 차이는 제목만으로는 확인되지 않는다.",
+      "note": "세부 점수와 비교 모델은 원문 확인이 필요하다.",
+      "insight": "범용 벤치마크 외에 특정 도메인(블록체인 등)에서 만든 코딩 평가가 늘고 있다. 모델 선택 기준도 종합 순위보다 자기 분야의 평가 결과로 옮겨 가는 흐름이다.",
+      "dev_tag": "[바로 써보기]",
+      "dev_impact": "스마트 컨트랙트나 블록체인 관련 코드를 다룬다면 **Opus 5.6을 코딩 보조 후보로 올려볼 만하다**. 다만 벤치마크 1위가 곧 내 코드베이스에서의 1위는 아니므로 직접 비교가 필요하다.",
+      "dev_try": "최근 처리한 버그 수정이나 리팩터링 과제 하나를 골라 Opus 5.6과 현재 쓰는 모델에 같은 프롬프트로 시켜 결과를 비교해 보기",
+      "flow": {
+        "summary": "12/22 공개된 Opus 5.6이 이제 외부 기관의 코딩 벤치마크에서 성적을 인정받기 시작했다.",
+        "steps": [
+          {
+            "date": "12/22",
+            "title": "Claude Opus 5.6·Sonnet 5.6 공개",
+            "page": "ai_briefing_2026_12_22.html"
+          },
+          {
+            "date": "12/28",
+            "title": "Opus 5.6, 이더리움 재단 벤치 1위",
+            "now": true
+          }
+        ]
+      },
+      "source": "MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ1VqZDFNYkN1RHZaejhqbEZyQVFZUWV3WjRVa0FSQlpQbVpMVjRHZVd2R19rRWJlWDltZFI0MUJXUHUzOVMzTHVBQTZpeU1ubEpRREVrOUphREZOQUtkdkJCYU9QcGhXdW1ndzBwazJMLUtNQThzajVoNHpMa3hIVWhqRzdhSWdoU0Y3R3hn?oc=5"
+    },
+    {
+      "number": 4,
+      "category": "글로벌 이슈",
+      "title": "중국 기업들, 앤스로픽의 중국 소프트웨어·자료 접근 잇따라 제한... 'LLM 학습 제한'에 맞불",
+      "body": "중국 기업들이 **미국 앤스로픽의 중국 소프트웨어와 자료 접근을 잇따라 제한**하고 있다고 연합뉴스가 보도했다. 재경일보는 이를 **앤스로픽의 LLM 학습 제한에 대한 중국 기업들의 맞불**로 해석했다.\n\n앤스로픽이 먼저 특정 접근·학습 관련 제한을 걸었고, 중국 기업들이 상응하는 조치로 대응하는 구도다. AI 모델과 학습 데이터를 둘러싼 미중 간 접근 통제가 양방향으로 번지고 있다.",
+      "note": "어떤 중국 기업들이 어떤 방식으로 제한했는지는 원문 확인이 필요하다.",
+      "insight": "AI를 둘러싼 미중 갈등이 칩 수출 통제를 넘어 모델 접근과 학습 데이터로 번지고 있다. 서비스 지역, 데이터 출처, 약관 같은 비기술 요소가 AI 도입의 변수가 되고 있다.",
+      "dev_tag": "[주의]",
+      "dev_impact": "중국 소프트웨어나 중국발 데이터를 AI 학습·분석에 쓰거나 중국 사용자 대상 서비스에 AI API를 연결하고 있다면 **약관·접근 정책 변경으로 갑자기 막힐 위험**이 있다. 외부 모델과 데이터에 대한 의존도를 점검할 때 지역 제한도 함께 봐야 한다.",
+      "dev_try": "우리 서비스가 쓰는 외부 AI API와 데이터 소스를 나열하고, 지역·이용약관 제한이 걸려 있는 항목이 있는지 표시해 보기",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrTkNWVXFzMnc5dF83TWVzNVl0bGE0S2hsUHNwdnVONXphS0NzbkJER1ExOHdEeVFEVnhQWE5IazdiSDBCOXlqYmM2NFNpY1R0a3lfTFBYdFZEdHNjSVI1atIBYEFVX3lxTFBrTkNWVXFzMnc5dF83TWVzNVl0bGE0S2hsUHNwdnVONXphS0NzbkJER1ExOHdEeVFEVnhQWE5IazdiSDBCOXlqYmM2NFNpY1R0a3lfTFBYdFZEdHNjSVI1ag?oc=5"
+    },
+    {
+      "number": 5,
+      "category": "일자리·사회",
+      "title": "AI에게 세금 신고를 맡겨도 될까... 제미나이 4 네온, 12건 중 1건꼴로 틀렸다",
+      "body": "세금 계산 능력을 측정하는 **TaxCalcBench** 점수에서 **Gemini 4 Neon이 신고서 약 12건 중 1건꼴로 틀린 것**으로 나타났다. 'AI가 2027년에 세금 신고를 대신할 수 있나'라는 질문에 대한 답으로 제시된 결과다.\n\n최신 모델도 약 **8%대의 오류율**을 보인다는 뜻이다. 정확도가 중요한 회계·세무 업무에서는 여전히 사람의 검증이 필요하다.",
+      "note": "벤치마크의 설계와 비교 대상 모델은 원문 확인이 필요하다.",
+      "insight": "AI의 업무 대행은 점점 확대되지만, 숫자의 정확성이 생명인 영역에서는 오류율이 곧 도입의 한계선이다. 최신 모델이라도 '대부분 맞는다'와 '맡겨도 된다' 사이에는 간극이 있다.",
+      "dev_tag": "[공부해 둘 것]",
+      "dev_impact": "금융·회계·정산 같은 도메인의 기능에 LLM을 붙일 때 **계산은 코드나 규칙 엔진에 맡기고 LLM은 해석과 입력 정리에 쓰는 구조**가 안전하다. 약 8%의 오류율을 그대로 서비스에 노출하면 사고로 이어질 수 있다.",
+      "dev_try": "LLM이 숫자를 직접 계산하는 기능이 있다면, 결과를 코드로 재계산해 대조하는 검증 단계를 추가할 수 있는지 설계해 보기",
+      "source": "theoptimist.news",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SaVdTbUl5RHEtSU5OdzI0RlNULVZ4S3AzVmd2eUVrZVlNSFRzLXYyTmxrNzBzTm9Hci1LVUNpY28zMW9zSWNIN3d5MFRHWmJsanJ4ekZwM1lpUQ?oc=5"
+    }
+  ],
+  "takeaways": [
+    "**구글까지 암호 해독 제한에 합류**하면서 프런티어 3사가 모두 같은 안전 기준을 갖게 됐다. 보안 관련 AI 자동화는 거절 응답에 대비해야 한다.",
+    "**그록 4.8과 오퍼스 5.6** 모두 벤치마크 경쟁이 한창이지만, 발표 수치보다 내 업무에서의 직접 비교가 더 믿을 만하다.",
+    "**미중 AI 접근 통제**가 칩에서 모델·데이터로 번지고 있다. 외부 API와 데이터의 지역·약관 리스크를 점검해 둘 때다."
+  ]
+}
