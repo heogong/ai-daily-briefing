@@ -1,0 +1,61 @@
+{
+  "date": "2026.12.30 (수)",
+  "one_liner": "오늘 국내 IT 업계는 최대주주 변경과 각자대표 전환, 금융권 AI 인재 영입, 국산 NPU 인프라 확대처럼 지배구조와 인력을 재편해 AI 승부를 거는 흐름이 두드러졌습니다.",
+  "news": [
+    {
+      "number": 1,
+      "category": "M&A·인수합병",
+      "title": "장현국, 주식회사원 최대주주 등극…책임경영 앞세워 'AI 게임 플랫폼' 승부수",
+      "body": "장현국이 **주식회사원의 최대주주**에 오른다. 지분 확보를 통해 경영 전면에서 **책임경영**을 강화하겠다는 구상이다.\n\n주식회사원은 이를 발판으로 **'AI 게임 플랫폼'** 사업에 승부수를 던진다. 최대주주 변경과 사업 방향 설정이 함께 나온 만큼, 지배구조 재편과 신사업 전략이 한 묶음으로 추진되는 모습이다.",
+      "note": "기사 요약 기준으로 지분 취득 규모와 방식, 거래 금액은 확인되지 않았습니다.",
+      "insight": "경영진이 직접 최대주주로 나서는 것은 AI 사업 전환기에 의사결정 속도와 책임 소재를 분명히 하려는 시도로 읽힙니다. 게임 업계에서 AI를 플랫폼 전략의 중심에 두는 움직임이 지배구조 변화와 함께 나타난다는 점에서 눈여겨볼 만합니다.",
+      "source": "테크M",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54emg2TVMtdU5RNjRyV2laVFZ6eHBwWGtpeUpYNDhLWXdmOThIMDJ0TkhtZUpxSnNFby16UmhtYmE3ZFpNaFk0MGt2U0NBdVQ5YTNFRGJhakJ2Uy1YZVVfUnJveTZSZ9IBakFVX3lxTE1RN2tyOGhyd3A1U1lqQm5YUnhReWpTLVFFMlRza2s5cTBkVzNrYkZiejQxbndsTlhnYzB4T2RHa2hxZHVPSlJZR3Z6RERhaDA0RF90b3dTbDh3SzdNTy1qeDgxMFV4OGcyQmc?oc=5"
+    },
+    {
+      "number": 2,
+      "category": "경영·인사",
+      "title": "이글루코퍼레이션, 김은중·이현서 각자대표 체제 출범…적자 탈출 승부수",
+      "body": "보안 기업 **이글루코퍼레이션**이 **김은중·이현서 각자대표 체제**로 전환했다. 새 체제는 **적자 탈출**을 위한 승부수로 제시됐다.\n\n**이득춘 회장**은 대표직에서 물러나 이사회에서 후방 지원을 맡는다. 경영 일선은 두 대표가 이끌고, 회장은 이사회를 통해 지원하는 구조다.",
+      "note": "",
+      "insight": "창업 세대 회장이 이사회로 물러나고 각자대표가 실무를 맡는 구조는 중견 IT 기업의 세대교체 방식 가운데 하나입니다. 실적 부진 국면에서 책임 경영 체제를 새로 짠 만큼 내년 수익성 개선 성과가 이 체제의 첫 시험대가 될 전망입니다.",
+      "source": "굿모닝경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTel9FOWZYNUdsNGs1YVZVU2VNd2xkOW1ydlRIWk5KTUo0X0xDUkcwSlFxVU1lWDNmNnRJSy1ROVlxZEp6SlpJVzRxeVRueThnRzVNa3BabUxxOTNTYTk2X252WWVEdlU1dk9jXw?oc=5"
+    },
+    {
+      "number": 3,
+      "category": "경영·인사",
+      "title": "iM금융, AI 전환·자금시장 강화 위해 KT DS·국민은행 출신 영입",
+      "body": "**iM금융**이 **AI 전환**과 **자금시장 경쟁력 강화**를 위해 외부 인재를 영입했다. IT 분야는 **KT DS** 출신, 자금시장 분야는 **국민은행** 출신이다.\n\n앞서 황병우 회장의 연임이 확정된 데 이어 핵심 부문 임원 인선이 이어진 것이다. 연임 이후 첫 조직 보강으로, AI와 자금시장이 우선 과제로 꼽혔다는 점이 확인된다.",
+      "note": "",
+      "insight": "금융지주가 AI 전환 인력을 IT 서비스 기업에서 데려오는 흐름은 금융권과 IT 업계 사이 인재 이동이 활발해지고 있음을 보여줍니다. 지방금융에서 전국구 금융그룹으로 도약해야 하는 iM금융에게 디지털 역량 확충은 핵심 과제입니다.",
+      "source": "뉴스웍스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aTVZqM2ZfWERoTWRwaTl4RDROS0JGOHFCUVktTUZJYlpVU3IwV19GY1daQzNDeW1xWFA0MWdoYkVCZzIxNVNkRU1hU281Ry1yWG9MWnFaOUhrSmhRalFjT25aWTNkYW1QRWgwYmtOWdIBc0FVX3lxTE1Ld0IxYkVrRmRTcjhrS0VZamZGVEo4REQ5ZnZkdXFIQllqNXlfYnZ4SnQyOV9SdjF6N1JGdWd2RHNZRUlhbEt3M0M4SnNObWV4M0VBQWwzVUNBTGQ2QTNEV3UyaXRIeXlkSmc5MEpsQndOMTQ?oc=5"
+    },
+    {
+      "number": 4,
+      "category": "시장 동향",
+      "title": "넷리스트 '삼성·마이크론서 15억달러 특허료 수입'…메모리 특허 분쟁의 무게",
+      "body": "메모리 반도체 기업 **넷리스트**가 **삼성전자와 마이크론으로부터 15억 달러 규모의 특허료 수입**을 언급했다. 두 글로벌 메모리 업체를 상대로 한 특허 수익이 거론된 것이다.\n\n15억 달러는 한화로 약 2조 원 안팎의 규모로, 특허 라이선스와 소송이 반도체 업계에서 실질적인 비용과 수익 요인으로 작용하고 있음을 보여준다.",
+      "note": "15억 달러가 확정 수령액인지 기대 수입인지, 지급 시점과 구조는 원문 확인이 필요합니다.",
+      "insight": "삼성전자를 포함한 메모리 업체들이 AI 반도체 수요 확대 국면에서 지식재산권 리스크에 노출돼 있음을 다시 보여주는 사례입니다. 특허 분쟁 결과에 따라 업체의 비용 구조가 달라질 수 있어 업계 전반의 IP 대응 전략이 중요해지고 있습니다.",
+      "source": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10aGdDNkdlWmt6dXZnV0VKZm9iTWdIREJjTnZnVmhKRWtYNFg3UEFMZ1NwU29ycXozUFNoa09HenZ1YWxNMHF6NEVIUk55SUFnc3VwTzJzSndXZw?oc=5"
+    },
+    {
+      "number": 5,
+      "category": "사업 전략",
+      "title": "디딤, 국산 NPU 기반 AI 데이터센터 인프라 공급 확대",
+      "body": "**디딤**이 **국산 NPU 기반 AI 데이터센터 인프라**의 공급을 확대한다. 엔비디아 GPU 중심의 시장에서 국산 AI 반도체를 활용한 인프라 공급 범위를 넓히겠다는 행보다.\n\n국산 NPU를 데이터센터 인프라에 적용해 공급을 키우는 전략으로, 국내 AI 반도체 생태계의 상용화 사례로 주목된다.",
+      "note": "공급 규모, 고객사, 계약 금액 등 세부 수치는 기사 요약에서 확인되지 않았습니다.",
+      "insight": "AI 데이터센터 투자가 이어지는 가운데 국산 NPU가 실제 인프라 공급 단계로 진입하고 있다는 신호입니다. 국내 AI 반도체 기업과 인프라 업체의 협력이 확대되면 GPU 의존도를 낮추는 대안 시장이 형성될 수 있습니다.",
+      "source": "Dosya Haber",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XdHZmajZudGlVQWlxTkI3ZHl2RnFPNjdCWjFIWWpQVTVZUFh5N3QzYXl0N1F2OU90OG9hXzhyQmk5dUpsTHZYbEdqeVFpa1E3eG9zMXo2WXNIaE4xcnplVVpWWjZ4ejE0eVE?oc=5"
+    }
+  ],
+  "takeaways": [
+    "**지배구조 재편**이 AI 전략과 맞물려 진행 중입니다. 주식회사원은 최대주주 변경, 이글루코퍼레이션은 각자대표 전환으로 경영 체제를 새로 짰습니다.",
+    "[1229-4]에서 다룬 황병우 회장 연임 이후 iM금융이 **KT DS·국민은행 출신을 영입**하며 AI 전환과 자금시장 강화에 착수했습니다. 금융권과 IT 업계 간 인재 이동이 이어지는 흐름입니다.",
+    "**국산 NPU 인프라 공급 확대**(디딤)와 **메모리 특허료 이슈**(넷리스트)는 AI 반도체 생태계에서 기술 자립과 IP 리스크가 함께 커지고 있음을 보여줍니다."
+  ]
+}
