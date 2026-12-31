@@ -1,0 +1,126 @@
+{
+  "date": "2027.01.01 (금)",
+  "one_liner": "새해 첫날, 제미나이 코드 유출의 여파로 앤스로픽의 보안 선언과 NSA의 암호 경고가 나왔고 Flash API 가격 인상과 Grok 5 베타 소식도 겹쳤다.",
+  "news": [
+    {
+      "number": 1,
+      "category": "글로벌 이슈",
+      "title": "구글 다음은 앤스로픽이었다... 해킹 시도 막아낸 아모데이 '속도 늦추더라도 보안이 최우선'",
+      "body": "앤스로픽이 최근 자사를 겨냥한 **사이버 공격 시도를 확인하고 모두 막아냈다**고 밝혔다. 보도에 따르면 공격 시기는 구글 제미나이 4 코드가 털린 크리스마스 무렵과 겹친다. 다리오 아모데이 CEO는 보안을 **'최우선 과제'**로 삼겠다고 했고, 필요하다면 **AI 개발 속도를 늦춰서라도 보안을 강화**해야 한다는 입장을 밝혔다.\n\n한편 구글은 제미나이 코드 유출과 관련해 **SEC에 사이버 사고 보고서를 제출**한 것으로 전해졌다. 일부 매체는 이번 사건을 솔라윈즈 사태에 빗대며 보안주 흐름을 따져 보고 있다. 투자자들도 연말 칩 수출 규제와 제미나이 해킹을 함께 주시하는 분위기다.",
+      "note": "앤스로픽 공격의 배후와 구체적 수법은 기사들에서 확인되지 않는다.",
+      "insight": "프런티어 AI 기업의 모델 코드와 인프라가 실제 공격 표적이 된다는 점이 연달아 확인됐다. AI 업계의 경쟁 구도가 성능뿐 아니라 보안 신뢰도로도 갈리기 시작했고, 'AI 기업이 털리면 그 API를 쓰는 고객은 어떻게 되나'라는 공급망 질문이 커졌다.",
+      "dev_tag": "[주의]",
+      "dev_impact": "LLM API를 쓰는 서비스라면 **공급사 보안 사고가 곧 내 서비스의 리스크**가 될 수 있다. 이번 사건은 키 관리, 프롬프트에 넣는 데이터 범위, 공급사 장애·사고 시 대체 경로를 점검할 계기다.",
+      "dev_try": "우리 서비스가 호출하는 LLM API 키의 저장 위치와 로테이션 주기, 프롬프트에 들어가는 민감 데이터 항목을 한 번 훑어보기",
+      "flow": {
+        "summary": "제미나이 4 코드 유출로 시작된 사건이 이제 앤스로픽 공격 시도와 AI 업계 전반의 보안 우선 선언으로 번졌다.",
+        "steps": [
+          {
+            "date": "12/31",
+            "title": "제미나이 4 코드 유출, FBI 수사",
+            "page": "ai_briefing_2026_12_31.html"
+          },
+          {
+            "date": "01/01",
+            "title": "앤스로픽도 공격받았으나 막아냈다",
+            "now": true
+          }
+        ]
+      },
+      "source": "BleepingComputer",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcjRsY2NGRW1zaTN2MHhsd1A3bnYta2VzMk9oMzFzYzRzbWc4SmowYV9OVDYzcU9tVnB1dHFPZmwyQzB4NUJkVW43b294R1dTV0ZNZUNYa1RqeWJOaXV3TW52V1pzR29SaXFzck1NdDNUSkpCX3owbkdvaWVYUVk0OHl1ajNNaXJ4QVZ3NURzSXZKNy13cHlTcDNYVUtReWpoNHJGRVB6enlGajFM?oc=5"
+    },
+    {
+      "number": 2,
+      "category": "글로벌 이슈",
+      "title": "NSA '인터넷 암호가 위험하다'... AI가 찾아낸 약점에 암호 4계열 교체 권고",
+      "body": "미국 NSA가 **AI가 찾아낸 위험**을 이유로 **네 가지 암호 계열을 교체하라고 권고**했다. 외신은 AI 기술의 진전이 인터넷 전반에서 쓰는 암호 체계를 위협할 수 있다는 경고로 전했다.\n\nAI가 보안 약점을 찾는 능력은 이미 다른 곳에서도 확인되고 있다. 아직 공개되지 않은 제미나이 4 네온 2가 리눅스 커널 버그를 찾는 데 쓰이고 있다는 보도도 같은 날 나왔다.",
+      "note": "기사 제목과 요약만으로는 네 가지 계열이 구체적으로 무엇인지, 교체 기한이 언제인지 확인되지 않는다.",
+      "insight": "AI가 코드와 암호 구현의 취약점을 찾는 도구로 쓰이면서 정부 보안 기관이 공개적으로 교체를 권고하는 단계에 접어들었다. 공격과 방어 양쪽에서 AI 보안 점검이 표준 업무가 되고 있다.",
+      "dev_tag": "공부해 둘 것",
+      "dev_impact": "암호 알고리즘 교체 권고는 결국 **TLS 설정, 토큰 서명, 저장 데이터 암호화 같은 현업 코드**에 영향을 준다. 어떤 알고리즘을 어디에 쓰는지 모르면 권고가 나와도 대응이 늦어진다.",
+      "dev_try": "내 서비스의 TLS 설정, JWT 서명 알고리즘, DB 암호화 방식을 목록으로 정리해 보기",
+      "flow": {
+        "summary": "AI의 암호 해독 악용을 막으려는 AI 기업들의 빗장에 이어, 이제 정부 기관이 암호 체계 자체를 바꾸라고 나섰다.",
+        "steps": [
+          {
+            "date": "12/28",
+            "title": "구글도 제미나이 암호 해독 금지",
+            "page": "ai_briefing_2026_12_28.html"
+          },
+          {
+            "date": "01/01",
+            "title": "NSA, AI 위험 이유로 암호 교체 권고",
+            "now": true
+          }
+        ]
+      },
+      "source": "The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdVllekdieEF4d0oyOW1TMmRCVXlZR0xoX19WR0VTZnA0WERmQjZWeVIyNEJGUFVIMXhIbTgxY3hnSk9Sc1ZjeVhaQlNOaUVUcE44clg2N3hUYzZuQ1RKcFlRREhRTG51aDI3NzNPTTB1anBXa3FfUlFLR3ZVaEI5b3hUZ2RTUDAtVGJ0TG52VHRkRzl3amdGcjNIYWw1OThQVlg2SXdYTzZ5bmszeUd1NUFlYVBRQkJ0Y0pZZUpfR3MyZTBtN2dlcnViTVJUYWpFcmhWckY0RHNoMVhhQUJ2N2RKZlIyTjN5WjU1c0pB?oc=5"
+    },
+    {
+      "number": 3,
+      "category": "제품 업데이트",
+      "title": "제미나이 Flash API, 새해부터 가격 두 배... 12월 31일에 끝난 입력 단가 $0.75",
+      "body": "보도에 따르면 구글 **Gemini API의 Flash 계열 모델 가격이 1월 1일부터 두 배**가 된다. 제미나이 3.7 Flash의 **입력 단가 $0.75 가격은 12월 31일로 종료**되는 것으로 전해졌다.\n\n저가 모델의 대명사였던 Flash 계열이어서, 대량 호출이나 배치 처리에 Flash를 쓰던 서비스는 새해 첫 청구서부터 영향을 받을 수 있다.",
+      "note": "소규모 매체 한 곳의 보도이므로 정확한 새 단가와 적용 모델은 구글 공식 가격표에서 확인해야 한다.",
+      "insight": "AI 모델 가격이 계속 내려간다는 전제가 흔들리는 신호일 수 있다. 프로모션성 저가 구간이 끝나면 비용 구조가 바뀌므로 모델 선택의 기준이 성능 대비 단가로 다시 옮겨 간다.",
+      "dev_tag": "[주의]",
+      "dev_impact": "Flash를 기본 모델로 박아 둔 서비스는 **월 LLM 비용이 구조적으로 늘 수 있다**. 모델명을 코드에 고정해 두었다면 가격 변동에 대응하기 어렵다.",
+      "dev_try": "청구 대시보드에서 Flash 모델 호출량과 월 비용을 확인하고, 단가가 두 배일 때의 비용을 계산해 보기",
+      "source": "shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaTVmeXdocVpWVURtOW9wVW8yWEdtQ0ZqTGw5SGxzZjJDRWo2RFgzbkVKbFBITWJvaVNCaFQ4bUl2d0JuUEkwVUt0TWp3c1owM0czaWx1RU1hNnYxNmxtaEVsaGxGQkNHdl84dmVoaERVaWlRNGVldGEtVS1mS29UemJjdGsyc2ZseHNiNGk5cVgwQkxm?oc=5"
+    },
+    {
+      "number": 4,
+      "category": "모델 릴리스",
+      "title": "Grok 5 베타, 일부 사용자에게 문 열었다... 정작 그록 4.8의 앞날은 불투명",
+      "body": "xAI의 **Grok 5 베타가 일부 선별된 사용자에게 공개**됐다. 반면 머스크는 **기존 Grok 4.8이 앞으로 어떻게 될지**에 대해서는 분명히 밝히지 않았다.\n\n그록 4.8은 직전 주에 순위표 6위로 올라섰다고 전해졌다. 며칠 사이에 후속 세대의 베타가 열린 셈이다.",
+      "note": "Grok 5 베타의 성능, 사양, API 제공 여부는 기사에서 확인되지 않는다.",
+      "insight": "프런티어 모델의 세대 교체 주기가 몇 주 단위로 짧아졌다. 새 모델이 나올 때마다 이전 모델의 지원 방향이 불투명해지는 문제가 개발자에게 이어진다.",
+      "dev_tag": "[지켜보기]",
+      "dev_impact": "아직 선별 사용자 대상 베타라 당장 쓸 수는 없다. 다만 **그록 4.8을 연동했다면** 지원 정책이 바뀔 가능성이 있다.",
+      "dev_try": "그록 API를 쓰는 코드가 있다면 모델명이 한곳에서 교체 가능하게 설정으로 분리되어 있는지 확인해 보기",
+      "flow": {
+        "summary": "그록 4.8 베타 예고와 순위 상승에 이어, 이제 Grok 5 베타가 열리며 4.8의 입지가 흐려졌다.",
+        "steps": [
+          {
+            "date": "12/26",
+            "title": "그록 4.8 베타 예고",
+            "page": "ai_briefing_2026_12_26.html"
+          },
+          {
+            "date": "12/28",
+            "title": "그록 4.8, 순위표 6위로 상승",
+            "page": "ai_briefing_2026_12_28.html"
+          },
+          {
+            "date": "01/01",
+            "title": "Grok 5 베타 선별 공개, 4.8은 불투명",
+            "now": true
+          }
+        ]
+      },
+      "source": "Techgenyz",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeWNyVWVxblJSZThxMnViMmh4X2VGT0F3MzN2WERFVkNieUJlc2FhRUs3NGZuVllWdDB3el9JWENwWm92RzcwWV95OVpjd1Mxd1U4MFQ5cmhUSE5jb3V3UnVqZ2xTQWZPdVJ4UnNDeF9hb0E5azBqckpvTXc4NGQzUw?oc=5"
+    },
+    {
+      "number": 5,
+      "category": "제품 업데이트",
+      "title": "라이너, 'LLM 비용 절반' 솔루션 출시... 국내서도 AI 비용 최적화 경쟁",
+      "body": "AI 서비스 기업 **라이너**가 **LLM 비용을 절반으로 줄이는 AI 솔루션**을 출시했다고 매일경제가 전했다.\n\n모델 가격 인상 소식이 나오는 시점에 국내 기업이 비용 절감을 전면에 내세운 제품을 내놓았다는 점이 눈에 띈다.",
+      "note": "비용 절감 방식, 적용 대상, 제공 형태와 가격은 확인되지 않았다.",
+      "insight": "LLM 도입이 시험 단계를 넘어 운영 단계로 들어서면서 성능보다 단가와 운영비가 경쟁 포인트가 되고 있다. 비용 최적화 자체가 별도의 제품 영역으로 자리 잡는 흐름이다.",
+      "dev_tag": "[지켜보기]",
+      "dev_impact": "구체적인 방식이 공개되기 전이라 도입 판단은 이르다. 다만 **'절반'이라는 수치가 어떤 조건에서 나온 것인지**는 따져 볼 만하다. 직접 구현하는 캐싱이나 모델 라우팅과 비교할 기준이 된다.",
+      "dev_try": "우리 서비스의 LLM 호출 중 반복되는 프롬프트와 가벼운 모델로 대체 가능한 요청의 비율을 로그로 확인해 보기",
+      "source": "매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DTEt1VTExR2lfbUhjbVBma3Y2NFpfeXRFQnBqWUJCVThhWEN4c0RZMXRTcjlDTGRsLVNzWDBMd3diVGFaeWhBbUdpeTBXd1BFb3c?oc=5"
+    }
+  ],
+  "takeaways": [
+    "구글에 이어 **앤스로픽도 공격 표적**이었다. LLM 공급사의 보안 사고는 곧 내 서비스의 리스크다.",
+    "**NSA가 AI 위험을 이유로 암호 4계열 교체**를 권고했다. 서비스에서 쓰는 암호 알고리즘 목록부터 파악해 두자.",
+    "Gemini **Flash 가격이 새해부터 두 배**라는 보도가 나왔다. 공식 가격표와 청구서를 확인하자."
+  ]
+}

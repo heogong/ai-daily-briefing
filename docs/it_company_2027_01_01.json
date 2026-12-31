@@ -1,0 +1,61 @@
+{
+  "date": "2027.01.01 (금)",
+  "one_liner": "새해 첫날 국내 IT 업계는 삼양홀딩스의 반도체 소재 M&A와 SK네트웍스의 사업 정리, 22년 만의 M&A 최저 기록이 맞물리며 선택과 집중의 흐름이 뚜렷해졌습니다.",
+  "news": [
+    {
+      "number": 1,
+      "category": "M&A·인수합병",
+      "title": "삼양홀딩스, 반도체 CMP 패드 기업 '지투엔' 434억 원에 인수",
+      "body": "**삼양홀딩스**가 반도체 **CMP 패드** 기업 **지투엔**을 **434억 원**에 인수한다. 보도는 2026년 12월 31일 전자신문을 통해 나왔다.\n\nCMP 패드는 반도체 웨이퍼 표면을 평탄화하는 CMP 공정에 쓰이는 핵심 소모품이다. 이번 인수로 삼양홀딩스는 반도체 소재 영역에 직접 진입하는 거점을 확보하게 됐다.",
+      "note": "지분 취득 비율, 거래 종결 시점 등 세부 조건은 원문 확인이 필요합니다.",
+      "insight": "소재·화학 계열 대기업이 반도체 공정 소재 기업을 인수하는 흐름이 이어지고 있습니다. 400억 원대 중소형 딜은 대형 빅딜이 막힌 시장에서도 사업 포트폴리오 전환 목적의 M&A는 계속된다는 신호입니다. 반도체 소모품 국산화 경쟁에도 영향을 줄 수 있습니다.",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9pSXJ5aDZHQ2VvTWlRVWt4aG1LTFRTYTRxSHMwNzk2ZTRERXRPQkd5SzBhYlhJbVg4X0VxRkNHLVcxeWw4MWtodm9fNnJ2Zw?oc=5"
+    },
+    {
+      "number": 2,
+      "category": "M&A·인수합병",
+      "title": "[단독] SK네트웍스, 가전 렌털사업도 판다…사업 재편 가속",
+      "body": "**SK네트웍스**가 **가전 렌털사업**을 매각하는 방안을 추진하는 것으로 확인됐다. 서울경제 시그널이 12월 31일 단독 보도했다.\n\n기사 제목의 '도'라는 표현은 앞서 다른 사업 정리가 있었음을 시사한다. 이번 렌털사업 매각 추진은 사업 포트폴리오 재편이 이어지고 있음을 보여준다.",
+      "note": "매각 규모, 매각 방식, 원매자 등은 원문 확인이 필요합니다.",
+      "insight": "대기업이 비핵심 사업을 정리해 재원을 확보하고 성장 사업에 집중하는 구조조정형 M&A의 사례입니다. 가전 렌털 시장의 주인이 바뀔 수 있어 경쟁 업체와 사모펀드의 인수 움직임에도 관심이 쏠립니다.",
+      "source": "서울경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xZ1B2c2pBS0dmTm1lTmgycG05SDlqbENkZVZpVV94X1lFS2JmMDkteEdLQk11aU1Bc0JEaXB3ZUY5RVlsQ0VEc05QY3JRNlVOV1HSAVNBVV95cUxPZ0x6TktEckNrOFkyZDlBZncyVHI3Ui03M0xQckZ5THl5bGZ2TV9ycXBRS29HZVJ2emtaaDJ2am0zZW5tWXI2bkxUekVGcmhDakM5UQ?oc=5"
+    },
+    {
+      "number": 3,
+      "category": "투자·펀딩",
+      "title": "기업용 AI 에이전트 브레인크루, 25억 원 시리즈A 투자 유치",
+      "body": "기업용 **AI 에이전트**를 만드는 **브레인크루**가 **25억 원** 규모의 **시리즈A** 투자를 유치했다. 플래텀이 12월 31일 보도했다.\n\n브레인크루는 기업 고객을 대상으로 한 AI 에이전트 솔루션을 개발하는 스타트업이다.",
+      "note": "투자 참여 기관과 자금 사용처는 원문 확인이 필요합니다.",
+      "insight": "AI 투자 관심이 범용 모델에서 기업 업무에 직접 적용되는 에이전트 서비스로 옮겨가고 있습니다. 25억 원은 대형 라운드는 아니지만, B2B AI 에이전트 분야에 초기 투자가 꾸준히 이어지고 있음을 보여줍니다.",
+      "source": "플래텀(Platum)",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBMdlI4cUc2UFpta2JJcGhGOUNHZ2h2T04tZV9GV3BjczNnMExVSnhXWFRDSXFKejJCSkhPSS0tMWpyMEVhY0hvaQ?oc=5"
+    },
+    {
+      "number": 4,
+      "category": "시장 동향",
+      "title": "'70조→35조→17조'…국내 M&A 22년 최저, 내년 반전 카드는",
+      "body": "국내 **M&A** 규모가 **70조 원, 35조 원, 17조 원**으로 줄어들며 **22년 만의 최저 수준**으로 내려앉았다. 이데일리 마켓인이 12월 31일 보도했다.\n\n기사는 내년 시장 반등을 이끌 수 있는 카드가 무엇인지도 함께 짚었다.",
+      "note": "각 수치의 집계 연도와 기준은 원문 확인이 필요합니다.",
+      "insight": "어제 브리핑한 네이버·두나무 결합 불허([1231-1], [1231-3])처럼 대형 딜의 규제 불확실성이 커진 상황과 맞물립니다. 거래 위축 속에서 대형 빅딜보다 선택적 중소형 딜과 사업 매각이 시장의 중심이 될 가능성이 있습니다.",
+      "source": "이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPak1DR3k2SW9oM0NwZFo3bDY4MVcwODQxYVNPbkxfckhsUUZKQzh0Rl95U3NfREZ4MHpQaV9CQlFmS2FxNWRiTnQ2U2lpb0otRTdyZjFWVzJMTUxYajJyVFV2ejQ5YlF6ekFWbVpjWDA4YkFvQTJBUnlQZ05FRS1zeA?oc=5"
+    },
+    {
+      "number": 5,
+      "category": "경영·인사",
+      "title": "넥슨 투톱 시험대…강대현 '던파' 살리기, 이승면 투자 재편",
+      "body": "넥슨의 **강대현** 대표는 **던전앤파이터(던파)** 살리기를, **이승면** 대표는 **투자 재편**을 각각 과제로 안고 2027년을 맞는다. IT조선이 신년 기획 '2027 it피플'로 보도했다.\n\n기사는 두 경영진이 새해 넥슨의 핵심 IP 경쟁력과 투자 구조 개편을 이끄는 시험대에 올랐다고 짚었다.",
+      "note": "투자 재편의 구체적 범위와 던파 회복 방안은 원문 확인이 필요합니다.",
+      "insight": "넥슨은 핵심 IP의 성과 회복과 투자 포트폴리오 재정비를 동시에 추진하는 국면입니다. 국내 게임업계에서 IP 기반 수익 방어와 투자 전략이 경영 성패를 가를 변수로 부각되고 있습니다.",
+      "source": "IT조선",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1WVdIVUxoU0ItRUhnWEFJRFRFcTZmTDB0Y1QwYUFTZWkwM3ZhQWRPS1hXX0tlemFwTWxDOWtBWTdYZTJTbmJfX3l6UERtbDlPZ1gwdUxreU51QnZ2czNCTWMxY25Nd1pLTFhpNlhHeTbSAXRBVV95cUxNdGljcmMzZko4XzJhNnV6dXZBTUxzWDZkUGEzczhubnNqRVZseGlSLWFvOFRQLVVta3hOck1tUWQyeWVpNzkwZFBSZUs1RHFmWlZEZWxDdnVGazJaTXdqVnRpOWR0UFVEWXJwNks4OG1wdTFuZQ?oc=5"
+    }
+  ],
+  "takeaways": [
+    "**삼양홀딩스의 지투엔 인수(434억 원)**처럼 소재·부품 분야의 중소형 M&A는 대형 딜이 막힌 상황에서도 이어지고 있습니다.",
+    "**SK네트웍스의 렌털사업 매각 추진**은 비핵심 사업 정리를 통한 포트폴리오 재편이 올해 M&A 시장의 한 축임을 보여줍니다.",
+    "국내 **M&A 규모가 22년 최저(17조 원)**로 줄어든 가운데, 규제 변수와 AI 중심 투자 재편이 2027년 시장의 반등 여부를 좌우할 전망입니다."
+  ]
+}
