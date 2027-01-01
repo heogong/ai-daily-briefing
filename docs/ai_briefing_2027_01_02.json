@@ -1,0 +1,171 @@
+{
+  "date": "2027.01.02 (토)",
+  "one_liner": "새해 첫날 AI는 규제와 신뢰 문제부터 시작했다. 뉴욕은 72시간 사고 신고제를 시행했고, 중국은 보복 조항이 담긴 AI법 초안을 내놨으며, 앤스로픽은 데이터 오전송을 인정했다.",
+  "news": [
+    {
+      "number": 1,
+      "category": "모델 릴리스",
+      "title": "Grok 5, 독립 평가에선 4위... 가격은 반값, 붙여넣은 코드엔 '영구 라이선스' 약관",
+      "body": "스페이스X 계열 SpaceXSI가 **Grok 5 베타**를 공개했다. 울트라 사용자는 바로 쓸 수 있고, 나머지는 신청 후 승인을 받아야 한다. 어제 브리핑의 '일부 사용자 개방'에서 한 걸음 나아가 **독립 평가 결과와 가격 전략, 이용약관**이 새로 나왔다.\n\nArtificial Analysis 등 독립 테스트에서 Grok 5는 **60점으로 앤스로픽·OpenAI에 이어 4위**였다. 머스크는 GPU 22만 장으로 단 11일 만에 학습했다며 '세계 1위로 가는 길이 열렸다'고 주장했다. 현지 매체들은 SpaceX가 Claude와 GPT를 쫓기 위해 **반값 수준의 가격**에 판다고 보도했다.\n\n개인 사용자 약관도 논란이다. Grok 5에 붙여넣은 코드를 SpaceXSI가 **'어떤 목적으로든' 쓸 수 있는 영구적이고 취소 불가능한 라이선스**를 갖는다는 내용이다.",
+      "note": "반값이 어떤 기준(입력·출력 단가 또는 구독료)인지는 제목 수준으로만 확인되어 공식 가격표 확인이 필요하다.",
+      "insight": "후발 모델이 성능 1위가 아니라 가격으로 파고드는 구도가 굳어지고 있다. 동시에 싼 모델일수록 데이터 사용 조건이 공격적일 수 있어서, 모델을 고를 때 성능·단가뿐 아니라 약관까지 비교해야 한다.",
+      "dev_tag": "[주의]",
+      "dev_impact": "가격이 낮아 사이드 프로젝트나 벤치마크용으로 써보고 싶어질 수 있다. 다만 **회사 코드나 고객 데이터를 소비자 약관 기준으로 붙여넣으면** 영구 라이선스 조항에 걸릴 수 있다. 업무에서는 API·기업용 약관과 소비자 약관이 어떻게 다른지 먼저 확인해야 한다.",
+      "dev_try": "Grok 5 소비자 약관에서 사용자 콘텐츠 라이선스 조항을 찾아 읽고, 사내 AI 도구 허용 목록 기준과 비교해 보기",
+      "flow": {
+        "summary": "베타 개방 소식에서 출발해 이제 독립 평가 4위, 반값 가격, 코드 영구 라이선스 약관까지 실체가 드러났다.",
+        "steps": [
+          {
+            "date": "12/28",
+            "title": "그록 4.8, 순위표 6위로 껑충",
+            "page": "ai_briefing_2026_12_28.html"
+          },
+          {
+            "date": "01/01",
+            "title": "Grok 5 베타, 일부 사용자 개방",
+            "page": "ai_briefing_2027_01_01.html"
+          },
+          {
+            "date": "01/02",
+            "title": "Grok 5 독립평가 4위·반값·약관 논란",
+            "now": true
+          }
+        ]
+      },
+      "source": "Brief IA / 24/7 Wall St. / OfficeChai / 인공지능신문",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYjRsLV9XT1RfazFyLXdMTlpFWDR2QjVzREQwRFl0OUgtaWdtaXluZXRBWjMyc0M5OXh5WDBvRVV5QnZYbll4ajc0azczSm1FZzNQcUpKVmx2UXhWdG43amhvVFk2bm52VDNNNXN0ZTA5NG5EUHp4ZWtMVXRmenJQLUp3UXJIQlg1MU5MV0JQUURDUQ?oc=5"
+    },
+    {
+      "number": 2,
+      "category": "일자리·사회",
+      "title": "앤스로픽 '의도치 않게' 클로드 대화 제목·위치 정보를 2년 넘게 외부 업체에 넘겼다",
+      "body": "앤스로픽은 금요일 업데이트에서 **Claude 대화 제목과 위치 데이터를 부정 사용 방지 플랫폼 Sift에 2년 넘게 '의도치 않게' 전송**했다고 밝혔다. 앤스로픽은 'Sift는 이 모든 데이터가 필요하지 않고, 우리가 보냈어서는 안 됐다'고 적었다. Axios와 Business Insider가 먼저 보도했다.\n\n전송된 항목은 대화 제목과 위치 정보다. 사기 방지 업체를 쓰는 것 자체는 흔한 관행이지만, 필요 이상의 데이터가 **2년 넘게** 나갔다는 점이 문제다.",
+      "note": "영향받은 사용자 규모와 Sift 측 데이터 삭제 여부는 확인된 내용이 없다.",
+      "insight": "AI 서비스가 커질수록 결제·사기 방지·분석 같은 외부 SaaS가 붙고, 그 경로로 대화 메타데이터가 새어 나갈 수 있다. 대화 본문이 아니어도 제목과 위치는 민감 정보가 될 수 있어서, AI 제품의 프라이버시 논란이 모델 자체보다 주변 연동 쪽에서 터지는 흐름이다.",
+      "dev_tag": "[주의]",
+      "dev_impact": "AI 기능을 붙인 서비스를 운영한다면 **서드파티로 나가는 필드가 실제로 무엇인지** 점검해야 한다. 사기 탐지나 분석 SDK에 사용자 입력 기반 값(제목, 위치 등)이 기본 payload로 들어가 있을 수 있다. 사용자에게 고지한 처리방침과 실제 전송 내용이 일치하는지 확인해 두는 편이 안전하다.",
+      "dev_try": "내가 맡은 서비스에서 외부 SaaS·SDK로 나가는 요청 payload를 하나 골라 필드 목록을 뽑아 보고, 불필요한 필드가 있는지 확인하기",
+      "flow": {
+        "summary": "데스크톱 앱의 PC 스캔 논란에 이어, 이번에는 서버 쪽 외부 전송 문제로 클로드의 데이터 취급이 다시 도마에 올랐다.",
+        "steps": [
+          {
+            "date": "12/26",
+            "title": "클로드가 단백질 데이터 지웠다는 논란",
+            "page": "ai_briefing_2026_12_26.html"
+          },
+          {
+            "date": "12/30",
+            "title": "클로드 데스크톱 앱 '스파이웨어' 논란",
+            "page": "ai_briefing_2026_12_30.html"
+          },
+          {
+            "date": "01/02",
+            "title": "클로드 대화 제목·위치 Sift 전송",
+            "now": true
+          }
+        ]
+      },
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+    },
+    {
+      "number": 3,
+      "category": "글로벌 이슈",
+      "title": "뉴욕 RAISE Act 시행... OpenAI·앤스로픽·SpaceX, 사고 나면 72시간 안에 신고해야 한다",
+      "body": "뉴욕주 **RAISE Act가 1월 1일부로 발효**됐다. 프런티어 AI 개발사는 안전 관련 사고가 생기면 **72시간 안에 신고**해야 한다. 보도에서 대상으로 거론된 곳은 OpenAI, Anthropic, SpaceX(xAI 계열), Google, Meta 등이다. 위반 시 과태료가 부과된다.\n\nThe Verge는 올해부터 여러 주에서 **프런티어 AI 기업의 투명성 의무**, 아동 대상 알고리즘 피드 금지, 딥페이크 고지 등 새 법이 동시에 시행된다고 정리했다. 뉴욕은 2월 9일 AI 기업 CEO 청문회도 예정돼 있다. 일부 매체는 법 시행 뒤에도 해석상 풀리지 않은 질문이 남아 있다고 지적했다.",
+      "note": "과태료 액수와 신고 대상 '사고'의 구체적 정의는 확인된 내용이 없다.",
+      "insight": "연방 차원의 AI 규제가 더딘 동안 주 단위 법이 먼저 실효성을 갖기 시작했다. 사고 신고 의무는 모델 개발사에 '72시간 안에 사고를 파악해 보고할 수 있는 체계'를 요구한다. 이 요구는 보안 로그와 모니터링, 사고 대응 절차를 갖추라는 압력으로 이어질 가능성이 크다.",
+      "dev_tag": "[지켜보기]",
+      "dev_impact": "당장은 프런티어 모델 개발사가 대상이라 일반 개발자의 코드가 바뀌지는 않는다. 다만 **모델 공급사의 사고·장애 공지 방식이 더 빨라지고 구체적으로 바뀔 수 있다.** 이들 모델을 쓰는 서비스라면 공급사 사고가 내 서비스에 번지는 경로를 미리 알아 두면 좋다.",
+      "dev_try": "우리 서비스가 쓰는 AI API 공급사의 상태 페이지와 사고 공지 채널을 구독하고, 사고 때 누가 알림을 받는지 확인하기",
+      "flow": {
+        "summary": "Gemini 코드 유출과 보안 우선 발언이 이어지던 끝에, 뉴욕에서는 사고 신고 기한이 법으로 생겼다.",
+        "steps": [
+          {
+            "date": "12/31",
+            "title": "제미나이 4 코드 유출, FBI 수사",
+            "page": "ai_briefing_2026_12_31.html"
+          },
+          {
+            "date": "01/01",
+            "title": "앤스로픽 '보안이 최우선' 발언",
+            "page": "ai_briefing_2027_01_01.html"
+          },
+          {
+            "date": "01/02",
+            "title": "뉴욕 RAISE Act, 72시간 신고 시행",
+            "now": true
+          }
+        ]
+      },
+      "source": "BigGo Finance / Cryptonews.net / The Verge",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UejE5NVZ6djJxTDZxeHRyMUdtenlrOEFzS3R6czBSWWU5QWhKWmhLV3BpRHJiZ1JKSTN2SDhwYVhINndCNzNVVTY1RmNDNmpjX0VONk9GMDVZUHNXdlNqeHZla2FVQmJ4N09uUHp4cEhoWXN1Y1E?oc=5"
+    },
+    {
+      "number": 4,
+      "category": "글로벌 이슈",
+      "title": "중국, AI법 초안 전문 공개... '해외 제한엔 보복할 수 있다' 조항 넣었다",
+      "body": "중국이 **AI법 초안 전문**을 공개했다. Tom's Hardware에 따르면 초안은 외국의 AI 관련 제한 조치에 **대응(보복)할 수 있는 근거**를 담고 있다. 중앙 및 국무원 부처가 **LLM 가드레일을 강화**할 수 있고, **해외 사업자도 규제 대상**에 넣을 수 있게 했다.\n\n미국의 칩 수출통제와 앤스로픽의 중국 관련 접근 제한에 중국 기업들이 맞불을 놓던 흐름 위에서 나온 초안이다. 기술 갈등이 기업 간 접근 제한에서 법적 수단의 영역으로 넘어가는 신호로 읽힌다.",
+      "note": "초안 단계라 실제 시행 시점과 최종 조문은 확인된 내용이 없다.",
+      "insight": "AI를 둘러싼 미중 대립이 수출통제와 접근 차단을 넘어 법률 대 법률의 구도로 바뀌고 있다. 해외 모델 사업자에 대한 규제 근거가 생기면, 중국 시장과 관련된 AI 서비스는 모델 선택과 데이터 처리에서 더 복잡한 준수 요건을 받게 될 수 있다.",
+      "dev_tag": "[지켜보기]",
+      "dev_impact": "중국 사용자나 중국 기업과 연동하는 서비스를 다룬다면 **특정 모델·API에 단일 의존하는 구조의 위험**이 커질 수 있다. 초안 단계라 당장 할 일은 없지만, 모델 공급사를 교체할 수 있는 추상화 계층을 갖췄는지 점검할 계기가 된다.",
+      "dev_try": "우리 코드에서 특정 LLM 공급사 SDK를 직접 호출하는 곳이 몇 군데인지 세어 보고, 교체 시 수정 범위를 메모해 보기",
+      "flow": {
+        "summary": "기업 단위의 접근 제한 맞불에서, 이제는 정부 차원의 법적 보복 근거를 갖추는 단계로 넘어갔다.",
+        "steps": [
+          {
+            "date": "12/28",
+            "title": "중국 기업들, 앤스로픽 접근 제한",
+            "page": "ai_briefing_2026_12_28.html"
+          },
+          {
+            "date": "12/29",
+            "title": "AI 칩 수출통제법의 이상한 통과",
+            "page": "ai_briefing_2026_12_29.html"
+          },
+          {
+            "date": "01/02",
+            "title": "중국 AI법 초안, 보복 근거 명시",
+            "now": true
+          }
+        ]
+      },
+      "source": "Tom's Hardware",
+      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPLUtiMjZUSDdRREd0cjdyamdQVXZ4T2dlbDNxY1VxZGNQdUFVeGhJQ0FTMkRlWU5WREw1cHBSOFc3U2V5cmw0d1BPRkZXZGNMZjdrUVNHYXBMWFVPM0VSbDh3a2NXN0VURWFIMkM5WG5waEU2N2VQcFNYak5vMlB3T2d6cEsxaFBZcnNCN0R4MVIyaXI2UkVZeVl0ck9MdXdmWFluU09iZC1oWFlaMzlHM08xSjhucWVYYjZKVElOTUw4TU4tbEtiRy16TGFEQmJlcDBnaTFtSjJGNkQtTDVGSk9iOTNsOWxtQmlpNWc2NkJIWkU1UW9yU29wZWJkenFnU290bzh2NEFfNFZQaVRiWHIzeGZjM1l4ODB6YlhOdTRRWnFhcDJtNWgzcl9mYmZCSDV0Ml91N1l5M3oyRGFQX1JjVzhLcWU4SE5YZWNTbmZ1RFRRQm1V?oc=5"
+    },
+    {
+      "number": 5,
+      "category": "산업 동향",
+      "title": "LG유플러스, 기술 인재 모아 '유플텍플' 열었다... 통신사의 AI 인재 확보전",
+      "body": "LG유플러스가 기술 인재들과 함께하는 **'유플텍플'** 행사를 열었다. 매일경제는 이 자리에 **AI 인재가 모였다**고 전했다.\n\nLG유플러스는 최근 차량용 AI 에이전트 '익시 드라이빙'을 내놓는 등 AI 서비스 확대에 나서고 있다. 제품을 내놓는 데서 나아가 내부외 외부의 기술 인재와 접점을 넓히는 행보다.",
+      "note": "기사 제목과 짧은 소개 문구만 확인되어 행사 규모와 세부 프로그램은 원문 확인이 필요하다.",
+      "insight": "국내 통신사들이 AI 서비스를 내놓는 데 그치지 않고 개발 인력 확보와 기술 커뮤니티 구축에 나서고 있다. 서비스 경쟁이 결국 인재 경쟁이라는 점을 보여 준다.",
+      "dev_tag": "[지켜보기]",
+      "dev_impact": "통신사와 대기업이 AI 인재 접점을 늘리는 만큼 **AI 서비스 개발 경험이 있는 개발자의 선택지와 협업 기회가 넓어질 수 있다.** 현재 기사만으로는 채용이나 기술 공개 계획이 확인되지 않는다.",
+      "dev_try": "관심 있는 국내 기업의 기술 블로그와 개발자 행사 공지를 찾아 AI 관련 세션이 있는지 확인하고, 하나를 북마크하기",
+      "flow": {
+        "summary": "차량용 AI 에이전트 출시에 이어, 같은 회사가 AI 인재와의 접점 만들기에도 나섰다.",
+        "steps": [
+          {
+            "date": "12/26",
+            "title": "LGU+ 차량용 AI 에이전트 출시",
+            "page": "ai_briefing_2026_12_26.html"
+          },
+          {
+            "date": "01/02",
+            "title": "LGU+ 유플텍플, AI 인재 모집",
+            "now": true
+          }
+        ]
+      },
+      "source": "매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fY0JIeE1TOGVTWWpCd1dVdzlsYmJEbmw0ZXFZMHE4VDJxRG1NaXZjLUJJWlQ0M2c0bkxrbUw1LTBwNDVEMXdfZ2VfS0RqQ1kzT0E?oc=5"
+    }
+  ],
+  "takeaways": [
+    "**Grok 5**는 독립 평가 4위에 가격 반값 전략이지만, 코드 영구 라이선스 약관이 있어 **성능·가격과 함께 약관까지 비교**해야 한다.",
+    "앤스로픽의 Sift 데이터 오전송 사례는 **AI 서비스의 프라이버시 사고가 서드파티 연동 경로에서 난다**는 점을 보여 준다. 우리 서비스의 외부 전송 필드를 점검해 볼 만하다.",
+    "**뉴욕 RAISE Act 시행과 중국 AI법 초안**으로 규제는 주 단위 법과 국가 간 법적 대응으로 구체화되고 있다. 특정 모델 공급사에 단일 의존하는 구조는 점점 위험해진다."
+  ]
+}
